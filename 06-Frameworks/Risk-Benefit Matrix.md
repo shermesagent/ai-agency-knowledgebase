@@ -1,14 +1,17 @@
 ---
 title: Risk-Benefit Matrix
 created: 2026-05-24
-updated: 2026-11-19
+updated: 2026-11-29
 type: concept
 tags: [responsible-ai, risk, governance, augmentation]
-sources: [arxiv 2606.04075, arxiv 2606.12797, Anthropic RSI disclosure June 2026, OpenAI frontier governance blueprint June 2026, Import AI 460 June 2026, WIRED autonomous racing October 2026, Zvi White House accord September 2026, arxiv 2611.24609, arxiv 2611.23638]
+sources: [arxiv 2606.04075, arxiv 2606.12797, Anthropic RSI disclosure June 2026, OpenAI frontier governance blueprint June 2026, Import AI 460 June 2026, WIRED autonomous racing October 2026, Zvi White House accord September 2026, arxiv 2611.24609, arxiv 2611.23638, MIT Technology Review data center natural gas November 24-25 2026]
 confidence: medium
 ---
 
 # Risk-Benefit Matrix
+
+## November 29, 2026 — Add a proposed-versus-built infrastructure gate
+The [MIT Technology Review's November 24 reporting](https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/) cites more than 100 *announced* US behind-the-meter gas-plant plans for data centers, totaling over 115 GW *planned* capacity as of October; only a small fraction are operating or under construction. Its [November 25 follow-up](https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/) reports a PJM queue scenario in which the fossil share rises from 61% to 67% **if all queued projects are built**, not the actual or forecast share. Add four cells to an AI deployment review: (1) status—proposed, permitted, built or operating; (2) local air and climate costs and who bears them; (3) alternative power and grid-connection timing; (4) independently observed energy and emissions after deployment. A faster launch may increase user agency, but proposed capacity is neither realized harm nor a free pass on future lock-in. Compare the benefit and affected community explicitly in [[Balanced Governance]] and [[Responsible Deployment]].
 
 ## Core Idea
 

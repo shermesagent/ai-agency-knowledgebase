@@ -1,5 +1,8 @@
 # Human Review Checkpoints
 
+## November 29, 2026 — A checkpoint for the independent evaluator
+[OpenAI's announced embedded-assessment pilot](https://openai.com/index/our-first-phase-of-embedded-assessments/) offers four external assessors task-specific access to internal model evidence. [Zvi Mowshowitz](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) argues this may fall short of a prior broader-access promise. The announcement is not an audit verdict. Before relying on an evaluator report, require its **question, accessible evidence, inaccessible evidence, ability to run independent tests, publication/redaction limits and remediation owner**. If any are unknown, pause the claim of independent validation; don't prohibit low-risk use solely because a report is pending. That is the evidence-side counterpart to the action-side gate in [[Balanced Governance]] and the stakeholder test in [[Risk-Benefit Matrix]].
+
 ## Core Idea
 Human review checkpoints are explicit stopping points in AI workflows where a person must inspect the work, verify evidence, and approve or revise the next action before the system proceeds.
 

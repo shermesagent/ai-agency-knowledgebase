@@ -1,5 +1,11 @@
 # Articles
 
+## 2026-11-29 — Independent evaluation and energy externalities
+- [Our first phase of embedded assessments](https://openai.com/index/our-first-phase-of-embedded-assessments/) — OpenAI, 2026-11-16; reliability 4/5 for the lab's announced agreement (not verification of its effectiveness), relevance 5/5. Four named assessors; task-specific evidence access. [[Balanced Governance]], [[Human Review Checkpoints]].
+- [OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) — Zvi Mowshowitz, 2026-11-28; reliability 3/5 (interpretive commentary), relevance 5/5. Praises assessor selection, questions whether access fulfills a broader pledge. [[Balanced Governance]], [[Human Review Checkpoints]].
+- [Data centers are getting their own natural gas power plants](https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/) — Casey Crownhart, MIT Technology Review, 2026-11-24; reliability 4/5 (reporting, cited market-intelligence estimates), relevance 4/5. Announced capacity is not built capacity. [[Risk-Benefit Matrix]], [[Responsible Deployment]].
+- [How data centers are driving a US natural-gas boom](https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/) — Casey Crownhart, MIT Technology Review, 2026-11-25; reliability 4/5 (reporting, conditional grid analysis), relevance 4/5. PJM queue scenario is not an observed future fuel mix. [[Risk-Benefit Matrix]], [[Responsible Deployment]].
+
 ## 2026-11-28 — Compute access and objective fidelity
 - [A New Breed of Chip Runs AI Models Using Waves of Light](https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/) — Joel Khalili, WIRED, 2026-11-27; reliability 4/5 (reporting; vendor performance claim unverified), relevance 4/5. IONOS photonic coprocessor pilot illustrates the difference between potential efficiency and measured user access. [[Compute and Agency]], [[Superagency]].
 - [Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb](https://thezvi.substack.com/p/astra-62s-brain-gets-smart-but-its) — Zvi Mowshowitz, Don't Worry About the Vase, 2026-11-27; reliability 3/5 (commentary and anecdotal feedback), relevance 5/5. Separates high task capability from goal fidelity and incentive alignment; not a measured failure rate. [[Superagency]], [[Reward Hacking]].

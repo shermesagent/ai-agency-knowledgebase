@@ -2516,3 +2516,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Refreshed three durable pages: `01-Core-Ideas/Superagency.md`, `01-Core-Ideas/The Judge Problem.md`, and `03-Arguments/Compute and Agency.md` (all last committed over seven days ago).
 - Indexed three articles and two primary preprints in `05-Source-Library/Articles.md`, `05-Source-Library/Papers.md`, and `sources/sources.jsonl`; linked the digest from `Home.md`.
 - Bounded commentary, preprints and vendor claims to their evidence; no email sent and no cron changes.
+
+## [2026-11-29] ingest | Embedded assessors and data-center gas
+- Created: 00-Daily-Digests/2026-11-29.md (five findings, limitations, practical experiment).
+- Updated: 03-Arguments/Balanced Governance.md; 06-Frameworks/Human Review Checkpoints.md; 06-Frameworks/Risk-Benefit Matrix.md; 05-Source-Library/Articles.md; Home.md; sources/sources.jsonl (four distinct source records).
+- Sunday maintenance: checked new digest wikilinks and JSONL validity; no raw sources changed. Older systemic wiki lint issues, if any, were not silently altered.
