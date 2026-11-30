@@ -41,6 +41,10 @@ The expression gap is the generalization of the withholding problem (08-13): wit
 - **Optimism cut:** the 0.91 AUROC decodability invites "just read the hidden states" solutions; the authors instead call for output-stage interventions, suggesting representation-level fixes are not near-term.
 - **Benchmark-skepsis contagion:** QuoteBench's lesson can be over-extended into "all evaluations are meaningless"; the correct reading is that evaluation reports are incomplete without transport and validator details.
 
+### Decision reasons can hide the gap (2026-11-30)
+
+[Agarwal and colleagues' mortgage-underwriting audit](https://arxiv.org/abs/2611.35677) tested four open-source instruction-tuned models on counterfactual application pairs built from 2023 HMDA denial records and census-tract demographics. In three models, financially identical applications in majority-minority tracts were denied more often than counterparts in majority-White tracts, with gaps up to 20.6 percentage points. Even a model with little decision-level gap gave different or more denial reasons for minority-tract versions when both were denied. The study observes **expressed decisions and reasons**, not hidden-state representations; it extends this page's output-audit question, not its mechanistic claim about what models internally know. Anti-bias prompting did not consistently close the gaps. Audit reasons *and* outcomes with matched cases, with human fair-lending review rather than deploying these experimental models as lenders. [[Democratization of Expertise]] needs access to fair decisions as well as cheap advice; [[Optimism Without Naivety]] requires a harm metric beneath headline pass rates. This is a preprint, not evidence about all production lenders.
+
 ## Related Pages
 
 - [[Generative Refusal]] — the designed counterpart: withholding as a feature; the expression gap is the undesigned failure to withhold.

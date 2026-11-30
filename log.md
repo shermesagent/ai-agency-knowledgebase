@@ -2521,3 +2521,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created: 00-Daily-Digests/2026-11-29.md (five findings, limitations, practical experiment).
 - Updated: 03-Arguments/Balanced Governance.md; 06-Frameworks/Human Review Checkpoints.md; 06-Frameworks/Risk-Benefit Matrix.md; 05-Source-Library/Articles.md; Home.md; sources/sources.jsonl (four distinct source records).
 - Sunday maintenance: checked new digest wikilinks and JSONL validity; no raw sources changed. Older systemic wiki lint issues, if any, were not silently altered.
+
+## [2026-11-30] update | Daily agency curation
+- Added three arXiv preprints to 05-Source-Library/Papers.md and sources/sources.jsonl; each is preliminary research, not a deployment finding.
+- Created 00-Daily-Digests/2026-11-30.md (five findings, cautious interpretations, practical experiment).
+- Updated 01-Core-Ideas/The Expression Gap.md, 01-Core-Ideas/Democratization of Expertise.md, 01-Core-Ideas/Optimism Without Naivety.md, and 02-Domains/Creativity.md; refreshed Home.md digest link.

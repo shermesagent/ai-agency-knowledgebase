@@ -158,6 +158,10 @@ Democratization's uncomfortable twin is now a named problem. **[Reclaiming Epist
 
 → Source: arXiv 2608.26937 (2026-08-27); [[00-Daily-Digests/2026-08-28]]
 
+### Access without fair decision rights (2026-11-30)
+
+The [counterfactual mortgage audit](https://arxiv.org/abs/2611.35677) complicates the claim that low-cost AI expertise automatically spreads opportunity: among four tested open-source models, three denied matched applicants in majority-minority tracts more often than financially identical majority-White-tract counterparts (largest reported gap: 20.6 percentage points). The authors also found disparity in generated denial reasons even where the decision gap was small; prompt-only anti-bias instructions were inconsistent. This is a research test using historical application records, **not** a measured disparity in deployed lending systems or proof of a model's motives. In high-stakes services, democratization needs matched-case fairness tests, reason-code review and an appeal path before a cheap interface counts as expanded agency. [[The Expression Gap]] explains why a reassuring output label is an inadequate audit; [[AI and Inequality]] tracks who bears errors. **Why this matters:** equal access to a tool is not equal access to justifiable outcomes.
+
 ## Related Pages
 
 - [[Superagency]] — The organizing idea: AI giving more people access to expertise, leverage, and decision support
