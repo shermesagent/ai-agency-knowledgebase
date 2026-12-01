@@ -1,5 +1,9 @@
 # Articles
 
+## 2026-12-01 — Organizational coordination and AI research limits
+- [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap) — Ethan Mollick, 2026-11-30; reliability 4/5 as sourced strategic analysis and reported cases, relevance 5/5. Four multiplayer configurations; team roles and skill stewardship matter more than merely distributing private AI accounts. Anecdotal productivity claims are not independently verified here. [[Leadership Lab Crowd Model]], [[Work]].
+- [Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method](https://importai.substack.com/p/import-ai-483-googles-self-healing) — Jack Clark, 2026-11-30; reliability 4/5 for clearly attributed research reporting, relevance 4/5. Summarizes MatScope materials-science benchmarks: narrow scientific performance does not reliably transfer to chained experiments and evidence updating. Check the underlying paper before using exact performance numbers for decisions. [[AI Field Experiment Evidence]], [[Work]].
+
 ## 2026-11-29 — Independent evaluation and energy externalities
 - [Our first phase of embedded assessments](https://openai.com/index/our-first-phase-of-embedded-assessments/) — OpenAI, 2026-11-16; reliability 4/5 for the lab's announced agreement (not verification of its effectiveness), relevance 5/5. Four named assessors; task-specific evidence access. [[Balanced Governance]], [[Human Review Checkpoints]].
 - [OpenAI Somewhat Embeds Good Evaluators](https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators) — Zvi Mowshowitz, 2026-11-28; reliability 3/5 (interpretive commentary), relevance 5/5. Praises assessor selection, questions whether access fulfills a broader pledge. [[Balanced Governance]], [[Human Review Checkpoints]].

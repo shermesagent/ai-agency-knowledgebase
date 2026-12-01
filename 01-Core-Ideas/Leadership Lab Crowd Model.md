@@ -13,6 +13,7 @@ Most organizations are failing at AI adoption because they're treating it as a t
 For the Superagency thesis, this model provides the organizational implementation layer: how do you build an organization where AI expands human capability rather than replacing or hiding it?
 
 ## Best Supporting Sources
+- [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap), Ethan Mollick, 2026-11-30 — argues that individual AI proficiency does not by itself produce organizational advantage; distinguishes AI teammate, shared skills, agent-run work, and an organizational operating system. These are strategic proposals and reported examples, not measured adoption effects.
 - Ethan Mollick, "Making AI Work: Leadership, Lab, and The Crowd" (May 28, 2026) — https://www.oneusefulthing.org/p/making-ai-work-leadership-lab-and
 - MIT Technology Review / Ema, "Rethinking organizational design in the age of agentic AI" (May 26, 2026) — https://www.technologyreview.com/2026/05/26/1137584/ — convergently arrives at a similar three-pillar framework
 
@@ -63,6 +64,7 @@ The updated rule: **adoption is not the goal; organizational learning is the goa
 - Companies in heavily regulated industries are adopting AI across all functions with proper enterprise-grade security — the General Counsel bottleneck is solvable.
 
 ## Risks / Limits
+- **Shared skills need stewardship, not accumulation (2026-12-01):** Mollick's multiplayer analysis argues that the Crowd identifies valuable practices, the Lab tests and retires them, and Leadership sets the organizational purpose. A large untested skill catalog can make retrieval worse; conversely, quarterly approval of every experiment can choke discovery. Give each shared workflow an owner, review date, allowed data boundary and task-specific test. A shared AI teammate also needs an explicit role and rules for when to escalate to a human; do not equate model fluency with awareness of hierarchy or confidentiality. This is a design recommendation, not evidence that a particular district workflow improved. See [[Work]] and [[AI Field Experiment Evidence]].
 - **Requires organizational resources**: Small businesses, nonprofits, and government agencies may lack the resources to stand up "The Lab."
 - **The model assumes cooperative Leadership**: What if leadership uses AI gains to cut costs rather than grow? The worker incentive problem isn't just about disclosure — it's about trust that the organization won't exploit AI productivity gains against workers.
 - **The pace of technology change may outrun organizational learning**: Opus 4.8 dropped six weeks after 4.7. Labs building against 4.7 may find their work obsolete before deployment.

@@ -2526,3 +2526,10 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Added three arXiv preprints to 05-Source-Library/Papers.md and sources/sources.jsonl; each is preliminary research, not a deployment finding.
 - Created 00-Daily-Digests/2026-11-30.md (five findings, cautious interpretations, practical experiment).
 - Updated 01-Core-Ideas/The Expression Gap.md, 01-Core-Ideas/Democratization of Expertise.md, 01-Core-Ideas/Optimism Without Naivety.md, and 02-Domains/Creativity.md; refreshed Home.md digest link.
+
+
+## [2026-12-01] update | Organizational AI gap and inspectable evidence
+- Created `00-Daily-Digests/2026-12-01.md` with five source-bounded findings and a public-data-only team handoff experiment.
+- Refreshed three durable pages: `01-Core-Ideas/Leadership Lab Crowd Model.md`, `02-Domains/Work.md`, and `06-Frameworks/AI Field Experiment Evidence.md`.
+- Added two articles to `05-Source-Library/Articles.md` and two preprints to `05-Source-Library/Papers.md`; appended four distinct records to `sources/sources.jsonl`; linked digest from `Home.md`.
+- Safety-benchmark paper read at RSS-abstract level, not full-text verified. No email sent and no cron configuration changed.

@@ -190,5 +190,9 @@ This sharpens the junior-pathway concern above: the cost of delegation includes 
 
 For a hiring pilot, record the job-related criterion, supporting quotation, missing evidence, reason to defer and authorized human decision-maker. Audit equivalent phrasings and disparate effects before any deployment, with employment/legal review and no applicant records in unapproved tools. [[Human Review Checkpoints]] and [[Balanced Governance]] should treat an abstention as a legitimate outcome, not a failed automation.
 
+### Shared capability is not the same as shared work (2026-12-01)
+
+[Mollick's organizational AI analysis](https://www.oneusefulthing.org/p/the-organizational-ai-gap) distinguishes capable private assistants from coordinated teams. His four proposed configurations—AI teammate, shared skills, delegated agent-run work and organizational operating system—differ in how much authority and workflow redesign they require. His reported AI-teammate examples illustrate a practical risk: a correct answer can still expose a draft prematurely or route a minor request to the wrong person. For a district or workplace pilot, define who can assign work, who may see drafts, when a human must approve release, and whether time saved merely shifts review work to someone else. Record team-level quality and handoff burden, not individual prompt counts. This is a framework and reported examples, not a controlled estimate of productivity gains. See [[Leadership Lab Crowd Model]], [[AI Field Experiment Evidence]] and [[Human Review Checkpoints]].
+
 ## Tags
 #future-of-work #augmentation #practical-ai #human-agency
