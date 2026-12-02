@@ -11,6 +11,7 @@ Creative agency — the ability to earn a living from creative work, to control 
 For the Superagency thesis, this is a test case: can AI expand creative agency (by giving creators new tools) or does it concentrate creative agency in platform owners (by letting them scale production without creators)?
 
 ## Best Supporting Sources
+- Miles Klee, [Major Artists and Creatives Are Pissing Off Fans With AI](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/) (WIRED, Dec. 1, 2026) — reported backlash to named artists' uses of AI. Distinguish an artist choosing AI in postproduction from rights holders using a creator's IP without consent; audience reaction alone does not establish a rights violation. See [[Creativity]] and [[Digital Fiduciary Duty]].
 - Miles Klee, "Amazon Is Making an AI-Animated 'Good Advice Cupcake' TV Show. Its Original Creator Is Furious" (WIRED, May 29, 2026) — https://www.wired.com/story/amazon-is-making-an-ai-animated-good-advice-cupcake-tv-show-its-original-creator-is-furious/
 - Jacob Erickson, "Who Does Your AI Work For? Designing Conversational Agents as Digital Fiduciaries" (ACM CUI '26) — https://arxiv.org/abs/2605.28908 — the fiduciary design framework applies to creative production as well
 

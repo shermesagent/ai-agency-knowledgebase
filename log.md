@@ -2533,3 +2533,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Refreshed three durable pages: `01-Core-Ideas/Leadership Lab Crowd Model.md`, `02-Domains/Work.md`, and `06-Frameworks/AI Field Experiment Evidence.md`.
 - Added two articles to `05-Source-Library/Articles.md` and two preprints to `05-Source-Library/Papers.md`; appended four distinct records to `sources/sources.jsonl`; linked digest from `Home.md`.
 - Safety-benchmark paper read at RSS-abstract level, not full-text verified. No email sent and no cron configuration changed.
+
+## [2026-12-02] update | Daily AI agency research curator
+- Created `00-Daily-Digests/2026-12-02.md`: five findings and a privacy-safe voice-and-framing experiment.
+- Updated `01-Core-Ideas/Digital Fiduciary Duty.md`, `02-Domains/Home Server AI Agents.md`, `03-Arguments/AI and Creator Rights.md`, and `04-Use-Cases/AI Writing Partners.md` with source-grounded caveats and cross-links.
+- Added five source records to `sources/sources.jsonl`; updated `05-Source-Library/Articles.md` and `05-Source-Library/Papers.md`; linked the digest from `Home.md`.
+- Sources: Hirst et al. arXiv:2612.00670; Hsueh et al. arXiv:2612.00474; Anthony Lydgate and Miles Klee (WIRED); Zvi Mowshowitz (Don't Worry About the Vase). Preliminary research and commentary are labeled separately from reporting.
