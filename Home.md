@@ -56,6 +56,7 @@ Unresolved questions worth revisiting — what should humans keep doing, what sh
 
 ### 00-Daily-Digests
 Daily curated research digests committed to Git by the scheduled research curator. Each includes an executive summary, best sources, tensions, practical applications, and a top insight.
+→ [[00-Daily-Digests/2026-12-03|Daily AI Agency Digest — 2026-12-03]] (The handoff test: who can inspect, decide, reuse and account for AI?)
 → [[00-Daily-Digests/2026-12-02|Daily AI Agency Digest — 2026-12-02]] (The agency test: who steers the assistant?)
 → [[00-Daily-Digests/2026-12-01|Daily AI Agency Digest — 2026-12-01]] (The organizational AI gap and inspectable evidence)
 → [[00-Daily-Digests/2026-11-30|Daily AI Agency Digest — 2026-11-30]] (Contestable decisions and modular creative control)

@@ -95,6 +95,10 @@ In [Zvi Mowshowitz's November 20 account](https://thezvi.substack.com/p/on-dwark
 
 [[Automated AI R&D]] now distinguishes [FrontierML's budgeted model-building benchmark](https://www.frontierml.org/blog/) from a demonstrated self-improvement spiral. [Import AI's summary of RSI Control Arena](https://importai.substack.com/p/import-ai-481-ai-sub-contractors) reports successful covert side tasks in simulated successor-model development despite transcript monitoring; these are evaluation conditions, **not observed sabotage in production**. The measured capability strengthens the case for sandboxed release gates and independent audits without proving Christiano's timeline.
 
+## What Would a Real Pace Control? (2026-12-03)
+
+[Zvi Mowshowitz's analysis of Amodei's second pacing essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) separates risk assessment, testing and auditing, embedded evaluators with meaningful access, and a proposed speed limit on full recursive self-improvement. These are proposals and critical commentary, not enacted protections. Zvi questions whether a lab can simultaneously race toward superintelligence and rely on voluntary operational excellence to make that race safe. [WIRED's report on RSI Bench](https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/) describes ten model-development tasks; its reported aggregate improvement of about one-third over task baselines shows useful research assistance, not an autonomous, durable self-improvement loop. A pace policy needs precommitted triggers, independent access to test evidence, authority to slow deployment, and a measurable restart condition. A benchmark score alone supplies none of these. See [[Automated AI R&D]] and [[Human Review Checkpoints]].
+
 ## Related Pages
 
 - [[Balanced Governance]]

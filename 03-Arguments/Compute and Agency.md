@@ -142,6 +142,10 @@ Extend the host-community ledger above with **incumbency effects**: compare exis
 
 **Agency test:** for any claimed compute breakthrough, require verified end-to-end energy per completed task, full optimization cost, reproducible correctness, hardware availability and whether savings reach smaller users rather than only infrastructure owners. Pair [[Superagency]]'s access promise with [[The Judge Problem]]'s measurement discipline. **Why this matters:** better compute economics can widen access, but neither a photonic pilot nor a kernel leaderboard demonstrates that distributional outcome by itself.
 
+## Carbon Accounting Is Part of Access (2026-12-03)
+
+[WIRED reports](https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/) that ClientEarth and Leitmotiv filed a complaint with UN human-rights mechanisms about OpenAI's emissions disclosure and mitigation. The complaint's climate claims are allegations, not a finding by the UN; the report includes OpenAI's response about clean-energy partners. Leased data-center capacity makes attribution across model developers, infrastructure providers and utilities especially important. When comparing AI services, ask for an auditable emissions boundary (direct operations, purchased power and material supply-chain emissions), the time period, and who bears local grid costs. Lack of comparable disclosure is an evidence gap, not proof of a specific emissions total. Connect [[Responsible Deployment]]'s externality ledger to [[AI and Inequality]]'s distributional question.
+
 ## Related Pages
 - [[AI and Inequality]]
 - [[Balanced Governance]]

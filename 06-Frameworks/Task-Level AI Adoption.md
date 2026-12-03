@@ -154,6 +154,10 @@ Add a two-time-point review to the existing classification: before rollout and a
 - Workers and users should be involved in the classification, not merely managed by it.
 - **The engagement barrier (June 2026):** Task-level classification assumes people will use the AI if the task is appropriate. Stanford SCALE research (June 2026) found this assumption is wrong — students given access to AI tutors used them for just 2-5 minutes per week. The engagement gap is a distinct barrier from the technical, organizational, and trust barriers already in the framework. A task can be clearly appropriate for augmentation and still generate zero benefit if nobody uses the tool. The practical response: task-level adoption frameworks must add an engagement dimension — before classifying a task as "augment" or "automate," verify that the intended users actually want to use the AI for that task.
 
+## Handover Is a Distinct Adoption Task (2026-12-03)
+
+[Capable Agents, Sticky Tools](https://arxiv.org/abs/2612.02884) uses an LLM-agent simulation inspired by a South Korean public-sector champion program. It contains no actual program data or policy evaluation. Within its simulated high-workload tests, tool creation and direct handover stalled before colleague reuse; passive catalogue listings alone did not produce broad diffusion. This is a hypothesis generator, not evidence that real district champions fail. For a bounded, voluntary team pilot, log four separate steps: a task owner tests a tool; a peer receives a timely demonstration; that peer executes it on an approved task; the peer can maintain or abandon it. Record training and support time as costs, and compare to existing workflow quality before recommending rollout. Keep district data in approved systems. See [[Work]] and [[Responsible Deployment]].
+
 ## Related Pages
 - [[Work]]
 - [[AI Use Case Evaluation Rubric]]

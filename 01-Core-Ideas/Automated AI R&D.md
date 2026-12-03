@@ -76,6 +76,10 @@ This adds an accountability gate to the earlier reproducibility/disclosure proto
 
 [Petrichor Bio's site](https://petrichorbio.com/) describes a planned laboratory that records cellular experiments for model learning, starting with cancer; [Import AI](https://importai.substack.com/p/import-ai-481-ai-sub-contractors) discusses the broader vision of model-directed physical experiments. This is a vendor plan, **not evidence of a functioning autonomous wet lab or cures**. Before connecting a research agent to a physical process, require a human-approved experiment envelope, biosecurity screening, sample provenance, and a physical stop path. See [[Responsible Deployment]] and [[AI-Augmented Scientific Collaboration]].
 
+## A Bounded Benchmark Is Not a Closed Loop (2026-12-03)
+
+[WIRED's account of Scale AI's RSI Bench](https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/) describes ten model-building subtasks and reports that the strongest tested models improved aggregate task baselines by roughly one-third. The same report says models struggle with persistence and novel research when stuck. These are reported benchmark findings, not a measured rate of recursive capability growth; neither the earlier PostTrainBench+ result nor this benchmark demonstrates a fully autonomous improvement cycle. Track task gain, independent validation, iteration persistence, and human intervention separately. [[Pacing the Frontier]] explains why governance triggers should follow demonstrated loop-closing ability rather than one headline score; [[The Judge Problem]] asks whether the evaluation is measuring the right thing.
+
 ## Related Pages
 - [[Balanced Governance]]
 - [[Responsible Deployment]]

@@ -2539,3 +2539,10 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated `01-Core-Ideas/Digital Fiduciary Duty.md`, `02-Domains/Home Server AI Agents.md`, `03-Arguments/AI and Creator Rights.md`, and `04-Use-Cases/AI Writing Partners.md` with source-grounded caveats and cross-links.
 - Added five source records to `sources/sources.jsonl`; updated `05-Source-Library/Articles.md` and `05-Source-Library/Papers.md`; linked the digest from `Home.md`.
 - Sources: Hirst et al. arXiv:2612.00670; Hsueh et al. arXiv:2612.00474; Anthony Lydgate and Miles Klee (WIRED); Zvi Mowshowitz (Don't Worry About the Vase). Preliminary research and commentary are labeled separately from reporting.
+
+## [2026-12-03] update | Daily AI agency curation
+- Created `00-Daily-Digests/2026-12-03.md`: five findings and a public-data-only handoff experiment.
+- Updated `01-Core-Ideas/Automated AI R&D.md`, `02-Domains/Education.md`, `03-Arguments/Pacing the Frontier.md`, `03-Arguments/Compute and Agency.md`, and `06-Frameworks/Task-Level AI Adoption.md` (four last committed more than seven days ago); refreshed `Home.md`.
+- Added three article/newsletter records to `05-Source-Library/Articles.md` and two preprints to `05-Source-Library/Papers.md`; appended five structured records to `sources/sources.jsonl`.
+- Distinguished benchmark performance from self-improvement loops, simulated diffusion from field evidence, coded discussion shifts from learning gains, and climate allegations from findings. Recommended future pages only contingent on additional field evidence.
+- Source limitations: champion preprint accepted on abstract-level evidence; commentary treated as interpretation, not verified policy. No student data used. No email or cron changes.
