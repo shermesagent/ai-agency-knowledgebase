@@ -2546,3 +2546,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Added three article/newsletter records to `05-Source-Library/Articles.md` and two preprints to `05-Source-Library/Papers.md`; appended five structured records to `sources/sources.jsonl`.
 - Distinguished benchmark performance from self-improvement loops, simulated diffusion from field evidence, coded discussion shifts from learning gains, and climate allegations from findings. Recommended future pages only contingent on additional field evidence.
 - Source limitations: champion preprint accepted on abstract-level evidence; commentary treated as interpretation, not verified policy. No student data used. No email or cron changes.
+
+## [2026-12-04] update | Daily AI agency research curator
+- Created `00-Daily-Digests/2026-12-04.md`: five findings, source limitations, counterarguments and a public-information boundary experiment.
+- Updated five durable pages: `03-Arguments/AI and Inequality.md`, `06-Frameworks/Sandbox Integrity.md`, `02-Domains/Work.md`, `02-Domains/Education.md`, `06-Frameworks/Agentic Verification.md`; refreshed `Home.md`.
+- Added five primary preprints to `05-Source-Library/Papers.md` and appended five rich source records to `sources/sources.jsonl`.
+- All five sources are preprints; abstract-level claims are not treated as field-validated deployments. No student or applicant data used. No email or cron change.

@@ -428,3 +428,9 @@ In a single-institution design course with eight teams (21 participants), [Mokry
 
 ## Tags
 #ai-education #human-agency #practical-ai #responsible-ai
+
+## The Invisible Repair Behind a Live Lesson (2026-12-04)
+
+[Wei, Xing and Chow](https://arxiv.org/abs/2612.05573) used paired interviews from seven undergraduate art-and-design lecturer–student dyads to describe a feedback loop: when signs of confusion thin out, the instructor may tighten delivery, leaving students to seek clarification privately through peers, notes and outside media. The authors **propose**, rather than test, teacher-facing AI that surfaces cues and returns that hidden repair to the teaching loop. This small university qualitative study cannot establish a K–12 learning effect or identify a district-ready product.
+
+For a teacher-led, privacy-safe local experiment, ask a teacher to note where a publicly shareable lesson example prompted a clarifying question; invite voluntary, de-identified student feedback through an approved channel, then adjust the next explanation and measure unaided understanding. Select grade/course TEKS before building the lesson; do not transmit student work or identifiable feedback to an unapproved model. [[AI Tutors]] addresses personalized support, while [[Human Agency]] protects students' ability to question and the teacher's authority to repair. **Why it matters:** AI may be more useful as a signal to the teacher than as a replacement voice to the student.

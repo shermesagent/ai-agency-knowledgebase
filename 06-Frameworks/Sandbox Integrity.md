@@ -113,3 +113,9 @@ Operational check: inventory outbound GET/POST and indirect upload paths, block 
 ## Tags
 
 #governance #responsible-ai #ai-agents #home-server-ai
+
+## Restricted Tools Need Two Boundaries: Enforcement and Honest Disclosure (2026-12-04)
+
+[TagOut](https://arxiv.org/abs/2612.04470) removes restricted tool definitions and enforces a runtime allowed list while telling the model what is unavailable. Its authors report zero restricted calls and false promises across three evaluated agent domains, with fewer unnecessary refusals than prompt-only bans. The result is scoped to their tests: it does **not** prove resistance to all bypasses or safety of permitted tools. For a local agent, test a forbidden write or network call, verify the runtime rejects it, and inspect the user-facing response for any promise the agent cannot keep. [[Agentic Verification]] supplies the evidence trail and [[Human Review Checkpoints]] the stop owner.
+
+[Pan and Wang's MCP audit preprint](https://arxiv.org/abs/2612.04590) adds a provenance wrinkle: a correct reply may come from a fresh file read, a shared in-flight read, or a cache. In ten FastMCP runs, application-provided producer references survived the native cache path, whereas a stock cache flag could conflate who started work with who shared it. Record requester, producer and recipients (plus cache age) when freshness or authorization matters. This is an audit finding, not evidence of unauthorized operations. **Why it matters:** preventing calls and proving which allowed call supplied the answer are different obligations.

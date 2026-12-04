@@ -196,3 +196,9 @@ For a hiring pilot, record the job-related criterion, supporting quotation, miss
 
 ## Tags
 #future-of-work #augmentation #practical-ai #human-agency
+
+### A full workday is a harder test than one polished task (2026-12-04)
+
+[ORGWorld](https://arxiv.org/abs/2612.04464) simulates 56 nine-hour organizational workdays with handbooks, nine systems and 15 colleagues; a day passes only if all responsibilities are completed and no prohibited action occurs. Across 18 models the authors report a top score of 69.6% and 13 models under 20%. These are **simulated benchmark outcomes**, not field evidence of district productivity or safety. Combine the benchmark's all-obligations/no-prohibited-action lens with [[Task-Level AI Adoption]]: pilot a public-information workflow, log each handoff and prohibition, and require an authorized human to approve release. A correct first draft is not a completed workday. See [[Human Review Checkpoints]].
+
+[Di Vece et al.](https://arxiv.org/abs/2612.05930) show how iterative resume rewriting can move similarity-based applicant rankings even after unsupported claims are removed. A district hiring process should test ranking stability and job-related validity before trusting matching scores; do not infer actual disparate impact from this simulation. See [[AI and Inequality]]. **Why this matters:** optimization for a proxy and completion of a real institutional obligation are different targets.

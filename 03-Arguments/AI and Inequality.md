@@ -240,3 +240,9 @@ The new inequality gate is tool choice: access to *some* writing AI does not mea
 
 ## Tags
 #human-agency #risk #governance
+
+## When Every Applicant Can Optimize, Ranking Becomes Less Informative (2026-12-04)
+
+[Di Vece and colleagues](https://arxiv.org/abs/2612.05930) simulated repeated LLM rewrites of real pre-ChatGPT resumes against job postings in eight occupations. Under their **resume–job similarity proxy**, a single rewrite displaced more than half of the top five candidates in a pool of 20. Their sentence check flagged 37–74% of rewritten content as unsupported; removing or replacing it undid nearly all apparent match improvement, but more than a third of the original top five remained displaced. This is a preprint simulation, **not a finding about real hiring outcomes or subgroup discrimination**.
+
+The inequality issue is no longer simply who can write a polished resume. If screening rewards optimization, applicants with repeated access to tailoring may crowd out signals of actual qualifications even when statements are verified. A fairer pilot must compare job-related evidence and ranking stability under equivalent rewriting opportunities, with a qualified human reviewing decisions and a separate disparate-impact audit. Never put applicant files into unapproved AI tools. [[Work]] connects the hiring workflow; [[Human Review Checkpoints]] names the decision owner. **Why it matters:** reducing the cost of applying can broaden access while simultaneously making the sorting mechanism less trustworthy.

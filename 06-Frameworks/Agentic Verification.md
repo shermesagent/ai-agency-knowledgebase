@@ -213,3 +213,7 @@ Add a **conflict gate** to the evidence protocol: record the retrieved claim and
 ## Tags
 
 #verification #agents #responsible-ai #frameworks #superagency
+
+## Provenance for Shared and Cached Agent Work (2026-12-04)
+
+[Pan and Wang](https://arxiv.org/abs/2612.04590) distinguish the request that initiated work, the tool call that performed it and requests that received its result. In ten FastMCP runs, producer references survived native caching, but an ordinary cache flag merged at least one shared in-flight caller with the producer. A passing content check therefore does not answer a freshness or authorization question. For consequential tool results, capture producer call ID, requester and recipients, source/version or cache timestamp, then compare the shipped answer to that evidence. Missing provenance is **unknown**, not proof of a prohibited action. [[Sandbox Integrity]] defines the boundary; [[Human Review Checkpoints]] decides when an uncertain result must be re-read. **Why it matters:** a correct cached answer can still be the wrong answer for today's decision.
