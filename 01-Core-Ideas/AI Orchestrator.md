@@ -149,6 +149,12 @@ The proposed Publication Authority / PAC-2026 model treats publication as a sing
 
 → Source: arXiv 2609.17631; [[Agentic Verification]]; [[00-Daily-Digests/2026-09-17]]
 
+## Keep the Handoff and the Metric Contestable (2026-12-05)
+
+The orchestrator's specification is incomplete unless it names the point where a person can stop or redirect the agent. [Zvi's “Being Against Handoverism”](https://thezvi.substack.com/p/being-against-handoverism) raises the extreme case of surrendering human control, but the everyday version is easier to test: can an operator inspect the proposed action, deny it and recover from it without asking the agent's permission? Build that question into each handoff and record the answer. [[Strongest AI Risk Arguments]] · [[Human Review Checkpoints]].
+
+The scorecard also needs a human outcome. [Thompson's agentic-commerce analysis](https://stratechery.com/2026/agentic-commerce-and-cart-construction/) illustrates how a checkout-only definition can miss agent assistance earlier in a journey; conversely, counting every assisted discovery as a win could overclaim value. For a district-facing workflow, track what the human understood, corrected and authorized—not just agent activity or drafts produced. These are transferable design questions, not evidence that commerce outcomes generalize to schools. [[Deployment Wall]] · [[AI Field Experiment Evidence]].
+
 ## Related Concepts
 
 - [[Co-Intelligence]] — Ethan Mollick's framework for living and working with AI as a coworker, co-teacher, and coach, not merely a tool

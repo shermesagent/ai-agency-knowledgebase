@@ -1,5 +1,11 @@
 # Articles
 
+## 2026-12-05 — Control, cryptography and agent measurement
+- [Zvi Mowshowitz, “Being Against Handoverism” (Dec 4)](https://thezvi.substack.com/p/being-against-handoverism) — opinion essay on retaining human control as systems become more capable; useful as a test of accountable stop authority, not a measured forecast. [[Strongest AI Risk Arguments]] · [[AI Orchestrator]]
+- [Zvi Mowshowitz, “AI Makes Breakthroughs in Cryptography” (Dec 5)](https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography) — distinguishes warnings and reported research advances from unsubstantiated claims of already-broken encryption; verify migration guidance with primary security authorities. [[Strongest AI Risk Arguments]]
+- [Ben Thompson, “Agentic Commerce and Cart Construction” (Nov 30)](https://stratechery.com/2026/agentic-commerce-and-cart-construction/) — disputes checkout-only definitions of agentic shopping and examines provider-reported activity; a measurement analogy, not school-system evidence. [[Deployment Wall]] · [[AI Orchestrator]]
+- [Stratechery, “Agent Questions” (Dec 4)](https://stratechery.com/2026/agent-questions/) — weekly editorial roundup of agentic commerce and AWS's platform strategy; technical security claims require separate verification. [[Deployment Wall]]
+
 ## 2026-12-03 — Self-improvement, pacing and climate accountability
 - [Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)](https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/) — Will Knight, WIRED, 2026-12-02; reliability 4/5 (reported benchmark), relevance 5/5. RSI Bench covers ten R&D tasks; aggregate gains over baselines do not establish an autonomous self-improvement loop. [[Automated AI R&D]], [[Pacing the Frontier]].
 - [On Dario’s Second Pacing the Frontier Essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) — Zvi Mowshowitz, 2026-12-02; reliability 3/5 (critical commentary), relevance 5/5. Analyzes risk assessments, audits, embedded evaluators and proposed RSI speed limits; advocacy and proposals are not enacted safeguards. [[Pacing the Frontier]], [[Balanced Governance]].

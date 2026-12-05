@@ -70,6 +70,12 @@ The risk extends beyond security screening: high-stakes school or workplace AI m
 
 [Comprehension Audits](https://arxiv.org/abs/2610.10064) proposes one answer: independent explanation checks with a remediation gate. It is a research proposal rather than a demonstrated fix; cost, auditor independence and ritualized compliance are serious objections. Contrast [[Automated AI R&D]] with [[Optimism Without Naivety]]: pace where oversight cannot keep up, pilot where bounded evidence and a working stop are available. **Why it matters:** risk analysis should produce an auditable decision right rather than a prediction treated as fact. See [[00-Daily-Digests/2026-10-08]].
 
+## A Handoff Without an Accountable Stop (2026-12-05)
+
+[Zvi Mowshowitz's December 4 essay](https://thezvi.substack.com/p/being-against-handoverism) calls the prospect of ceding consequential decisions to more capable AI systems “handoverism.” His argument is a normative warning, not evidence that any lab has adopted a formal handoff plan. The operational question is sharper than the slogan: who retains authority to inspect, reject, pause and reverse AI-generated proposals as the systems become more capable? Reporting an approval rate without testing those powers can make human oversight decorative. [[AI Orchestrator]] and [[Human Review Checkpoints]] supply the bounded-work alternative; [[Deployment Wall]] explains why real institutions may fail to implement it. **Counterargument:** refusing all increasingly capable systems also sacrifices benefits; the appropriate threshold should depend on irreversibility, auditability and the quality of the actual stop mechanism, not only on an AI-capability label.
+
+[Mowshowitz's December 5 cryptography overview](https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography) distinguishes reported non-public advances and migration warnings from claims that deployed encryption has already been “cracked.” Treat the former as a reason for a qualified security team to review asset inventory and cryptographic transition plans; do not repeat the latter as established fact. This is also a communication-risk case: vague signals can trigger both complacency and panic. See [[Reasoning Trace Theft]] for a different, narrower security failure mode; neither one proves the other.
+
 ## Related Pages
 - [[Optimism Without Naivety]]
 - [[Balanced Governance]]

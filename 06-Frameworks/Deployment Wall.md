@@ -42,6 +42,12 @@ The wall also meets the governance literature: the evaluation infrastructure nee
 - **Stage models can excuse inaction** ("we're stuck in stage 2") — the diagnostic is a lever for investment in measurement and redesign, not a reason to wait.
 - The Google and Meta data points are single quarters; trend claims need more quarters before they harden.
 
+## New Stress Tests: Measurement and Containment (2026-12-05)
+
+In [“Agentic Commerce and Cart Construction”](https://stratechery.com/2026/agentic-commerce-and-cart-construction/), Ben Thompson argues that counting only purchases completed by an agent may miss the agent's contribution to discovery and choice. The quoted Stripe and Shopify Black Friday figures describe provider-reported activity, not independent proof of durable consumer value or net sales. For an institutional pilot, specify *which stage* AI changes—discovery, recommendation, drafting, approval or execution—and measure the human outcome separately from a convenient transaction counter. [[AI Field Experiment Evidence]] and [[The Comprehension Bottleneck]] are the safeguards against a good-looking proxy masking the wall.
+
+[Stratechery's December 4 weekly roundup](https://stratechery.com/2026/agent-questions/) highlights AWS's claimed full-stack agent infrastructure and a newly released open-weights model; it is an editorial summary, not an independent security evaluation of the stack. When evaluating such platforms, put containment, identity, logging, rollback and a human decision owner into the procurement test before equating a coherent platform pitch with a deployed workflow. The related [December 2 update](https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/) is mostly paywalled in the accessible extract, so technical details remain unverified here. [[AI Orchestrator]] · [[Balanced Governance]].
+
 ## Related Pages
 
 - [[Adoption Readiness Checklist]] — the readiness instrument for crossing the wall
