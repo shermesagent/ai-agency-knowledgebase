@@ -2552,3 +2552,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated five durable pages: `03-Arguments/AI and Inequality.md`, `06-Frameworks/Sandbox Integrity.md`, `02-Domains/Work.md`, `02-Domains/Education.md`, `06-Frameworks/Agentic Verification.md`; refreshed `Home.md`.
 - Added five primary preprints to `05-Source-Library/Papers.md` and appended five rich source records to `sources/sources.jsonl`.
 - All five sources are preprints; abstract-level claims are not treated as field-validated deployments. No student or applicant data used. No email or cron change.
+
+## [2026-12-06] update | Contested curation and calibrated security warnings
+- Created [[00-Daily-Digests/2026-12-06]] from two new WIRED reports; five distinct findings and a non-sensitive signal-to-action experiment.
+- Updated [[The AI Slop Backlash]], [[The Disclosure Effect]], and [[Public Trust and AI]] with attributed claims, open verification limits, and reciprocal cross-links. All three last committed before 2026-11-29.
+- Updated [[Articles]] with both sources, appended two source records to `sources/sources.jsonl`, and linked digest from `Home.md`.
+- Sunday check: new digest link and JSONL parsed; full touched-page scan surfaced 15 older unresolved wikilink targets in `Home.md` and `Articles.md` (none introduced by this run). Deferred unrelated link cleanup. No external email sent.

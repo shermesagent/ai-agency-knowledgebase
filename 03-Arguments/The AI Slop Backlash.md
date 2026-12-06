@@ -48,6 +48,12 @@ The narrow governance lesson is sharper than an AI-content label: disclosure tha
 
 The cost of slop here is not just weak copy; it is *unconsented review work* imposed on editors and sources. A byline or AI label does not itself name the person accountable for outreach or factual corrections. The better boundary is a named human sender, a recipient-acceptable contact channel, claim-level evidence and a correction route. Preserve accessible alternatives to phone-only gatekeeping. This connects [[The Disclosure Effect]]'s limits of identity labels with [[Human Review Checkpoints]] before external contact.
 
+## Tidal's Exclusion Policy: Choice Versus Detection (2026-12-06)
+
+[WIRED reports](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/) that Tidal plans to begin removing tracks it deems wholly AI-generated on December 9 and reject future uploads. Its estimate of **29 million existing tracks** and its **43% of submitted tracks** over the preceding three months are company-reported figures, not an independent audit; removal was announced, not completed at publication. Tidal says demonetization alone did not halt uploads. It is using Ircam Amplify detection and offers artists an appeal. The detector's claimed false-positive rate below 0.02% is a vendor claim, not independently validated here.
+
+Unlike a universal AI ban, a clearly labeled human-curated catalog can create *listener choice* across platforms. But false positives, disputed definitions of “wholly generated,” and appeal capacity become governance questions at this scale. [[AI and Creator Rights]] asks whether human-assisted creators keep access; [[The Disclosure Effect]] asks whether the label tells listeners what they actually want to know. **Why this matters:** content abundance can make human curation a service, provided exclusion is contestable and not confused with proof of artistic worth.
+
 ## Related Pages
 - [[Creativity]]
 - [[AI and Creator Rights]]

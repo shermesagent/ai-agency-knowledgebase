@@ -75,6 +75,12 @@ The proposal is **Provenance Density** — an interface showing the density of v
 
 The distinction complements, but does not replicate, the persuasion experiment above: one tests what an audience learns about intent; the other asks what the *author* can warrant. [WIRED's editor interviews](https://www.wired.com/story/ai-agents-are-trying-to-be-journalists-now/) make a practical corollary visible: an agent announcing itself still may not identify who authorized its outreach or owns corrections. Before an AI-assisted report or public claim is released, pair identity/purpose disclosure with a claim-to-evidence and named-reviewer trail. See [[The AI Slop Backlash]] and [[Human Agency]].
 
+## A Label, an Exclusion Rule, and a Public Warning Are Different Signals (2026-12-06)
+
+[WIRED's Tidal reporting](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/) describes a platform choosing to *exclude* tracks classified as wholly AI-generated rather than simply label them. That is a catalog promise to listeners, not evidence that every included track is human-made: the platform relies on a detector (whose reported error rate comes from its vendor) and an artist appeal. A user-facing signal should say what rule it represents, who makes the determination, and how to challenge it. See [[The AI Slop Backlash]] and [[AI and Creator Rights]].
+
+[WIRED's encryption reporting](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/) shows the inverse failure: suggestive expert teasers and rumor were taken as signals of an existing cryptographic break, although the reported research did not substantiate the circulating claim that 2048-bit RSA had been cracked. This is not a case against timely disclosure; it is a case for calibrated statements that name the affected system, the status of evidence, and the next verified action. The cross-domain lesson is an inference, not a measured effect of a particular label. [[Public Trust and AI]] connects the signal to institutional accountability. **Why this matters:** transparency without scope and recourse can create either false certainty or needless panic.
+
 ## Related Pages
 
 - [[Cognitive Surrender]]

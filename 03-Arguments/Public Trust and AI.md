@@ -195,6 +195,12 @@ The July removal of 13 named apps showed that takedown authority exists; this in
 
 [MIT Technology Review's public-records reporting](https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/) shows how cheap AI-assisted requests and commercial data collection can raise demand on small public offices; throttling responses can protect staff time yet weaken a public right. Separately, [WIRED reports](https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/) that a UK FCA official said Meta declined a proposed joint sandbox test of its Muse agent before rollout. Meta says it has engaged constructively with regulators, and a declined joint test is not proof of legal noncompliance or product harm. Still, inviting oversight *before* a large release, and funding the institutions expected to handle AI-enabled demand, are more meaningful trust signals than disclosure language alone. See [[Government and Civic Life]] and [[Balanced Governance]]. **Why this matters:** public legitimacy depends on an actionable ability to inspect, contest and obtain a response.
 
+## The Cost of Vague Security Signals (2026-12-06)
+
+[Lily Hay Newman's WIRED report](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/) traces a week of cryptography speculation: ominous announcements, rumors of a broken 2048-bit RSA system, and later clarification that the public findings had not supported that rumor. The piece distinguishes a theoretical, impractical attack on lattice-based post-quantum systems from separate reported research into classical cryptography. It also reports NIST urging organizations to accelerate *planned* post-quantum transitions. Neither the article nor rumor establishes that deployed encryption is already broken.
+
+For a school system, the governance response is to let authorized IT staff inventory cryptographic dependencies, check primary NIST/vendor advisories, and record a phased migration decision—not disable encryption or change production settings on social-media speculation. [[The Disclosure Effect]] explains why a signal without scope misleads; [[Balanced Governance]] keeps caution proportional to the demonstrated threat. **Why this matters:** trust depends on accurately distinguishing a research result, an official recommendation, and an unverified claim while preserving an actionable correction path.
+
 ## Related Pages
 - [[Optimism Without Naivety]]
 - [[Case for AI Optimism]]

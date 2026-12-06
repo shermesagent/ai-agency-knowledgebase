@@ -1,5 +1,9 @@
 # Articles
 
+## 2026-12-06 — Contested curation and calibrated security warnings
+- [Tidal Is Building a Safe Haven From AI Music Slop](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/) — Reece Rogers, WIRED, 2026-12-06; reported platform policy; reliability 4/5, relevance 5/5. Announced Dec 9 exclusion of tracks deemed fully AI-generated; 29 million estimated, not yet removed. Platform-volume and detector-error figures are company/vendor claims; appeal available. [[The AI Slop Backlash]] · [[The Disclosure Effect]].
+- [Vagueposting Is Fueling Encryption Panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/) — Lily Hay Newman, WIRED, 2026-12-05; security reporting; reliability 4/5, relevance 5/5. Differentiates theoretical post-quantum research, unsupported RSA-break rumor, and NIST's urged planned migration; not evidence deployed encryption is broken. [[Public Trust and AI]] · [[The Disclosure Effect]].
+
 ## 2026-12-05 — Control, cryptography and agent measurement
 - [Zvi Mowshowitz, “Being Against Handoverism” (Dec 4)](https://thezvi.substack.com/p/being-against-handoverism) — opinion essay on retaining human control as systems become more capable; useful as a test of accountable stop authority, not a measured forecast. [[Strongest AI Risk Arguments]] · [[AI Orchestrator]]
 - [Zvi Mowshowitz, “AI Makes Breakthroughs in Cryptography” (Dec 5)](https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography) — distinguishes warnings and reported research advances from unsubstantiated claims of already-broken encryption; verify migration guidance with primary security authorities. [[Strongest AI Risk Arguments]]
