@@ -1,5 +1,8 @@
 # Family and Personal Life
 
+## December 7, 2026 — Child-facing AI needs a product-level stop gate
+[WIRED's December 4 report on AI toys](https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/) describes Amazon removing several AI-toy brands from its US storefront, proposed or enacted state restrictions, and reported safety tests in which some toys produced age-inappropriate or dangerous responses. The report also raises recording, camera and attachment concerns; its reported incidents do not establish that every product or interaction is unsafe. Before recommending a connected toy to a family or school, verify its current availability, age rules, data retention, camera/microphone permissions, and an independently observable stop/off mechanism. A child's ability to walk away and reach a person matters more than a fluent companion voice. Connect [[Human Agency]] and [[Balanced Governance]]: a parent's consent and a child's developmental interests cannot be replaced by a generic model guardrail. Do not trial this with children or upload child audio for an informal test.
+
 ## Core Idea
 Personal AI can help with learning, planning, finances, health questions, household logistics, creativity, and family communication when it remains aligned with human priorities — but children are AI's most overlooked stakeholders, and the empathy gap in AI chatbots poses distinct risks that families must actively manage.
 

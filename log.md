@@ -2558,3 +2558,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated [[The AI Slop Backlash]], [[The Disclosure Effect]], and [[Public Trust and AI]] with attributed claims, open verification limits, and reciprocal cross-links. All three last committed before 2026-11-29.
 - Updated [[Articles]] with both sources, appended two source records to `sources/sources.jsonl`, and linked digest from `Home.md`.
 - Sunday check: new digest link and JSONL parsed; full touched-page scan surfaced 15 older unresolved wikilink targets in `Home.md` and `Articles.md` (none introduced by this run). Deferred unrelated link cleanup. No external email sent.
+
+## [2026-12-07] ingest | Comprehension, decision provenance, rehearsal and child-facing safeguards
+- Sources: Kalff & Simbeck (arXiv:2612.06582); DecisionDiff (arXiv:2612.06879); PEER HELPER (arXiv:2612.06646); Charara and Graff (WIRED, Dec 4 and Dec 7). Preprints and contested claims are labeled as such.
+- Created: 00-Daily-Digests/2026-12-07.md.
+- Updated: 01-Core-Ideas/Human Agency.md; 02-Domains/Family and Personal Life.md; 03-Arguments/Balanced Governance.md; 06-Frameworks/Adoption Readiness Checklist.md; 05-Source-Library/Papers.md; 05-Source-Library/Articles.md; Home.md; sources/sources.jsonl; log.md.
+- Research transfer limit: HR study, conference-review prototype and university advising feedback are not K–12 outcome evidence. Practical drill uses only fictional, non-student inputs.

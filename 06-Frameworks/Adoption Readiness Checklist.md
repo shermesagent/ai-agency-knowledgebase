@@ -1,5 +1,8 @@
 # Adoption Readiness Checklist
 
+## December 7, 2026 — Test the reviewer and the rehearsal loop
+For an AI-assisted decision, add a **comprehension gate**: on an approved non-sensitive example, the named human reviewer must identify the recommendation's relevant factors, one reason to challenge it, and how to record a modified or rejected outcome. [An HR-dashboard experiment with 410 managers](https://arxiv.org/abs/2612.06582) found that explanation types and AI literacy affected understanding differently; do not assume that an explanation panel alone is oversight. [DecisionDiff](https://arxiv.org/abs/2612.06879) supplies a proposed accept/modify/reject/defer trace, but its synthetic conformance checks do not validate decision quality. For training rather than live decisions, [PEER HELPER](https://arxiv.org/abs/2612.06646) uses simulated advisee role-play and structured debriefs; its formative feedback from 11 participants does not show improved advising outcomes. A safe first pilot uses role-play or public/approved examples, a human debrief, and a pre-specified learning measure. See [[Human Agency]] and [[Balanced Governance]].
+
 ## Core Idea
 
 Adoption readiness asks whether the use case, data, people, guardrails, measurement plan, accountability, and feedback loop are clear enough to begin safely. But the Governance Inversion Layer (June 2026) adds a deeper question: does your governance actually enable control, or does it create the appearance of control while eroding operational capacity?

@@ -1,5 +1,9 @@
 # Articles
 
+## 2026-12-07 — Child-facing boundaries and contested claims
+- [AI Toys Are Facing Extinction This Christmas](https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/) — Sophie Charara, WIRED, 2026-12-04; reported investigation, reliability 4/5, relevance 5/5. Reports US storefront removals, state restrictions and safety/privacy concerns; check law and product status directly before operational decisions. [[Family and Personal Life]] · [[Balanced Governance]].
+- [The Potential Case—Sorry, Cases—Against Jensen Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/) — Garrett M. Graff, WIRED, 2026-12-07; investigative analysis, reliability 3/5, relevance 4/5. Discusses reported testimony, regulatory questions and a late corporate filing; allegations and forecasts must not be treated as findings of guilt. [[Balanced Governance]] · [[Public Trust and AI]].
+
 ## 2026-12-06 — Contested curation and calibrated security warnings
 - [Tidal Is Building a Safe Haven From AI Music Slop](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/) — Reece Rogers, WIRED, 2026-12-06; reported platform policy; reliability 4/5, relevance 5/5. Announced Dec 9 exclusion of tracks deemed fully AI-generated; 29 million estimated, not yet removed. Platform-volume and detector-error figures are company/vendor claims; appeal available. [[The AI Slop Backlash]] · [[The Disclosure Effect]].
 - [Vagueposting Is Fueling Encryption Panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/) — Lily Hay Newman, WIRED, 2026-12-05; security reporting; reliability 4/5, relevance 5/5. Differentiates theoretical post-quantum research, unsupported RSA-break rumor, and NIST's urged planned migration; not evidence deployed encryption is broken. [[Public Trust and AI]] · [[The Disclosure Effect]].

@@ -1,5 +1,8 @@
 # Human Agency
 
+## December 7, 2026 — An explanation must be understood, not merely displayed
+[Kalff and Simbeck's randomized experiment with 410 German HR managers](https://arxiv.org/abs/2612.06582) compared dashboard explanations and AI literacy. The authors report that feature-importance explanations consistently aided comprehension; counterfactuals produced mixed results, and model criteria could impair understanding for lower-literacy participants. This is an HR-interface study, not a validated K–12 intervention. The agency test for [[Balanced Governance]] and [[Adoption Readiness Checklist]] is whether the intended reviewer can correctly explain, question and overturn a recommendation, not whether a vendor can show an explanation panel. Test comprehension with approved, non-sensitive examples before relying on a dashboard; do not infer that a more confident user is a more accurate one.
+
 ## November 25, 2026 — The attention and choice test
 Learner agency has **task, cognitive and interaction** dimensions in a [small co-design workshop](https://arxiv.org/abs/2611.31573): an AI reflection prompt can protect reasoning while still taking away control of when to think. A separate [Calm Agent position paper and desktop prototype](https://arxiv.org/abs/2611.32009) proposes Delegate → Adjust → Check for background work so a user can return, understand state and change course. Neither source measures long-term agency gains. For [[AI Tutors]] and [[Responsible Deployment]], ask whether the person can decline an interruption, inspect what happened, and resume the task without losing context; protect attention without making oversight invisible.
 
