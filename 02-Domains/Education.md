@@ -1,5 +1,9 @@
 # Education
 
+## Demonstrate judgment, not merely permitted AI use (2026-12-08)
+
+[A four-year faculty interview study](https://arxiv.org/abs/2612.09002) followed 21 university faculty in mainland China across four annual waves (18 completed all waves). Faculty described students chaining models to generate, check, grade, and revise submissions that complied with disclosure rules but obscured independent disciplinary reasoning. This qualitative higher-education account cannot establish a K–12 effect size. For school assessments, pilot a short **student explanation of the key choice** alongside the submitted artifact and score it with the actual task rubric; distinguish authorized assistance from evidence that the student understands. Do not upload identifiable student work to unapproved systems. See [[Human Review Checkpoints]], [[The Comprehension Bottleneck]], and [[00-Daily-Digests/2026-12-08]].
+
 ## Standard-anchored teacher delegation (2026-11-23)
 
 [Farooq, Khan and Raza's Punjab study](https://arxiv.org/abs/2611.27533) interviewed 13 teachers, four administrators and one student and coded teachers' positions on twelve tasks. Nine teachers accepted AI drafts or substantial lesson-planning help, but none accepted AI-drafted learning objectives; teachers who accepted AI marking wanted explicit criteria. This **small, local qualitative study is not a district-wide preference estimate**. It suggests a practical school pilot: provide the actual adopted standard or assessment rubric before drafting, show output beside that standard, and budget teacher verification time. In Texas, map a draft to the exact applicable TEKS before use; the Pakistan study does **not** validate TEKS alignment. Preserve educator authority and student privacy; see [[AI Use Case Evaluation Rubric]] and [[Human Review Checkpoints]].

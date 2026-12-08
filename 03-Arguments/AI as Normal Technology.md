@@ -1,5 +1,9 @@
 # AI as Normal Technology
 
+## Ask what the answer is built on (2026-12-08)
+
+[A US county AI-search audit and preregistered experiment](https://arxiv.org/abs/2612.08402) report that generated summaries appeared frequently even where local information was sparse; in the experiment (N=1,971), participants perceived AI Overviews as more credible and relevant and clicked cited sources less. The audit queried 115 civic topics across more than 3,000 counties at two times. These are observed patterns in a specific search product and study, not evidence that all summaries are false. The normal-technology response is to retain a path from each consequential claim to an accessible primary source and inspect coverage quality before trusting the polish. [Optimization-modeling authors](https://arxiv.org/abs/2612.08245) make the parallel point that correct solver output cannot rescue a mistaken problem formulation. See [[The Comprehension Bottleneck]], [[Civic Life]], and [[00-Daily-Digests/2026-12-08]].
+
 ## Core Idea
 AI as normal technology means treating AI as powerful, socially important, fallible, and governable rather than as magic, destiny, or an alien superintelligence outside ordinary institutions.
 

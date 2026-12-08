@@ -56,6 +56,7 @@ Unresolved questions worth revisiting — what should humans keep doing, what sh
 
 ### 00-Daily-Digests
 Daily curated research digests committed to Git by the scheduled research curator. Each includes an executive summary, best sources, tensions, practical applications, and a top insight.
+→ [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-07|Daily AI Agency Digest — 2026-12-07]] (Understanding, provenance, and a real exit)
 → [[00-Daily-Digests/2026-12-06|Daily AI Agency Digest — 2026-12-06]] (Contested curation and calibrated warnings)
 → [[00-Daily-Digests/2026-12-05|Daily AI Agency Digest — 2026-12-05]] (Human stop authority and honest agent metrics)

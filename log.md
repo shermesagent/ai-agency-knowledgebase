@@ -2564,3 +2564,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created: 00-Daily-Digests/2026-12-07.md.
 - Updated: 01-Core-Ideas/Human Agency.md; 02-Domains/Family and Personal Life.md; 03-Arguments/Balanced Governance.md; 06-Frameworks/Adoption Readiness Checklist.md; 05-Source-Library/Papers.md; 05-Source-Library/Articles.md; Home.md; sources/sources.jsonl; log.md.
 - Research transfer limit: HR study, conference-review prototype and university advising feedback are not K–12 outcome evidence. Practical drill uses only fictional, non-student inputs.
+
+## [2026-12-08] update | The three-layer verification test
+- Created [[00-Daily-Digests/2026-12-08]] with five arXiv preprints and a low-stakes three-layer verification experiment.
+- Updated [[The Comprehension Bottleneck]], [[Responsible Deployment]], [[Education]], [[AI as Normal Technology]] and [[Balanced Governance]] with evidence and explicit limits.
+- Updated [[Papers]], Home.md navigation, and sources/sources.jsonl with five source records. Sources were reviewed from arXiv RSS abstracts; all five remain preprints, and the hazard model is uncalibrated.

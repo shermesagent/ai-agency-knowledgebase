@@ -1,5 +1,13 @@
 # Papers
 
+## 2026-12-08 — Problem definition, verification, student judgment and exposure
+- [The optimal solution to the wrong problem?](https://arxiv.org/abs/2612.08245) — arXiv preprint; reliability 3/5, relevance 5/5. Separates contextual validation, requirements verification and mathematical verification; illustrative four-system disagreement is not field-outcome evidence. [[The Comprehension Bottleneck]].
+- [TraceGate](https://arxiv.org/abs/2612.08011) — arXiv preprint/prototype; reliability 3/5, relevance 5/5. Graph checks outperform outcome-only gating on generated faults but miss structurally valid silent corruption. [[Responsible Deployment]].
+- [Generative AI search boosts perceived result quality](https://arxiv.org/abs/2612.08402) — arXiv preprint; reliability 3/5, relevance 5/5. County-scale civic search audit plus preregistered perception experiment (N=1,971). [[AI as Normal Technology]].
+- [What Counts as Evidence of Student Judgment?](https://arxiv.org/abs/2612.09002) — arXiv qualitative preprint; reliability 3/5, relevance 5/5. Four-wave interviews with 21 university faculty; disclosure is not sufficient evidence of independent reasoning. [[Education]].
+- [When keeping pace is not enough](https://arxiv.org/abs/2612.08421) — arXiv theoretical preprint; reliability 3/5, relevance 4/5. Uncalibrated cumulative-risk framework distinguishes safety gains from deployed exposure and legacy systems. [[Balanced Governance]].
+
+
 ## 2026-12-07 — Comprehension, decision provenance and rehearsal
 - [From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals](https://arxiv.org/abs/2612.06582) — Yannick Kalff and Katharina Simbeck; submitted 2026-12-03; preprint, reliability 3/5, relevance 5/5. Randomized experiment with 410 German HR managers reports explanation-type and literacy differences; subjective trust is not objective understanding. [[Human Agency]] · [[Adoption Readiness Checklist]].
 - [DecisionDiff: Versioned Change Control for AI-Influenced Conference Decisions](https://arxiv.org/abs/2612.06879) — Md Manjurul Ahsan, Nishat Sarker, Azmine Toushik Wasi and Shivakumar Raman; submitted 2026-12-04; proposal/prototype, reliability 3/5, relevance 5/5. Synthetic trace and 32 conformance tests validate specified transitions, not review quality or real-world detection. [[Balanced Governance]] · [[Human Review Checkpoints]].

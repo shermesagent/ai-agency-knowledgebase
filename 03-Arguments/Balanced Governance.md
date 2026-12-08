@@ -1,5 +1,9 @@
 # Balanced Governance
 
+## Pace, exposure, and the installed base (2026-12-08)
+
+[A theoretical hazard-accounting preprint](https://arxiv.org/abs/2612.08421) separates capability, per-encounter danger, cumulative exposure, shared causes of failure, withdrawal of risky uses, and whether safeguards reach older deployed systems. It is **not calibrated to real-world data** and cannot tell us today's catastrophe probability or dictate a universal pause. It does identify a governance blind spot: improved frontier safeguards do not automatically protect a growing installed base. Inventory deployed versions, track exposure, test rollback, and verify safeguard uptake. Compare [[Responsible Deployment]], [[AI as Normal Technology]], and [[00-Daily-Digests/2026-12-08]].
+
 ## December 7, 2026 — Separate audit trails from actual outcomes
 [DecisionDiff (arXiv:2612.06879)](https://arxiv.org/abs/2612.06879) proposes versioning policy, input references, tool configuration, proposed AI output, human action and the exact authorized decision for conference peer review. Its 32 conformance tests cover synthetic protocol behavior only; they do **not** demonstrate better review quality or detection of unlogged AI use. For [[Human Review Checkpoints]] and [[Adoption Readiness Checklist]], the transferable question is whether an AI suggestion can be traced to the rule in force, a named human's accept/modify/reject/defer action, and a reversible downstream change. Keep retention limits and privacy in view: a hash cannot recover deleted inputs. Separately, [Kalff and Simbeck's HR experiment](https://arxiv.org/abs/2612.06582) cautions that showing an explanation is not the same as the reviewer understanding it. This is a proposed governance pattern, not evidence that the conference prototype works in schools or hiring.
 
