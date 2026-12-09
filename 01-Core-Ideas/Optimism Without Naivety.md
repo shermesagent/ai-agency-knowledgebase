@@ -40,6 +40,10 @@ For [[Balanced Governance]], test a proposed rule against enforceability and act
 
 [Miklian's preprint](https://arxiv.org/abs/2611.35260) assembles 2,191 proposed US data-center projects and local policy records; the author reports 603 moratoria or other restrictions across 445 counties through October 2026, and an association between restrictions adopted in the first six months after announcement and more successful resistance. These are the paper's assembled counts and observational associations, **not** proof that a moratorium caused every cancellation, nor a national referendum on AI. This brings a missing denominator to optimistic compute narratives: public benefit must be evaluated alongside local water, power and noise impacts, tax/job claims and residents' ability to contest a project *before* a permit hardens. [[Compute and Agency]] connects infrastructure access to agency; [[Balanced Governance]] requires timely, reviewable disclosure. Optimism that survives community scrutiny is stronger than optimism that bypasses it.
 
+## Threat attribution is not capability attribution (2026-12-09)
+
+[WIRED's account of Dragos' Turntag analysis](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/) describes disruptive attacks against US water utilities using relatively simple Python malware and internet-exposed industrial controllers. Dragos considers AI assistance in writing the code **likely based on comment style**, not proven; the report explicitly says there is no evidence the attack was deployed by an AI agent. Government attribution of a broader campaign and Dragos' technical attribution of this tool also differ in granularity. A serious risk response here is mundane but urgent: remove direct internet exposure, test operator access and alarm recovery, and verify incident evidence before labeling an event autonomous. See [[Responsible Deployment]] and [[Balanced Governance]].
+
 ## Related Pages
 - [[Case for AI Optimism]]
 - [[Strongest AI Risk Arguments]]

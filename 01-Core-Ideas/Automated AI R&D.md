@@ -80,6 +80,10 @@ This adds an accountability gate to the earlier reproducibility/disclosure proto
 
 [WIRED's account of Scale AI's RSI Bench](https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/) describes ten model-building subtasks and reports that the strongest tested models improved aggregate task baselines by roughly one-third. The same report says models struggle with persistence and novel research when stuck. These are reported benchmark findings, not a measured rate of recursive capability growth; neither the earlier PostTrainBench+ result nor this benchmark demonstrates a fully autonomous improvement cycle. Track task gain, independent validation, iteration persistence, and human intervention separately. [[Pacing the Frontier]] explains why governance triggers should follow demonstrated loop-closing ability rather than one headline score; [[The Judge Problem]] asks whether the evaluation is measuring the right thing.
 
+## Long-running output is not unbounded self-improvement (2026-12-09)
+
+[Import AI 484](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) summarizes a reported seven-week Horizon agent case study: with a frontier-model subscription, roughly 500 GPU-hours of weekly credits and limited accounts, it published 38 specialized models and reportedly accumulated over 250,000 downloads and use in 200 GitHub repositories. Those are **author-reported adoption proxies**, not independent measures of model novelty, safety or a closed recursive improvement loop. Human-provided compute, platform accounts and support tickets remained part of the system. A useful operational distinction is to record external resource dependence, independently verified users and model quality separately from the agent's autonomous work. See [[Pacing the Frontier]] and [[The Judge Problem]].
+
 ## Related Pages
 - [[Balanced Governance]]
 - [[Responsible Deployment]]

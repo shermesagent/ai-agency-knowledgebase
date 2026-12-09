@@ -33,6 +33,12 @@ Pacing, coordination, evaluation, and the liberal order all presuppose the state
 
 The case tests the page's institutional thesis more sharply than another anti-state slogan: government can exercise consequential procurement power *through* courts and contract terms, with contested rights and uneven outcomes across statutes. The democratic question is whether the rule, evidence, remedy, and appeal route are legible to those affected—not whether a company or a state can simply declare itself the final authority. Steven Levy's [historical argument in WIRED](https://www.wired.com/story/war-bros-didnt-always-rule-silicon-valley/) resists the claim that Silicon Valley was always purely military or purely idealist; his recollections and interviews are interpretation, not a quantitative history of defense funding. **Why this matters:** agency requires institutions capable of restraining both private and public concentrations of power. See [[Balanced Governance]] and [[Pacing the Frontier]].
 
+## Civic agency through accountable administrative repair (2026-12-09)
+
+[WIRED reports](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/) that New York's Regulatory Reset used AI-assisted review of roughly 18 million words of regulations and identified **516 rules and 145 fees** to revise or remove. A prior public portal collected 4,000 suggestions, and agency workers reviewed flagged rules. One example is a SUNY parking-ticket appeal that required an in-person appearance; a proposed virtual option could reduce an actual barrier to participation. These are **identified candidates and state estimates**, not completed reforms or independently measured savings; the governor's estimate of 5 million hours saved annually is not an observed outcome.
+
+The case complicates the anti-state romance: public capacity, constituency input, legal context and human review make the AI useful. Automating the first pass is not delegating rulemaking. Audit whose burdens were surfaced, which proposals are adopted, and whether residents can contest erroneous recommendations. See [[Government and Civic Life]] and [[Balanced Governance]].
+
 ## Related Pages
 
 - [[Government and Civic Life]]

@@ -2569,3 +2569,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created [[00-Daily-Digests/2026-12-08]] with five arXiv preprints and a low-stakes three-layer verification experiment.
 - Updated [[The Comprehension Bottleneck]], [[Responsible Deployment]], [[Education]], [[AI as Normal Technology]] and [[Balanced Governance]] with evidence and explicit limits.
 - Updated [[Papers]], Home.md navigation, and sources/sources.jsonl with five source records. Sources were reviewed from arXiv RSS abstracts; all five remain preprints, and the hazard model is uncalibrated.
+
+## [2026-12-09] update | Contestable public AI and bounded autonomy
+- Curated four reported sources (WIRED New York regulatory reset; Zvi's California AB 1 / SB 27 analysis; WIRED Turntag forensics; Import AI 484 Horizon summary), appended four records to `sources/sources.jsonl`, and added them to `05-Source-Library/Articles.md`.
+- Created `00-Daily-Digests/2026-12-09.md` with five differentiated findings, caveats, synthesis and a district-facing safe experiment.
+- Updated `03-Arguments/The Artificial State.md`, `03-Arguments/Pacing the Frontier.md`, `01-Core-Ideas/Optimism Without Naivety.md`, and `01-Core-Ideas/Automated AI R&D.md`; added daily navigation in `Home.md`.
+- Evidence caveats: agency savings are estimates, California bills are proposals, AI-written malware is an inference rather than autonomous deployment, and Horizon adoption claims are author-reported.

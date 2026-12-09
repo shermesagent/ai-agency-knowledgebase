@@ -99,6 +99,10 @@ In [Zvi Mowshowitz's November 20 account](https://thezvi.substack.com/p/on-dwark
 
 [Zvi Mowshowitz's analysis of Amodei's second pacing essay](https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier) separates risk assessment, testing and auditing, embedded evaluators with meaningful access, and a proposed speed limit on full recursive self-improvement. These are proposals and critical commentary, not enacted protections. Zvi questions whether a lab can simultaneously race toward superintelligence and rely on voluntary operational excellence to make that race safe. [WIRED's report on RSI Bench](https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/) describes ten model-development tasks; its reported aggregate improvement of about one-third over task baselines shows useful research assistance, not an autonomous, durable self-improvement loop. A pace policy needs precommitted triggers, independent access to test evidence, authority to slow deployment, and a measurable restart condition. A benchmark score alone supplies none of these. See [[Automated AI R&D]] and [[Human Review Checkpoints]].
 
+## California's proposed control mechanisms (2026-12-09)
+
+[Zvi Mowshowitz's reading of California's newly introduced AB 1 and SB 27](https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb) describes two materially different ways to pace frontier development. AB 1 would strengthen oversight with embedded evaluators, incident reporting and containment; SB 27 would add constraints on compute allocation for AI R&D and potentially capability-growth limits. **These are proposals, not law**; the post is an advocate's legal/policy interpretation, not an independent legislative status check. The distinction matters: audit access makes a stop decision *informed*, whereas a numerical speed limit requires a defensible measurement, review process and an accountable authority. Compare the actual control and appeal mechanisms, not just the headline promise to slow down. See [[Balanced Governance]] and [[The Artificial State]].
+
 ## Related Pages
 
 - [[Balanced Governance]]
