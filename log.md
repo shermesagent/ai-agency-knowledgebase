@@ -2575,3 +2575,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-09.md` with five differentiated findings, caveats, synthesis and a district-facing safe experiment.
 - Updated `03-Arguments/The Artificial State.md`, `03-Arguments/Pacing the Frontier.md`, `01-Core-Ideas/Optimism Without Naivety.md`, and `01-Core-Ideas/Automated AI R&D.md`; added daily navigation in `Home.md`.
 - Evidence caveats: agency savings are estimates, California bills are proposals, AI-written malware is an inference rather than autonomous deployment, and Horizon adoption claims are author-reported.
+
+## [2026-12-10] ingest | What the average hides
+- Added `00-Daily-Digests/2026-12-10.md`: five source-grounded findings, methodological limits, and an unaided explanation experiment.
+- Updated `01-Core-Ideas/The Cognitive Commons.md`, `01-Core-Ideas/The Participation Problem.md`, `01-Core-Ideas/The Comprehension Bottleneck.md`, `03-Arguments/Compute and Agency.md`, and `06-Frameworks/Human Review Checkpoints.md` with connections among question supply, veto power, simulated comprehension, tail resources, and reviewer accountability.
+- Updated `05-Source-Library/Articles.md`, `05-Source-Library/Papers.md`, and `Home.md`; appended five accepted source records in `sources/sources.jsonl`.
+- Sources: Pang et al. arXiv:2612.14424; Koomullil arXiv:2612.13798; Lin et al. arXiv:2612.13894; Molly Taft in WIRED; Zvi Mowshowitz in Don't Worry About the Vase. Simulation and commentary are explicitly distinguished from field evidence.

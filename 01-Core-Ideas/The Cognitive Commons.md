@@ -68,6 +68,10 @@ In [Richard Cooke's WIRED book excerpt](https://www.wired.com/story/book-excerpt
 
 The commons question is not simply whether AI makes text faster. It is whether volunteers still want and are able to research, argue about sources, and maintain the underlying knowledge that AI answers reuse. A proposed pilot should measure human editor retention, source correction time and the ratio of substantive contributions to AI-output cleanup, with policy verified against the current community rule before deployment. An AI-assisted draft that creates more verification work than it saves extracts from the commons; bounded proofreading that leaves authorship and citation decisions with people may regenerate it. This connects [[Cognitive Surrender]] to [[The Participation Problem]]: volunteers need the authority to set AI-use rules for the commons they maintain.
 
+## Scarce Questions and Shared Stewardship (2026-12-10)
+
+[Pang and colleagues](https://arxiv.org/abs/2612.14424) combine interrupted time series across 19 Reddit communities, a survey of 172 members, and 13 interviews. They report fewer posts in several community types after generative AI became available, while remaining Q&A posts attracted 27% more replies. This is an observational association, not a causal estimate of AI's effect on all online communities. Their moderator interviews also describe AI trials in which volunteers were consulted but could not refuse. A commons can lose both the *questions* that invite expertise and the *authority* of its stewards even while answer quality appears strong. Test health using meaningful human questions, reply depth, contributor retention, and moderator veto power rather than total answer volume. See [[The Participation Problem]] and [[Human Agency]]. **Why this matters:** faster answers should not quietly eliminate the shared work that creates future expertise.
+
 ## Tags
 
 #human-agency #ai-education #future-of-work #research #augmentation #risk #superagency

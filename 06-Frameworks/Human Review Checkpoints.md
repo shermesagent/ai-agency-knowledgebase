@@ -143,5 +143,9 @@ Connect the overlap test to [[Agentic Verification]] and [[Responsible Deploymen
 - [[Open Questions]]
 - [[Home Server AI Agents]]
 
+## Comprehension Is a Separate Sign-off Gate (2026-12-10)
+
+The [git-signoff preprint](https://arxiv.org/abs/2612.13894) proposes that, before accepting agent-written code, the reviewer explain mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. Its attestation binds a reviewed commit and tree to reviewer and interview metadata; it does **not** prove understanding, correctness, or that no second AI answered for the reviewer. Deployment observations are anecdotal, not a controlled measure of defect reduction. For high-stakes work, first check the artifact with tests and independent evidence, then ask the responsible human to explain a failure scenario unaided and record a stop decision. See [[Agentic Verification]] and [[The Comprehension Bottleneck]]. A signed record of a weak interview is still a weak gate.
+
 ## Tags
 #responsible-ai #ai-agents #practical-ai #governance

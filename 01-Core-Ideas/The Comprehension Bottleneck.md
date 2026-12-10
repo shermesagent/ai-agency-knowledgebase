@@ -82,6 +82,10 @@ Two new sources sharpen the bottleneck from the learner and researcher side.
 
 → Sources: arXiv 2609.21194; arXiv 2609.20840; [[Education]]; [[The Judge Problem]]; [[00-Daily-Digests/2026-09-21]]
 
+## Measure Understanding After the Tool Leaves (2026-12-10)
+
+[Koomullil's decision-model preprint](https://arxiv.org/abs/2612.13798) simulates adaptive questioning on eight published proof graphs. With ten questions, the modeled tutor realizes about 70% of a fully informed tutor's time saving when its reader model fits, but about 15% when the reader differs from that model. The system is **not implemented with human readers**; these are simulated savings, not observed learning gains or a K–12 intervention. The transferable evaluation design is to state a comprehension target first, separate assisted from unaided work, and test delayed transfer on changed problems. Pair [[Human Review Checkpoints]] with [[Education]]: a quicker explanation is not proof a person can now reason independently.
+
 ## Tags
 
 #research #ai-optimism #human-agency #superagency #ai-education #practical-ai #risk

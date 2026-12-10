@@ -1,5 +1,9 @@
 # Articles
 
+## 2026-12-10 — Frontier pacing and resource-distribution boundaries
+- [Exploring Perplexity and How to Pace the Frontier](https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace) — Zvi Mowshowitz, 2026-12-09; sourced advocacy/commentary, reliability 3/5, relevance 5/5. Discusses Anthropic and OpenAI sharing pretraining-loss curves while quoting Kaplan's warning that loss alone misses reinforcement-learning gains and can be gamed; cross-lab numerical comparison is not yet normalized. [[Pacing the Frontier]] · [[Balanced Governance]].
+- [OpenAI ‘Power Users’ Are Driving Up Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/) — Molly Taft, WIRED, 2026-12-09; reporting on company estimates, reliability 4/5, relevance 5/5. Median on-site water and electricity estimates are much lower than heavy-use queries; excludes API, training and total local impacts. [[Compute and Agency]] · [[Responsible Deployment]].
+
 ## 2026-12-09 — Contestable public AI and bounded autonomy
 - [New York Is Using AI to Clean Up ‘Policy Sludge’](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/) — Vittoria Elliott, WIRED, 2026-12-09; reported state pilot, reliability 4/5, relevance 5/5. AI-assisted review surfaced 516 rules and 145 fees; proposals and projected savings are not adopted reforms or measured outcomes. [[The Artificial State]] · [[Balanced Governance]].
 - [RTFB: California Bills AB 1 and SB 27](https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb) — Zvi Mowshowitz, 2026-12-08; advocacy/legal commentary, reliability 3/5, relevance 5/5. Distinguishes embedded evaluations from compute and capability pacing; introduced bills, not law, and interpretation needs primary-text check. [[Pacing the Frontier]] · [[Balanced Governance]].

@@ -154,5 +154,9 @@ Extend the host-community ledger above with **incumbency effects**: compare exis
 - [[Human Agency]]
 - [[The Turing Trap]]
 
+## Report the Distribution, Not Just the Typical Query (2026-12-10)
+
+[WIRED's account of OpenAI's query-level report](https://www.wired.com/story/openai-power-users-water-and-energy-use/) distinguishes median from heavy-use requests: the reported median used 0.002 mL of on-site water and 0.33 Wh of electricity; a 90th-percentile request used about 1 mL and 2.7 Wh. These are OpenAI estimates reported by WIRED, **not** independent measurements of a district deployment, and they omit API use, training, overall company totals, and full local water impact. Ask vendors for a workload distribution, reporting boundary, regional resource impact, and total use before projecting environmental cost. Connect [[AI and Inequality]] and [[Responsible Deployment]]: per-query averages alone cannot tell who receives the benefit or bears the local burden.
+
 ## Tags
 #risk #governance #human-agency #counterarguments

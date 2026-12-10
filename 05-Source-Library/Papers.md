@@ -1,5 +1,10 @@
 # Papers
 
+## 2026-12-10 — Question supply, comprehension, and human accountability
+- [When Asking Becomes Scarce](https://arxiv.org/abs/2612.14424) — Pang et al., 2026-12-09; mixed-method preprint accepted at CSCW 2027, reliability 4/5, relevance 5/5. Nineteen Reddit communities plus survey (N=172) and 13 interviews; remaining Q&A posts reportedly drew 27% more replies while several community categories saw fewer posts. Observational, not universal causal proof. [[The Cognitive Commons]] · [[The Participation Problem]].
+- [Human Understanding at Machine Speed](https://arxiv.org/abs/2612.13798) — George Koomullil, 2026-12-08; theoretical and simulation preprint, reliability 3/5, relevance 5/5. Eight proof graphs with simulated readers show sensitivity to an incorrect reader model; no observed human learning gain. [[The Comprehension Bottleneck]] · [[Education]].
+- [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894) — Jerry Lin et al., 2026-12-08; protocol proposal with anecdotal deployment, reliability 3/5, relevance 5/5. Human explains agent-authored work across four review axes before attestation; a signed record does not prove comprehension or correctness. [[Human Review Checkpoints]] · [[Agentic Verification]].
+
 ## 2026-12-08 — Problem definition, verification, student judgment and exposure
 - [The optimal solution to the wrong problem?](https://arxiv.org/abs/2612.08245) — arXiv preprint; reliability 3/5, relevance 5/5. Separates contextual validation, requirements verification and mathematical verification; illustrative four-system disagreement is not field-outcome evidence. [[The Comprehension Bottleneck]].
 - [TraceGate](https://arxiv.org/abs/2612.08011) — arXiv preprint/prototype; reliability 3/5, relevance 5/5. Graph checks outperform outcome-only gating on generated faults but miss structurally valid silent corruption. [[Responsible Deployment]].

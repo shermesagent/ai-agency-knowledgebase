@@ -86,6 +86,10 @@ For [[Government and Civic Life]], use a disposition register: preserve the orig
 - [[Government and Civic Life]] — the civic participation test case
 - [[Beyond Prompting]] — the model/harness/application separation as engineering practice
 
+## Participation Includes the Right to Refuse (2026-12-10)
+
+In [Pang et al.'s study](https://arxiv.org/abs/2612.14424) of online knowledge communities, volunteer moderators described being consulted about platform AI trials without a choice to opt out. The study's mixed-method evidence supports a governance concern, not a claim that every community or platform works this way. Consultation without a meaningful veto is not shared control. Require an explicit go/no-go decision by community stewards, a rollback path, and a published measure of whether substantive questions and human replies survive. This connects the [[The Cognitive Commons]] to [[Balanced Governance]]: the people maintaining a public good need power over the tools that reshape it.
+
 ## Tags
 
 #superagency #human-agency #governance #counterarguments #responsible-ai #practical-ai #creativity #augmentation
