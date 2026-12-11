@@ -321,7 +321,7 @@ Pages that need curator attention. Counts cover 81 existing reader pages in 01�
 
 - [[SCHEMA]] — naming conventions, template requirements, tag taxonomy
 - [[README]] — mission and local usage
-- [[00-Daily-Digests/2026-11-30|Today's Digest]] · [[00-Daily-Digests/2026-11-29|Previous Digest]]
+- [[00-Daily-Digests/2026-12-11|Today's Digest]] · [[00-Daily-Digests/2026-12-10|Previous Digest]]
 - [[05-Source-Library/Knowledgebase Tool Comparison|Wiki Platform Comparison]]
 
 ## Tags

@@ -2581,3 +2581,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated `01-Core-Ideas/The Cognitive Commons.md`, `01-Core-Ideas/The Participation Problem.md`, `01-Core-Ideas/The Comprehension Bottleneck.md`, `03-Arguments/Compute and Agency.md`, and `06-Frameworks/Human Review Checkpoints.md` with connections among question supply, veto power, simulated comprehension, tail resources, and reviewer accountability.
 - Updated `05-Source-Library/Articles.md`, `05-Source-Library/Papers.md`, and `Home.md`; appended five accepted source records in `sources/sources.jsonl`.
 - Sources: Pang et al. arXiv:2612.14424; Koomullil arXiv:2612.13798; Lin et al. arXiv:2612.13894; Molly Taft in WIRED; Zvi Mowshowitz in Don't Worry About the Vase. Simulation and commentary are explicitly distinguished from field evidence.
+
+## [2026-12-11] ingest | Where the assistant should stop
+- Created `00-Daily-Digests/2026-12-11.md` with five ranked findings, methodological cautions, two future-page recommendations, and a permission-boundary experiment.
+- Updated `03-Arguments/The Turing Trap.md`, `01-Core-Ideas/Agentic Technical Debt.md`, and `01-Core-Ideas/Leadership Lab Crowd Model.md` with source-cited synthesis.
+- Indexed five arXiv papers in `05-Source-Library/Papers.md` and `sources/sources.jsonl`; updated digest links in `Home.md`.
+- Papers are provisional: avoid interpreting small qualitative samples, an interface design agenda, or an audit sensitivity test as validated district outcomes.

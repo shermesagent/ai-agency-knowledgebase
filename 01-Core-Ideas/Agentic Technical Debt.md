@@ -112,5 +112,9 @@ This adds a concrete debt item: workflows that log a successful tool call as a s
 
 Compared with agentic technical debt's stock of poorly governed workflows, verification debt is the unresolved evidence attached to *particular dependent claims*. Keep a small ledger: claim → underlying source/test → status (checked, contested, unverified) → owner → downstream decisions. If an upstream claim fails, reopen dependent decisions before promotion. [[Agentic Verification]] checks external effects; [[Human Review Checkpoints]] provides the consequential stop point. **Why this matters:** a polished synthesis can compound uncertainty as easily as knowledge unless the claim chain remains inspectable.
 
+## Permission-boundary debt (2026-12-11)
+
+[Sunil et al.](https://arxiv.org/abs/2612.17008) asked 17 people to write 255 phone-assistant requests and label the intended action limit. Frozen rules matched 181 overall but only 17 of 55 conditional or final-step-reserving requests; in 37 of 99 readings of apparent full delegation, the inferred scope exceeded what the writer allowed. In stand-in-app tests, one in-app check blocked 15 of 15 over-limit writes, but another version-counter approach refused permitted writes, and real-world task completion was not evaluated. **Debt accrues when a plain-language request is treated as authorization for its widest plausible reading.** Record whether the agent may inspect, prepare, conditionally act, or execute; ask for explicit confirmation before expanding ambiguous scope; verify the write at its actual target. Pair [[Human Review Checkpoints]] with [[The Turing Trap]] for a separate evaluation of unnecessary refusals. [[00-Daily-Digests/2026-12-11]]
+
 ## Tags
 #ai-agents #governance #responsible-ai #future-of-work #risk

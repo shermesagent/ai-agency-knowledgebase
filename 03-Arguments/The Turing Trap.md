@@ -107,5 +107,9 @@ The practical governance line: performance does not substitute for procedure. In
 
 In [The Individual Exception](https://stratechery.com/2026/the-individual-exception/), Ben Thompson describes building several personal apps, hardware prototypes and a multi-computer agent harness in a few days. This is a first-person account of a highly skilled operator with substantial infrastructure, not a representative productivity experiment. The agency gain is real **for the author**; its distribution is unresolved. For any proposed one-person workflow, ask who can reproduce it with ordinary training, access and time, who verifies and maintains the resulting systems, and whether displaced team members receive new decision rights or opportunities. [[AI as Copilot]] describes the capability; [[Work]] and [[AI and Inequality]] keep the distributional question open. **Why this matters:** exceptional individual leverage can coexist with a narrower path into skilled work.
 
+# Evaluation design is a policy choice (2026-12-11)
+
+[Meister et al.](https://arxiv.org/abs/2612.15599) decompose 40 generative-AI resume-screening audit papers into 46 design dimensions and run 762 counterfactual evaluations. In their reproduced evaluations, changing a reasonable design choice changes the conclusion as much as 81% of the time. This does **not** show that bias is absent or that any one audit is invalid. It does mean a hiring system's claimed fairness should carry a sensitivity range across candidate formats, prompts, scoring rules, and thresholds, alongside the appeal and human-decision rights already described here. Before adopting a hiring tool, specify those variants and keep applicant records inside approved employment-data processes. [[Human Review Checkpoints]] and [[Agentic Technical Debt]] connect the audit to accountable deployment; see [[00-Daily-Digests/2026-12-11]].
+
 ## Tags
 #augmentation #future-of-work #human-agency #risk

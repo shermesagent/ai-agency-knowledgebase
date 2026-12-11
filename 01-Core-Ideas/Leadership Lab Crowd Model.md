@@ -77,5 +77,9 @@ The updated rule: **adoption is not the goal; organizational learning is the goa
 - [[AI Use Case Evaluation Rubric]]
 - [[Cognitive Surrender]]
 
+## A Lab test for attention, not just agent output (2026-12-11)
+
+[Heads-Up Agentic Interactions](https://arxiv.org/abs/2612.16150) describes a Specify–Monitor–Evaluate cycle for supervising concurrent agents, with an argument for glanceable smart-glasses interfaces. This is a research agenda, not evidence that wearables improve work. In Leadership/Lab/Crowd terms, leadership names decision rights, the crowd identifies where monitoring interrupts real work, and the Lab tests whether status cues and a final independent check preserve understanding. Pilot the *attention protocol* without buying hardware: for one approved staff workflow, write the goal, capture one meaningful progress checkpoint, and ask the reviewer to explain the final effect before approval. [[Agentic Technical Debt]] and [[Human Review Checkpoints]] supply the permission and signoff boundaries. See [[00-Daily-Digests/2026-12-11]].
+
 ## Tags
 #future-of-work #augmentation #practical-ai #ai-agents #entrepreneurship #superagency

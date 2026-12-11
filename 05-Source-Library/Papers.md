@@ -1,4 +1,11 @@
 # Papers
+## 2026-12-11 — Delegation limits and evaluation sensitivity
+- [Are Evaluation Outcomes Artifacts of Design Choices?](https://arxiv.org/abs/2612.15599) — Meister et al., 2026-12-08; comparative preprint, reliability 4/5, relevance 5/5. Across 40 resume-screening audit papers and 762 counterfactual evaluations, a different design choice changed conclusions as much as 81% of the time in reproduced tests. [[The Turing Trap]].
+- [How Far May the Assistant Go?](https://arxiv.org/abs/2612.17008) — Sunil et al., 2026-12-10; user requests and stand-in-app trials, reliability 4/5, relevance 5/5. Conditional instructions are difficult to decode and strict gates can also block permitted actions. [[Agentic Technical Debt]] · [[Human Review Checkpoints]].
+- [When Should Voice Assistant Step Back?](https://arxiv.org/abs/2612.16012) — Li et al., 2026-12-10; qualitative design probe with 12 older adults and simulated banking, reliability 4/5, relevance 5/5. Agency requires increasing restraint near final authorization; no fraud-outcome test. [[Responsible Deployment]].
+- [Is it Explanation or Control?](https://arxiv.org/abs/2612.17106) — Aydemir et al., 2026-12-10; pilot N=70 and main study N=258, reliability 4/5, relevance 5/5. Explanations improved perceived agency and transparency while controls had context-dependent negative effects. [[The Cognitive Commons]].
+- [Heads-Up Agentic Interactions](https://arxiv.org/abs/2612.16150) — 2026-12-10; conceptual design agenda, reliability 3/5, relevance 5/5. Proposes Specify–Monitor–Evaluate for concurrent agents; does not validate wearable effectiveness. [[Leadership Lab Crowd Model]].
+
 
 ## 2026-12-10 — Question supply, comprehension, and human accountability
 - [When Asking Becomes Scarce](https://arxiv.org/abs/2612.14424) — Pang et al., 2026-12-09; mixed-method preprint accepted at CSCW 2027, reliability 4/5, relevance 5/5. Nineteen Reddit communities plus survey (N=172) and 13 interviews; remaining Q&A posts reportedly drew 27% more replies while several community categories saw fewer posts. Observational, not universal causal proof. [[The Cognitive Commons]] · [[The Participation Problem]].
