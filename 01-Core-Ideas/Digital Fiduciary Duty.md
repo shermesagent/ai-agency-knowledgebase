@@ -145,3 +145,7 @@ A fiduciary assistant should not solicit a bank password to work around a restri
 
 ## Tags
 #governance #responsible-ai #human-agency #augmentation #ai-agents
+
+## A protective interruption should preserve the user's last word (2026-12-12)
+
+[WIRED describes](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/) an optional, beta WhatsApp scam warning that reportedly runs on-device: a suspected conversation pauses, the recipient sees contextual cues, and can block, report, or continue. The privacy and detection properties are **Meta's claims as reported by WIRED**, not an independent audit or proof of fraud reduction; the rollout is initially in English-speaking countries. This offers a concrete loyalty test: warn before an irreversible response, disclose why the interruption occurred, preserve an override, and avoid transmitting intimate content solely to protect the platform. In [[Human Review Checkpoints]], the recipient rather than the classifier retains the consequential choice; [[Public Trust and AI]] asks whether false positives and multilingual access are evaluated. **Why it matters:** a safety nudge can add decision capacity without silently taking over the decision.

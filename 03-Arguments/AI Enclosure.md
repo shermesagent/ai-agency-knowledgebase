@@ -1,10 +1,10 @@
 ---
 title: AI Enclosure
 created: 2026-07-05
-updated: 2026-11-19
+updated: 2026-12-12
 type: concept
 tags: [governance, human-agency, risk, counterarguments]
-sources: [raw/articles/wired-meta-smart-glasses-subscription-2026-07.md, raw/articles/wired-summer-of-ludd-festival-2026-07.md, WIRED Anthropic IPO 2026-11-19]
+sources: [raw/articles/wired-meta-smart-glasses-subscription-2026-07.md, raw/articles/wired-summer-of-ludd-festival-2026-07.md, WIRED Anthropic IPO 2026-11-19, https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/]
 ---
 
 # AI Enclosure
@@ -256,5 +256,8 @@ The safety argument also resists a binary. Downloadable weights cannot be remote
 [WIRED reports](https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/) that multiple US banks are warning against or restricting third-party agents using customer credentials while building their own AI tools. Credential-sharing carries genuine fraud and liability risks; a ban alone does not prove anticompetitive intent. But a first-party-only route can also make the institution the gatekeeper for which assistants can act on a customer's behalf. A useful governance test is whether the bank offers revocable, auditable, limited-scope access to independent tools without requiring password sharing—and whether the consumer has a clear dispute route. This connects the loyalty standard in [[Digital Fiduciary Duty]] to the execution gate in [[Human Review Checkpoints]]. **Why it matters:** reducing unsafe access and preserving user choice must be designed together, rather than treated as mutually exclusive slogans.
 
 ## Tags
-
 #governance #human-agency #risk #counterarguments #practical-ai
+
+## Visibility into rented hardware can become a new gate (2026-12-12)
+
+[WIRED reports](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/) that Nvidia plans to retain ownership of advanced systems supplied to certain cloud providers to monitor where hardware is and who uses it, as an anti-smuggling measure. This is a **reported company plan**, not a verified assessment of implementation or effectiveness. Trace the access bargain: which customers must accept monitoring, which data are collected, who can audit the criteria, and whether lawful researchers or smaller providers have a meaningful appeal route. Export-control compliance is a legitimate objective; the [[Compute and Agency]] concern is whether a compliance layer also creates an unreviewable private gate over legitimate use. [[Digital Fiduciary Duty]] poses the parallel loyalty question for tools downstream. **Why it matters:** ownership and telemetry may alter who can contest access, independently of whether a chip crosses a border.

@@ -2587,3 +2587,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated `03-Arguments/The Turing Trap.md`, `01-Core-Ideas/Agentic Technical Debt.md`, and `01-Core-Ideas/Leadership Lab Crowd Model.md` with source-cited synthesis.
 - Indexed five arXiv papers in `05-Source-Library/Papers.md` and `sources/sources.jsonl`; updated digest links in `Home.md`.
 - Papers are provisional: avoid interpreting small qualitative samples, an interface design agenda, or an audit sensitivity test as validated district outcomes.
+
+## [2026-12-12] ingest | Contestable safety gates
+- Created `00-Daily-Digests/2026-12-12.md` with five findings from four distinct sources and a privacy-conscious practical exercise.
+- Updated `01-Core-Ideas/Digital Fiduciary Duty.md`, `03-Arguments/Compute and Agency.md`, and `03-Arguments/AI Enclosure.md` with attributed reporting and explicit limits of evidence.
+- Added four source records to `sources/sources.jsonl` and `05-Source-Library/Articles.md`; updated `Home.md` recent updates and daily links.
+- Two chip-policy findings share one interview; company claims and insider predictions are not independently validated by this curation.

@@ -160,3 +160,7 @@ Extend the host-community ledger above with **incumbency effects**: compare exis
 
 ## Tags
 #risk #governance #human-agency #counterarguments
+
+## Chip controls need a stated outcome test (2026-12-12)
+
+[WIRED's interview with Graham Webster](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/) argues that the Nvidia controversy is crowding out a prior question: which national-security outcome should export restrictions actually deliver, and how would we know? Webster describes the geopolitical lead assumed by some original policy architects; this is an interview about policy rationale, **not evidence that controls have succeeded or failed**. A more useful public test would specify the capability being restricted, how access is measured, the anticipated security benefit, and the cost to research cooperation. Pair [[Balanced Governance]]'s proportionality test with [[AI Enclosure]]'s question of who gains durable control over scarce hardware. **Why it matters:** a dramatic enforcement story cannot substitute for evaluating the policy's results.
