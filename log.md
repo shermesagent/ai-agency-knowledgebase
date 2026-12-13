@@ -2593,3 +2593,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated `01-Core-Ideas/Digital Fiduciary Duty.md`, `03-Arguments/Compute and Agency.md`, and `03-Arguments/AI Enclosure.md` with attributed reporting and explicit limits of evidence.
 - Added four source records to `sources/sources.jsonl` and `05-Source-Library/Articles.md`; updated `Home.md` recent updates and daily links.
 - Two chip-policy findings share one interview; company claims and insider predictions are not independently validated by this curation.
+
+## [2026-12-13] ingest | Test validity, incident readiness, and image provenance
+- Created `00-Daily-Digests/2026-12-13.md`: five findings from three distinct sources, an evidence-calibrated synthesis, and a staff-only hypothetical experiment with no student data.
+- Updated `06-Frameworks/Risk-Benefit Matrix.md`, `03-Arguments/The AI Slop Backlash.md`, and `04-Use-Cases/AI for School Districts.md`; indexed three sources in `05-Source-Library/Articles.md` and `sources/sources.jsonl`, and updated `Home.md` navigation.
+- Sunday check: all 870 JSONL entries parse and IDs are unique; new digest exists and `git diff --check` passes. A simple filename-based link scan flags three links already present in older material (`The Five-Layer Architecture`, `Scaffolding Paradox`, `Open Questions`); `Open Questions` resolves by README heading, and the other two require a separate legacy-link audit. No new links in this run rely on them.

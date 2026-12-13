@@ -54,6 +54,9 @@ The cost of slop here is not just weak copy; it is *unconsented review work* imp
 
 Unlike a universal AI ban, a clearly labeled human-curated catalog can create *listener choice* across platforms. But false positives, disputed definitions of “wholly generated,” and appeal capacity become governance questions at this scale. [[AI and Creator Rights]] asks whether human-assisted creators keep access; [[The Disclosure Effect]] asks whether the label tells listeners what they actually want to know. **Why this matters:** content abundance can make human curation a service, provided exclusion is contestable and not confused with proof of artistic worth.
 
+## Editing Is a Provenance Problem (2026-12-13)
+[Reece Rogers' WIRED hands-on review](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/) describes localized photo edits, object relocation, typography on apparel, transparent backgrounds, and separable layers in Google's Nano Banana 3. This is one journalist's informal test, not a comparative image-forensics benchmark. As small edits become convincing, the binary question “AI image or real photo?” is less useful than asking which elements changed, who authorized the changes, and whether a viewer would interpret the image as documentary evidence. Preserve originals and edit history for consequential images; label material alterations before publication. Avoid treating lack of visible artifacts as proof of authenticity. This connects [[Creativity]] and [[Responsible Deployment]]: creative control is an agency gain, while undisclosed alteration transfers interpretive risk to the audience.
+
 ## Related Pages
 - [[Creativity]]
 - [[AI and Creator Rights]]

@@ -92,6 +92,9 @@ The [WIRED report on Indigenous-language keyboard support](https://www.wired.com
 
 **District implication:** offer an approved-tool path and a non-punitive way to disclose an unapproved tool, then review actual data flows, contracts, accessibility, instructional purpose and alternatives before use. Measure policy comprehension and time to an approved alternative separately from seat count or warnings. Start with a hypothetical tool and no student identifiers; do not collect live classroom app histories in an unapproved AI system. Connect [[Responsible Deployment]] and [[Education]]: a ban without a workable substitute can shift risk out of sight.
 
+### Product-safety tabletop before a district AI pilot (2026-12-13)
+In [WIRED's interview](https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/), former CISA director Jen Easterly argues for product-safety obligations and rehearsed coordination across vendors and defenders. This is an interview expressing her assessment, not evidence that any school AI product has passed a security audit. For a **staff-only, no-student-data** tabletop, simulate an AI tool returning a convincing but altered image in a family communication: identify the approver, original artifact, security escalation contact, publication stop authority, correction channel, and vendor incident notification procedure. Require contract- and policy-specific review before a real pilot; do not upload identifiable student photos or records to an unapproved tool. This operationalizes [[Risk-Benefit Matrix]] and [[Human Review Checkpoints]] without claiming the exercise tests detection accuracy.
+
 ## Related Pages
 - [[Education]]
 - [[AI Tutors]]
