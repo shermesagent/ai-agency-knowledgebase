@@ -86,6 +86,12 @@ Two new sources sharpen the bottleneck from the learner and researcher side.
 
 [Koomullil's decision-model preprint](https://arxiv.org/abs/2612.13798) simulates adaptive questioning on eight published proof graphs. With ten questions, the modeled tutor realizes about 70% of a fully informed tutor's time saving when its reader model fits, but about 15% when the reader differs from that model. The system is **not implemented with human readers**; these are simulated savings, not observed learning gains or a K–12 intervention. The transferable evaluation design is to state a comprehension target first, separate assisted from unaided work, and test delayed transfer on changed problems. Pair [[Human Review Checkpoints]] with [[Education]]: a quicker explanation is not proof a person can now reason independently.
 
+## Decision validity is the missing layer (2026-12-14)
+
+[A student-simulation preprint](https://arxiv.org/abs/2612.17355) separates surface plausibility from *decision alignment*: across 27 settings, none met all applicable criteria for using simulated interactions to make decisions about support, follow-up, re-engagement or advancement. Apparent accuracy on majority-class outcomes could conceal unreliable individual identification. A separate [development-aid targeting preprint](https://arxiv.org/abs/2612.17356) analyzes 17 household surveys covering 131,906 households: fine-tuning improved distributional fit and household ranking but reduced exclusion error by five percentage points in only half the countries. These abstracts concern different domains, and neither demonstrates a K–12 deployment outcome.
+
+The shared bottleneck is not generating a plausible person: it is knowing whether the evidence supports the *particular allocation about that person*. For school decisions, test decision agreement against approved observed data, subgroup errors and the appeal path before trusting simulations; never manufacture student records to justify placement. This extends [[AI Tutor Evaluation Checklist]] and [[Human Review Checkpoints]], rather than equating synthetic realism with student understanding.
+
 ## Tags
 
 #research #ai-optimism #human-agency #superagency #ai-education #practical-ai #risk

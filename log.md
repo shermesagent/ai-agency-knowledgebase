@@ -2598,3 +2598,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-13.md`: five findings from three distinct sources, an evidence-calibrated synthesis, and a staff-only hypothetical experiment with no student data.
 - Updated `06-Frameworks/Risk-Benefit Matrix.md`, `03-Arguments/The AI Slop Backlash.md`, and `04-Use-Cases/AI for School Districts.md`; indexed three sources in `05-Source-Library/Articles.md` and `sources/sources.jsonl`, and updated `Home.md` navigation.
 - Sunday check: all 870 JSONL entries parse and IDs are unique; new digest exists and `git diff --check` passes. A simple filename-based link scan flags three links already present in older material (`The Five-Layer Architecture`, `Scaffolding Paradox`, `Open Questions`); `Open Questions` resolves by README heading, and the other two require a separate legacy-link audit. No new links in this run rely on them.
+
+## [2026-12-14] ingest | Decision alignment and binding oversight
+- Created `00-Daily-Digests/2026-12-14.md` with five observations from three distinct sources and a fictional, staff-only decision-rule tabletop.
+- Updated `06-Frameworks/AI Tutor Evaluation Checklist.md`, `01-Core-Ideas/The Comprehension Bottleneck.md`, and `03-Arguments/The Artificial State.md` with calibrated findings and verified links; updated `Home.md` navigation.
+- Indexed two arXiv RSS abstracts and one WIRED investigation in `05-Source-Library/Papers.md`, `05-Source-Library/Articles.md`, and `sources/sources.jsonl`. The arXiv source-register `date` values are RSS discovery dates, not confirmed publication dates; preprints do not establish district outcomes, and code evidence does not prove live deployment.

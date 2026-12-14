@@ -137,6 +137,7 @@ _Recent Git activity. Latest commits first._
 
 | Date | Pages Changed |
 |------|---------------|
+| 2026-12-14 | [[AI Tutor Evaluation Checklist]], [[The Comprehension Bottleneck]], [[The Artificial State]], [[Papers]], [[Articles]], [[00-Daily-Digests/2026-12-14]], Home |
 | 2026-12-13 | [[Risk-Benefit Matrix]], [[The AI Slop Backlash]], [[AI for School Districts]], [[Articles]], [[00-Daily-Digests/2026-12-13]], Home |
 | 2026-12-12 | [[Digital Fiduciary Duty]], [[Compute and Agency]], [[AI Enclosure]], [[Articles]], [[00-Daily-Digests/2026-12-12]], Home |
 | 2026-11-18 | Education, Human Review Checkpoints, AI for Small Businesses, Balanced Governance, Papers, [[00-Daily-Digests/2026-11-18]], Home |
@@ -323,7 +324,7 @@ Pages that need curator attention. Counts cover 81 existing reader pages in 01�
 
 - [[SCHEMA]] — naming conventions, template requirements, tag taxonomy
 - [[README]] — mission and local usage
-- [[00-Daily-Digests/2026-12-13|Today's Digest]] · [[00-Daily-Digests/2026-12-12|Previous Digest]]
+- [[00-Daily-Digests/2026-12-14|Today's Digest]] · [[00-Daily-Digests/2026-12-13|Previous Digest]]
 - [[05-Source-Library/Knowledgebase Tool Comparison|Wiki Platform Comparison]]
 
 ## Tags

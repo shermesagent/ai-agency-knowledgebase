@@ -107,5 +107,11 @@ Add an observable check to any approved pilot: when a tutor supplies a plausible
 
 [Hegeman et al.'s preregistered study](https://arxiv.org/abs/2611.23618) found a mismatch between the uncertainty display best calibrated for one 94%-accurate image classifier and the display that improved novices' later unaided calibration (N=300). The task was judging white-blood-cell images, **not** K–12 tutoring. In any approved learning pilot, test the model's own reliability and students' later independent reasoning separately; never use deliberately misleading probabilities as a classroom recommendation on this evidence alone. See [[AI Field Experiment Evidence]].
 
+## Decision-alignment gate for simulated students (2026-12-14)
+
+[Beyond Behavioral Similarity](https://arxiv.org/abs/2612.17355) evaluates nine student-simulation approaches across OULAD, EdNet KT3 and ASSISTments (27 settings). Its authors report that the best approach had almost no agreement with observed rankings for limited-support allocation; dominant outcome categories made aggregate re-engagement and readiness agreement look high despite poor individual identification. No setting met all applicable criteria. This is preprint evidence about simulations and personalized-learning decisions, **not a trial of a classroom tutor or Texas student outcomes**.
+
+Before relying on simulated learners to approve an intervention, predefine the *actual decision* (who receives support, which follow-up, who needs outreach, or who is ready to advance). Compare decisions from simulated continuations with observed, appropriately consented/approved continuations, especially for the students who would receive or lose support; report disagreement and subgroup false exclusions, not only average behavioral similarity. Use district-approved handling of student data and human review of consequential placement decisions. Cross-check [[AI Field Experiment Evidence]] and [[Human Review Checkpoints]].
+
 ## Tags
 #ai-education #responsible-ai #practical-ai #risk

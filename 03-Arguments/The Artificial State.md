@@ -39,6 +39,12 @@ The case tests the page's institutional thesis more sharply than another anti-st
 
 The case complicates the anti-state romance: public capacity, constituency input, legal context and human review make the AI useful. Automating the first pass is not delegating rulemaking. Audit whose burdens were surfaced, which proposals are adopted, and whether residents can contest erroneous recommendations. See [[Government and Civic Life]] and [[Balanced Governance]].
 
+## An ethics board is not a deployment veto (2026-12-14)
+
+[WIRED's investigation](https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/) analyzed publicly accessible Axon product code and archived versions, reporting development or evaluation of face-matching body-camera tools and a Taser-equipped drone after earlier objections from Axon's ethics board. **Development code is not proof of a US deployment**: Axon says it is not testing face recognition in the United States and is exploring international pilots; it says a proposed Ring license-plate integration was abandoned, which Ring also disavows. The article describes administrator controls for drone discharge approval, but does not establish a real-world use of force.
+
+The institutional test is whether an independent advisory objection can stop a capability, require public justification, and remain binding when product incentives change. Require a documented deployment boundary, public review and appeal for any identification or force decision; do not confuse an advisory board with a constitutional check. This is a reported case study, not an audit of every Axon installation. See [[Balanced Governance]] and [[Government and Civic Life]].
+
 ## Related Pages
 
 - [[Government and Civic Life]]
