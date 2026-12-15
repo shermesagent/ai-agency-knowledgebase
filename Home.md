@@ -56,6 +56,7 @@ Unresolved questions worth revisiting — what should humans keep doing, what sh
 
 ### 00-Daily-Digests
 Daily curated research digests committed to Git by the scheduled research curator. Each includes an executive summary, best sources, tensions, practical applications, and a top insight.
+→ [[00-Daily-Digests/2026-12-15|Daily AI Agency Digest — 2026-12-15]] (Misconception hints and high-leverage oversight)
 → [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-09|Daily AI Agency Digest — 2026-12-09]] (Contestability at every handoff)
 → [[00-Daily-Digests/2026-12-10|Daily AI Agency Digest — 2026-12-10]] (What the average hides)
@@ -137,6 +138,7 @@ _Recent Git activity. Latest commits first._
 
 | Date | Pages Changed |
 |------|---------------|
+| 2026-12-15 | [[Agency Expansion Framework]], [[AI Use Case Evaluation Rubric]], [[AI and Human Flourishing]], [[Papers]], [[00-Daily-Digests/2026-12-15]], Home |
 | 2026-12-14 | [[AI Tutor Evaluation Checklist]], [[The Comprehension Bottleneck]], [[The Artificial State]], [[Papers]], [[Articles]], [[00-Daily-Digests/2026-12-14]], Home |
 | 2026-12-13 | [[Risk-Benefit Matrix]], [[The AI Slop Backlash]], [[AI for School Districts]], [[Articles]], [[00-Daily-Digests/2026-12-13]], Home |
 | 2026-12-12 | [[Digital Fiduciary Duty]], [[Compute and Agency]], [[AI Enclosure]], [[Articles]], [[00-Daily-Digests/2026-12-12]], Home |
@@ -324,7 +326,7 @@ Pages that need curator attention. Counts cover 81 existing reader pages in 01�
 
 - [[SCHEMA]] — naming conventions, template requirements, tag taxonomy
 - [[README]] — mission and local usage
-- [[00-Daily-Digests/2026-12-14|Today's Digest]] · [[00-Daily-Digests/2026-12-13|Previous Digest]]
+- [[00-Daily-Digests/2026-12-15|Today's Digest]] · [[00-Daily-Digests/2026-12-14|Previous Digest]]
 - [[05-Source-Library/Knowledgebase Tool Comparison|Wiki Platform Comparison]]
 
 ## Tags

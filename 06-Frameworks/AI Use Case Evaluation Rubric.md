@@ -11,12 +11,15 @@ A rubric for judging AI use cases by agency gain, user need, evidence, risk, pri
 Use-case selection is where responsible optimism becomes operational. A strong AI use case should expand human capability, have a clear user need, be measurable in context, and preserve accountability. Weak use cases create adoption theater: impressive demos, hidden review costs, brittle workflows, and avoidable risk.
 
 ## Best Supporting Sources
+- [Worden et al., LLM-generated misconception hints](https://arxiv.org/abs/2612.21169) (2026-12-13 preprint) — randomized comparisons with correctness-only feedback and existing teacher hints; evaluate against both baselines rather than treating the first improvement as superiority to teachers.
+- [Baena, Torres and Ch’incaro, Sustainable Intervention Points](https://arxiv.org/abs/2612.20213) (2026-12-12 preprint) — proposes comparing human review locations by downstream leverage, cognitive load, skill retention and error amplification; framework, not a proven scoring instrument.
 - [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework), NIST, 2023/2024 — supports risk-proportional mapping, measurement, management, and governance.
 - [Impact of Generative AI in Software Development](https://services.google.com/fh/files/misc/dora-impact-of-generative-ai-in-software-development.pdf), Google/DORA, 2025 — emphasizes feedback loops, trust, and outcome measurement during AI adoption.
 - [Navigating the Jagged Technological Frontier](https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf), Dell’Acqua et al., 2023 — shows why every use case needs task-boundary testing: AI can help inside its frontier and hurt outside it.
 - [AI Opportunities Action Plan](https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan), UK Government, 2025 — frames public-sector AI adoption around opportunity, infrastructure, adoption capacity, and safeguards.
 
 ## Practical Examples
+- For an AI math-hint pilot, preregister the eligible students and compare three conditions where ethical and feasible: correctness-only feedback, existing teacher hints, and teacher-approved generated hints. Track correction on the next attempt and the next unassisted item, plus reviewer time and erroneous hints. The published ASSISTments result is a reason to test locally, not permission to upload student responses to a new vendor. See [[Agency Expansion Framework]] and [[Human Review Checkpoints]].
 - Score candidate use cases on agency gain, measurable outcome, data sensitivity, reversibility, human review burden, and learning value.
 - Require a baseline before rollout: how is the task done now, how good is it, and what failure modes already exist?
 - Start with low-risk augment tasks before high-consequence automation.

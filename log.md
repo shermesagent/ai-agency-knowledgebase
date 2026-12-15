@@ -2603,3 +2603,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-14.md` with five observations from three distinct sources and a fictional, staff-only decision-rule tabletop.
 - Updated `06-Frameworks/AI Tutor Evaluation Checklist.md`, `01-Core-Ideas/The Comprehension Bottleneck.md`, and `03-Arguments/The Artificial State.md` with calibrated findings and verified links; updated `Home.md` navigation.
 - Indexed two arXiv RSS abstracts and one WIRED investigation in `05-Source-Library/Papers.md`, `05-Source-Library/Articles.md`, and `sources/sources.jsonl`. The arXiv source-register `date` values are RSS discovery dates, not confirmed publication dates; preprints do not establish district outcomes, and code evidence does not prove live deployment.
+
+## [2026-12-15] ingest | Misconception hints and sustainable intervention points
+- Created `00-Daily-Digests/2026-12-15.md` with five findings across two arXiv preprints, a practical staff-only experiment, and clear evidence limitations.
+- Updated `06-Frameworks/Agency Expansion Framework.md`, `06-Frameworks/AI Use Case Evaluation Rubric.md`, and `03-Arguments/AI and Human Flourishing.md`; indexed the sources in `05-Source-Library/Papers.md` and `sources/sources.jsonl`; added digest navigation in `Home.md`.
+- The trial results are author-reported preprint findings; the intervention-point score is conceptual and unvalidated. No student data used.
