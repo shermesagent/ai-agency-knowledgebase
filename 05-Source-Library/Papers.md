@@ -1,4 +1,8 @@
 # Papers
+## 2026-12-16 — Child rights and feedback measurement
+- [Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers](https://arxiv.org/abs/2612.24037) — Natasha Chan and Virginia N. L. Franqueira, submitted 2026-12-15; five-product preprint audit, reliability 3/5, relevance 5/5. Uneven transparency, privacy and oversight despite stronger controlled factual tests; undisclosed governance is not proven absent. [[Education]] · [[Balanced Governance]].
+- [Where Coders Disagree: Locating the Active–Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback](https://arxiv.org/abs/2612.23360) — Zewei Tian et al., 2026-12-14; preprint accepted for journal publication, reliability 4/5, relevance 5/5. Two coders agreed on 73/100 items (κ≈0.48); no student-outcome evaluation. [[Education]] · [[Adoption Readiness Checklist]].
+
 ## 2026-12-11 — Delegation limits and evaluation sensitivity
 - [Are Evaluation Outcomes Artifacts of Design Choices?](https://arxiv.org/abs/2612.15599) — Meister et al., 2026-12-08; comparative preprint, reliability 4/5, relevance 5/5. Across 40 resume-screening audit papers and 762 counterfactual evaluations, a different design choice changed conclusions as much as 81% of the time in reproduced tests. [[The Turing Trap]].
 - [How Far May the Assistant Go?](https://arxiv.org/abs/2612.17008) — Sunil et al., 2026-12-10; user requests and stand-in-app trials, reliability 4/5, relevance 5/5. Conditional instructions are difficult to decode and strict gates can also block permitted actions. [[Agentic Technical Debt]] · [[Human Review Checkpoints]].

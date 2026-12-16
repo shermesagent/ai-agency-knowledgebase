@@ -1,5 +1,10 @@
 # Balanced Governance
 
+## December 16, 2026 — Choice requires auditability
+[A five-product education audit](https://arxiv.org/abs/2612.24037) illustrates a governance asymmetry: controlled factual and age-appropriateness tests can look comparatively good while privacy defaults, transparency to children, cultural neutrality, and practical human oversight remain uneven or unverifiable. Request evidence of governance processes instead of inferring their absence from missing public documentation. [[Education]] and [[Adoption Readiness Checklist]] should translate that distinction into procurement questions and a repeatable local walkthrough; a preprint audit is not a compliance determination.
+
+In a [WIRED interview](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/), Mira Murati argues that more open-weight alternatives could distribute choice and reduce centralized decision-making. She also acknowledges that released weights cannot simply be recalled. This is a founder's position, not an independent comparative safety result. Balance access and contestability against release irreversibility: demand deployment-specific evaluations, incident response, and accountable ownership regardless of license model. See [[Human Agency]] and [[Responsible Deployment]].
+
 ## Pace, exposure, and the installed base (2026-12-08)
 
 [A theoretical hazard-accounting preprint](https://arxiv.org/abs/2612.08421) separates capability, per-encounter danger, cumulative exposure, shared causes of failure, withdrawal of risky uses, and whether safeguards reach older deployed systems. It is **not calibrated to real-world data** and cannot tell us today's catastrophe probability or dictate a universal pause. It does identify a governance blind spot: improved frontier safeguards do not automatically protect a growing installed base. Inventory deployed versions, track exposure, test rollback, and verify safeguard uptake. Compare [[Responsible Deployment]], [[AI as Normal Technology]], and [[00-Daily-Digests/2026-12-08]].

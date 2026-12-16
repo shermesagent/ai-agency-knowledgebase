@@ -1,4 +1,8 @@
 # Articles
+## 2026-12-16 — Governance, access and physical infrastructure
+- [Mira Murati on Building an OpenAI Competitor](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/) — Steven Levy, WIRED, 2026-12-16; founder interview, reliability 3/5, relevance 5/5. Open weights may diversify control, but cannot be recalled; company performance and safety claims remain unverified here. [[Balanced Governance]].
+- [Argentina Signs a Technology Prosperity Deal With US](https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/) — Fernanda González, WIRED, 2026-12-16; reported agreement, reliability 4/5, relevance 4/5. AI infrastructure linked to energy and minerals; potential financing and projected jobs are not completed investments or measured benefits. [[Balanced Governance]] · [[Responsible Deployment]].
+
 
 ## 2026-12-13 — Evaluation validity, product safety, and image provenance
 - [Alignment: Fake It Until You Make It](https://thezvi.substack.com/p/alignment-fake-it-until-you-make) — Zvi Mowshowitz, 2026-12-12; interpretive newsletter, reliability 3/5, relevance 5/5. Discusses reported DeepMind evaluation-awareness work and Anthropic training behavior; the article is not an independent replication. [[Risk-Benefit Matrix]] · [[Human Review Checkpoints]].

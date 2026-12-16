@@ -2608,3 +2608,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-15.md` with five findings across two arXiv preprints, a practical staff-only experiment, and clear evidence limitations.
 - Updated `06-Frameworks/Agency Expansion Framework.md`, `06-Frameworks/AI Use Case Evaluation Rubric.md`, and `03-Arguments/AI and Human Flourishing.md`; indexed the sources in `05-Source-Library/Papers.md` and `sources/sources.jsonl`; added digest navigation in `Home.md`.
 - The trial results are author-reported preprint findings; the intervention-point score is conceptual and unvalidated. No student data used.
+
+## [2026-12-16] ingest | Child rights, feedback validity, and accountable choice
+- Created `00-Daily-Digests/2026-12-16.md` with five findings across four distinct sources and a staff-only fictional experiment.
+- Updated `02-Domains/Education.md`, `03-Arguments/Balanced Governance.md`, and `06-Frameworks/Adoption Readiness Checklist.md`; indexed two papers and two WIRED reports in `05-Source-Library/`, appended four records to `sources/sources.jsonl`, and linked the digest from `Home.md`.
+- Preprint audits do not establish district outcomes or compliance; missing public evidence is not proof of absent governance. An interviewer's founder claims and financing proposals are not independently validated outcomes. No student data used and no email sent.
