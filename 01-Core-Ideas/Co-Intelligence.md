@@ -281,6 +281,10 @@ The deeper [[Human Agency]] question: if the assistant chooses what is worth bro
 
 The same boundary applies to authorship: [WIRED's reporting on draft-history tools](https://www.wired.com/story/authors-can-defend-against-ai-allegations-with-paper-trail-tools/) shows why creators need a way to contest AI-use allegations, but ubiquitous process capture could impose its own surveillance cost. Documented evidence is an option for a fair process, not proof that an unrecorded creator cheated.
 
+## December 17, 2026 — Collaboration must validate the conclusion
+
+[StatValidBench](https://arxiv.org/abs/2612.26972) tests whether a data-analysis agent's conclusion is actually supported by its study design and evidence, rather than merely whether it ran code. Its authors report supported answers rising from 320/432 to 369/432 across six models on 72 simulated tasks using a design-aware scaffold; 20 public-data tasks provide an additional comparison. These are author-reported benchmark results, not evidence that the scaffold reliably improves district decisions. In co-intelligence, the human and agent should jointly write the target question, inspect source data and assumptions, and reject a fluent but unsupported takeaway. Link this handoff to [[AI Field Experiment Evidence]] and [[Human Review Checkpoints]]: faster analysis is only an agency gain when someone can challenge the inference. See [[00-Daily-Digests/2026-12-17]].
+
 ## Related Pages
 - [[Superagency]]
 - [[AI as Copilot]]

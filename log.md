@@ -2613,3 +2613,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-16.md` with five findings across four distinct sources and a staff-only fictional experiment.
 - Updated `02-Domains/Education.md`, `03-Arguments/Balanced Governance.md`, and `06-Frameworks/Adoption Readiness Checklist.md`; indexed two papers and two WIRED reports in `05-Source-Library/`, appended four records to `sources/sources.jsonl`, and linked the digest from `Home.md`.
 - Preprint audits do not establish district outcomes or compliance; missing public evidence is not proof of absent governance. An interviewer's founder claims and financing proposals are not independently validated outcomes. No student data used and no email sent.
+
+## [2026-12-17] ingest | Statistical support, learner insight, fabricated gossip and couples therapy
+- Accepted four sources: two December 16 arXiv preprints and two December 17 WIRED reports; scored and added all four to `sources/sources.jsonl`, `05-Source-Library/Papers.md` and `05-Source-Library/Articles.md`.
+- Created `00-Daily-Digests/2026-12-17.md` with five findings from four sources, limits, and a public-data conclusion-support experiment.
+- Updated `01-Core-Ideas/Co-Intelligence.md`, `06-Frameworks/AI Field Experiment Evidence.md`, `02-Domains/Family and Personal Life.md`, `03-Arguments/The AI Slop Backlash.md`, and `Home.md` for navigation. Three selected durable pages had not been edited in at least seven days; the fourth was edited December 13.
+- Source discovery: three web_search queries returned no results; used publication feeds and directly retrieved articles and arXiv abstracts instead. No email sent.

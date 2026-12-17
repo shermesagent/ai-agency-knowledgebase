@@ -58,6 +58,7 @@ Unresolved questions worth revisiting — what should humans keep doing, what sh
 Daily curated research digests committed to Git by the scheduled research curator. Each includes an executive summary, best sources, tensions, practical applications, and a top insight.
 → [[00-Daily-Digests/2026-12-15|Daily AI Agency Digest — 2026-12-15]] (Misconception hints and high-leverage oversight)
 → [[00-Daily-Digests/2026-12-16|Daily AI Agency Digest — 2026-12-16]] (Child-rights audit, feedback validity, and accountable choice)
+→ [[00-Daily-Digests/2026-12-17|Daily AI Agency Digest — 2026-12-17]] (Supported conclusions, teacher insights, and boundaries for intimate AI)
 → [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-09|Daily AI Agency Digest — 2026-12-09]] (Contestability at every handoff)
 → [[00-Daily-Digests/2026-12-10|Daily AI Agency Digest — 2026-12-10]] (What the average hides)
