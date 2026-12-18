@@ -137,7 +137,7 @@ For organizations preparing for the EU AI Act's August 2, 2026 enforcement date,
 - [[Human Agency]]
 - [[Agentic Workflow Patterns]]
 - [[AI as Copilot]]
-- [[Open Questions]]
+- [[07-Open-Questions/README|Open Questions]]
 
 ### Deployer Sovereignty: Where Final Authority Should Sit (July 2026)
 
