@@ -1,5 +1,8 @@
 # Public Trust and AI
 
+## December 18, 2026 — Traceability is not trust maximization
+[Arvanitis, Zadia and Antonopoulos's mobility-SME case study](https://arxiv.org/abs/2612.27247) connects seven participatory workshops, six engineers' developer intervention, governance records and an 18-indicator evaluation framework to explicit red lines and developer checks. The paired six-person **self-assessment** mean rose from 3.05/5 to 4.22/5, while the authors report user-trust measurements stayed low and largely stable. That is evidence of a documented local governance process and reported learning, **not** independent proof of public trust or better field safety. The useful goal for [[Responsible Deployment]] and [[Human Agency]] is justified, calibrated trust: show who raised a concern, which design constraint changed, and where a person can still object.
+
 ## Core Idea
 The cultural and political legitimacy of AI is not guaranteed by its technical capability. Public trust in AI is shaped by visible signals — graduates booing AI pep talks, workers returning from leave to unrecognizable jobs, polls showing demand for regulation, AI companies running false flag political operations while publishing election safeguards — that reveal a widening gap between elite AI enthusiasm and public anxiety. AI's social license to operate must be earned and maintained, not assumed.
 

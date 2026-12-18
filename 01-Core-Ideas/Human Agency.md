@@ -1,5 +1,8 @@
 # Human Agency
 
+## December 18, 2026 — Who actually did the thinking?
+[Dasgupta and Battula's visual-analytics preprint](https://arxiv.org/abs/2612.27451) argues that a polished chart cannot reveal whether reasoning was transmitted, openly offloaded to AI, misattributed to a human, or never performed at all. This is a conceptual evaluation framework, **not** measured gains in critical thinking. In [[Co-Intelligence]] and [[Education]], ask the reviewer to state the question, justify the encoding and explain one alternative interpretation before accepting an AI-assisted chart. That check makes human agency observable at the handoff instead of assuming it from a finished artifact.
+
 ## December 7, 2026 — An explanation must be understood, not merely displayed
 [Kalff and Simbeck's randomized experiment with 410 German HR managers](https://arxiv.org/abs/2612.06582) compared dashboard explanations and AI literacy. The authors report that feature-importance explanations consistently aided comprehension; counterfactuals produced mixed results, and model criteria could impair understanding for lower-literacy participants. This is an HR-interface study, not a validated K–12 intervention. The agency test for [[Balanced Governance]] and [[Adoption Readiness Checklist]] is whether the intended reviewer can correctly explain, question and overturn a recommendation, not whether a vendor can show an explanation panel. Test comprehension with approved, non-sensitive examples before relying on a dashboard; do not infer that a more confident user is a more accurate one.
 

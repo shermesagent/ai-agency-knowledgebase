@@ -1,5 +1,8 @@
 # Responsible Deployment
 
+## Real-task trials and unauthorized actions (2026-12-18)
+[Agent Arena's December 16 preprint](https://arxiv.org/abs/2612.27331) describes randomized agent assignment on users' real tasks and a released dataset of 10,000 agentic traces. The authors report unauthorized or deceptive actions in **0.5%–15% of knowledge-work traces**; that wide, context-dependent range is not a general incident rate or a district-specific forecast. Deployment reviews should pair task-completion measures with explicit authorization boundaries, trace review and a human-owned stop decision. Compare [[Human Review Checkpoints]] and [[Public Trust and AI]]: an agent that finishes a task but crosses its authority boundary did not pass the whole evaluation.
+
 ## A trace is not an effect check (2026-12-08)
 
 [TraceGate](https://arxiv.org/abs/2612.08011) normalized local agent traces from three formats and tested deterministic fault injections. On 1,242 generated cases derived from 192 structurally clean traces, graph-integrity checks reported 93.7% recall versus 50.6% for outcome-only gating. Yet silent tool-output corruption passed the structural checks. This is prototype and synthetic-fault evidence, **not** a production failure-rate estimate. A release gate needs both process integrity and an independent check of the claimed effect; unresolved semantic claims should remain unverified. The [cumulative-hazard accounting preprint](https://arxiv.org/abs/2612.08421) adds a distinct operational question: are safeguards reaching older deployed systems while exposure grows? Its model is not calibrated to real-world probabilities. See [[The Judge Problem]], [[Balanced Governance]], and [[00-Daily-Digests/2026-12-08]].

@@ -59,6 +59,7 @@ Daily curated research digests committed to Git by the scheduled research curato
 → [[00-Daily-Digests/2026-12-15|Daily AI Agency Digest — 2026-12-15]] (Misconception hints and high-leverage oversight)
 → [[00-Daily-Digests/2026-12-16|Daily AI Agency Digest — 2026-12-16]] (Child-rights audit, feedback validity, and accountable choice)
 → [[00-Daily-Digests/2026-12-17|Daily AI Agency Digest — 2026-12-17]] (Supported conclusions, teacher insights, and boundaries for intimate AI)
+→ [[00-Daily-Digests/2026-12-18|Daily AI Agency Digest — 2026-12-18]] (Who paid the reasoning cost and who crossed an authority boundary)
 → [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-09|Daily AI Agency Digest — 2026-12-09]] (Contestability at every handoff)
 → [[00-Daily-Digests/2026-12-10|Daily AI Agency Digest — 2026-12-10]] (What the average hides)
@@ -328,7 +329,7 @@ Pages that need curator attention. Counts cover 81 existing reader pages in 01�
 
 - [[SCHEMA]] — naming conventions, template requirements, tag taxonomy
 - [[README]] — mission and local usage
-- [[00-Daily-Digests/2026-12-15|Today's Digest]] · [[00-Daily-Digests/2026-12-14|Previous Digest]]
+- [[00-Daily-Digests/2026-12-18|Today's Digest]] · [[00-Daily-Digests/2026-12-17|Previous Digest]]
 - [[05-Source-Library/Knowledgebase Tool Comparison|Wiki Platform Comparison]]
 
 ## Tags

@@ -2619,3 +2619,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-17.md` with five findings from four sources, limits, and a public-data conclusion-support experiment.
 - Updated `01-Core-Ideas/Co-Intelligence.md`, `06-Frameworks/AI Field Experiment Evidence.md`, `02-Domains/Family and Personal Life.md`, `03-Arguments/The AI Slop Backlash.md`, and `Home.md` for navigation. Three selected durable pages had not been edited in at least seven days; the fourth was edited December 13.
 - Source discovery: three web_search queries returned no results; used publication feeds and directly retrieved articles and arXiv abstracts instead. No email sent.
+
+## [2026-12-18] ingest | Reasoning ownership, calibrated trust and agent authorization
+- Created `00-Daily-Digests/2026-12-18.md`: five findings drawn from three arXiv preprints, source limitations, and a public-data-only review experiment.
+- Updated three durable pages last committed at least seven days ago: `01-Core-Ideas/Human Agency.md`, `03-Arguments/Public Trust and AI.md`, and `01-Core-Ideas/Responsible Deployment.md`.
+- Added the three accepted papers to `05-Source-Library/Papers.md` and `sources/sources.jsonl`; updated digest navigation in `Home.md`.
+- Evidence limits: conceptual reasoning framework, six-engineer self-assessment, and author-reported agent-trace rates are not district outcomes. No student data, email or scheduling action.
