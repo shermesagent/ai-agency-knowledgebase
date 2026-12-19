@@ -2625,3 +2625,7 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated three durable pages last committed at least seven days ago: `01-Core-Ideas/Human Agency.md`, `03-Arguments/Public Trust and AI.md`, and `01-Core-Ideas/Responsible Deployment.md`.
 - Added the three accepted papers to `05-Source-Library/Papers.md` and `sources/sources.jsonl`; updated digest navigation in `Home.md`.
 - Evidence limits: conceptual reasoning framework, six-engineer self-assessment, and author-reported agent-trace rates are not district outcomes. No student data, email or scheduling action.
+## [2026-12-19] update | Off-grid compute costs and assistive recovery
+- Accepted two reported articles (MIT Technology Review, December 18; WIRED, December 19) with source-type and evidence caveats. Added them to `05-Source-Library/Articles.md` and `sources/sources.jsonl`.
+- Updated `03-Arguments/Compute and Agency.md`, `02-Domains/Healthcare.md` and `03-Arguments/AI and Inequality.md` with physical-cost, accessibility and manual-exit connections.
+- Created `00-Daily-Digests/2026-12-19.md` with five findings from two sources and a staff-only tabletop experiment; linked it from `Home.md`. No raw source files changed; no email sent.

@@ -60,6 +60,7 @@ Daily curated research digests committed to Git by the scheduled research curato
 → [[00-Daily-Digests/2026-12-16|Daily AI Agency Digest — 2026-12-16]] (Child-rights audit, feedback validity, and accountable choice)
 → [[00-Daily-Digests/2026-12-17|Daily AI Agency Digest — 2026-12-17]] (Supported conclusions, teacher insights, and boundaries for intimate AI)
 → [[00-Daily-Digests/2026-12-18|Daily AI Agency Digest — 2026-12-18]] (Who paid the reasoning cost and who crossed an authority boundary)
+→ [[00-Daily-Digests/2026-12-19|Daily AI Agency Digest — 2026-12-19]] (Physical access, methane costs, and manual exits)
 → [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-09|Daily AI Agency Digest — 2026-12-09]] (Contestability at every handoff)
 → [[00-Daily-Digests/2026-12-10|Daily AI Agency Digest — 2026-12-10]] (What the average hides)
