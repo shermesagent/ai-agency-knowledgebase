@@ -1,5 +1,8 @@
 # Balanced Governance
 
+## December 20, 2026 — A pledge needs an operational test
+[Zvi Mowshowitz's analysis](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) quotes OpenAI alignment head Kai Chen's stated opposition to full recursive self-improvement and proposed human research-owner review before new methods enter large-scale training. This is a reported commitment and an analyst's critique, **not** evidence of compliance or a verified industry-wide rule. A meaningful test for [[Human Review Checkpoints]] asks who owns a research decision, which experimental evidence they can independently examine, what would cause a no-go, and whether review occurs *before* incorporation. Competitive incentives and work that is understandable only in hindsight remain unresolved; compare [[The Comprehension Bottleneck]] and [[00-Daily-Digests/2026-12-20]].
+
 ## December 16, 2026 — Choice requires auditability
 [A five-product education audit](https://arxiv.org/abs/2612.24037) illustrates a governance asymmetry: controlled factual and age-appropriateness tests can look comparatively good while privacy defaults, transparency to children, cultural neutrality, and practical human oversight remain uneven or unverifiable. Request evidence of governance processes instead of inferring their absence from missing public documentation. [[Education]] and [[Adoption Readiness Checklist]] should translate that distinction into procurement questions and a repeatable local walkthrough; a preprint audit is not a compliance determination.
 

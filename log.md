@@ -2629,3 +2629,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Accepted two reported articles (MIT Technology Review, December 18; WIRED, December 19) with source-type and evidence caveats. Added them to `05-Source-Library/Articles.md` and `sources/sources.jsonl`.
 - Updated `03-Arguments/Compute and Agency.md`, `02-Domains/Healthcare.md` and `03-Arguments/AI and Inequality.md` with physical-cost, accessibility and manual-exit connections.
 - Created `00-Daily-Digests/2026-12-19.md` with five findings from two sources and a staff-only tabletop experiment; linked it from `Home.md`. No raw source files changed; no email sent.
+
+## [2026-12-20] ingest | Fast computer use and human-directed research
+- Created `00-Daily-Digests/2026-12-20.md` with five findings from two sources and a staff-only permission-gate experiment.
+- Updated `06-Frameworks/Human Review Checkpoints.md`, `03-Arguments/Balanced Governance.md`, `01-Core-Ideas/The Comprehension Bottleneck.md`, `05-Source-Library/Articles.md`, and `Home.md`.
+- Accepted two sources in `sources/sources.jsonl`; kept a first-person product review separate from population-level evidence and a stated research-governance pledge separate from demonstrated control. Web search returned empty in three publication-specific queries; direct extraction supplied both sources. No email or cron changes.
