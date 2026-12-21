@@ -87,3 +87,9 @@ Pair this with [expert interviews on evaluation-based governance](https://arxiv.
 
 ## Tags
 #practical-ai #responsible-ai #tools
+
+## Three evidence boundaries for a proposed use case (2026-12-21)
+
+[Pei's exploratory mathematics-curriculum audit](https://arxiv.org/abs/2612.30135) used deterministic extraction, a constrained model mapping and a selected O*NET data-scientist skills benchmark. Its 1,463 course-scope-valid rows describe **written** objectives in one five-course pathway, not enacted lessons, student achievement or Texas standards alignment. Before scoring an education use case, record the exact source documents and grade/course TEKS, the comparison benchmark and why it fits, a human-checked sample of mappings and disagreements, and a separate measure of what students actually learn. Do not turn an occupational-skills proxy into a curriculum-quality verdict. See [[Education]] and [[AI Field Experiment Evidence]].
+
+The same boundary discipline applies outside the classroom. [WIRED's wearable-surveillance reporting](https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/) distinguishes accessibility uses from third-party recording: score bystander consent and retention separately from wearer benefit, and verify vendor privacy claims before procurement. [WIRED's data-center reporting](https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/) adds local water, electricity, ratepayer and civic-acceptance costs to the infrastructure ledger; reported pledges and contested proposals are not measured outcomes. Cross-check [[Digital Fiduciary Duty]] and [[Compute and Agency]]. **Decision rule:** a use case advances only when its benefit, consent boundary and external costs each have evidence matched to the actual deployment—not a convenient proxy.

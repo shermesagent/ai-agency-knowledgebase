@@ -2634,3 +2634,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-20.md` with five findings from two sources and a staff-only permission-gate experiment.
 - Updated `06-Frameworks/Human Review Checkpoints.md`, `03-Arguments/Balanced Governance.md`, `01-Core-Ideas/The Comprehension Bottleneck.md`, `05-Source-Library/Articles.md`, and `Home.md`.
 - Accepted two sources in `sources/sources.jsonl`; kept a first-person product review separate from population-level evidence and a stated research-governance pledge separate from demonstrated control. Web search returned empty in three publication-specific queries; direct extraction supplied both sources. No email or cron changes.
+
+## [2026-12-21] ingest | Bystander consent, local compute costs and curriculum proxies
+- Created `00-Daily-Digests/2026-12-21.md` with five findings from three sources and a staff-only, public-document curriculum audit experiment.
+- Updated four durable pages: `01-Core-Ideas/Digital Fiduciary Duty.md`, `02-Domains/Education.md`, `03-Arguments/Compute and Agency.md`, and `06-Frameworks/AI Use Case Evaluation Rubric.md`. Linked the digest in `Home.md`.
+- Accepted two WIRED articles and one arXiv preprint in `05-Source-Library/Articles.md`, `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Vendor safeguards and project pledges remain reported claims; the curriculum map addresses written objectives, not learning outcomes.
+- Publication-specific web searches returned empty; directly extracted articles and paper abstract supplied the accepted material. No raw sources, email or cron settings changed.
