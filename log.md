@@ -2640,3 +2640,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated four durable pages: `01-Core-Ideas/Digital Fiduciary Duty.md`, `02-Domains/Education.md`, `03-Arguments/Compute and Agency.md`, and `06-Frameworks/AI Use Case Evaluation Rubric.md`. Linked the digest in `Home.md`.
 - Accepted two WIRED articles and one arXiv preprint in `05-Source-Library/Articles.md`, `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Vendor safeguards and project pledges remain reported claims; the curriculum map addresses written objectives, not learning outcomes.
 - Publication-specific web searches returned empty; directly extracted articles and paper abstract supplied the accepted material. No raw sources, email or cron settings changed.
+
+## [2026-12-22] ingest | Hidden denominators of agency
+- Created `00-Daily-Digests/2026-12-22.md` with five findings from four arXiv preprints (RSS abstracts only), limitations and a fictional-data memory-control experiment.
+- Updated `04-Use-Cases/AI Executive Assistants.md`, `06-Frameworks/Agency Expansion Framework.md`, and `03-Arguments/AI and Inequality.md`; the first two were last committed at least seven days ago. Linked the digest in `Home.md`.
+- Accepted four papers in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. All numerical results are author-reported; full manuscripts and peer review were not checked.
+- Publication-specific web searches returned empty and two arXiv extractions were rate-limited; arXiv RSS abstracts supplied the evidence. No raw sources, email or cron settings changed.

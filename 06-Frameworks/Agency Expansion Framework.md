@@ -29,6 +29,10 @@ Mollick's [[Human Agency|agency]] argument changes the unit of analysis: if an a
 
 **Small trial:** choose one reversible research task. Before starting, write the question, approved data sources, prohibited actions, and a stop condition. Let the agent propose its own subtasks; record whether the final evidence changed your decision and whether you could trace its sources. Compare that against a manually planned run. Do not grant inbox, student-record, or purchasing access for the trial.
 
+## Measure the direction of influence, not agreement (2026-12-22)
+
+[Shrestha, Liu and Vorobeychik](https://arxiv.org/abs/2612.32006) randomized 565 participants to make 12 incentivized safer-versus-riskier lottery choices each, with no advice or advice attributed to AI, rule-disclosed AI, a human financial adviser or a random peer. In the authors' abstract, safer instead of riskier recommendations increased safer choices by 17–21 percentage points in AI and human-adviser framings, versus four points under the peer framing. The result is a preprint abstract about risky lotteries, not a measured effect in schools, healthcare or actual financial advising. Its agency implication is an **evaluation design**, not a universal effect size: compare choices before and after advice, record whether the recommendation favored the safer or riskier option, and ask whose preferences determined that direction. Agreement alone cannot distinguish influence from pre-existing preference. Pair with [[AI Use Case Evaluation Rubric]] and [[Human Review Checkpoints]]; in any district pilot, use nonconsequential scenarios and no student data.
+
 ## Risks / Limits
 - Avoid treating one positive case study as universal proof.
 - Watch for overreliance, privacy risks, bias, deskilling, labor displacement, and concentration of power.
