@@ -2646,3 +2646,9 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated `04-Use-Cases/AI Executive Assistants.md`, `06-Frameworks/Agency Expansion Framework.md`, and `03-Arguments/AI and Inequality.md`; the first two were last committed at least seven days ago. Linked the digest in `Home.md`.
 - Accepted four papers in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. All numerical results are author-reported; full manuscripts and peer review were not checked.
 - Publication-specific web searches returned empty and two arXiv extractions were rate-limited; arXiv RSS abstracts supplied the evidence. No raw sources, email or cron settings changed.
+
+## [2026-12-23] ingest | Operator autonomy, bystander privacy and agent-built prototypes
+- Created `00-Daily-Digests/2026-12-23.md` with five findings from three sources and a fictional-data approval-map exercise.
+- Updated `01-Core-Ideas/Generative Refusal.md`, `01-Core-Ideas/The Participation Problem.md`, and `01-Core-Ideas/Agentic Technical Debt.md` with distinct, attributed additions; linked the digest in `Home.md` and corrected its stale quick links.
+- Registered two arXiv preprints and one practitioner essay in `05-Source-Library/Papers.md`, `05-Source-Library/Articles.md`, and `sources/sources.jsonl`. Co-design findings and retrospective privacy accounts are not field outcomes; prototype claims are author-reported.
+- Publication-specific web search returned empty; direct extraction supplied sources. Raw sources remained unchanged. No email or cron changes.

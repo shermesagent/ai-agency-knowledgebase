@@ -145,6 +145,10 @@ The uncomfortable design question the paper raises for this page: generative ref
 
 → Source: arXiv 2609.00211 (2026-09-02); [[00-Daily-Digests/2026-09-02]] (The Veto Question)
 
+## Refusal as a learning boundary (2026-12-23)
+
+In [Mollick's account of building an entrepreneurship-class project tool](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep), the agent gives draft feedback and asks for more useful peer comments, but does not write students' projects. He separately rejected an agent-built replacement learning-management system for student records and kept sensitive records in the university system. These are first-person design choices, **not** measured learning outcomes; he says the class had not yet used the tool. The transferable pattern is to make the human contribution explicit: students produce the claim and revision; the tool can question, rehearse and critique. That is [[Generative Refusal]] in a real proposed workflow, with [[Agentic Technical Debt]]'s permission boundary around student records. An autonomy-supportive [co-design preprint](https://arxiv.org/abs/2612.35811) adds an important counterweight: friction should be useful and adjustable, not a blanket refusal that prevents a user from steering or correcting the agent. Its 17 researcher sessions are exploratory design evidence, not classroom validation. See [[The Participation Problem]] and [[Education]].
+
 ## Tags
 
 #human-agency #augmentation #design-patterns #co-intelligence #education #cognitive-surrender #generative-refusal
