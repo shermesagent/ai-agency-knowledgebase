@@ -1,5 +1,10 @@
 # AI Tutor Evaluation Checklist
 
+## December 24, 2026 — Argumentation and independent transfer
+- **Agency test:** [ArgueSpark's N=41 controlled study](https://arxiv.org/abs/2612.39477) reports more evaluative and challenging dialogue moves and greater written uptake of opposing perspectives versus peer-only groups. Ask whether the tool solicits a student claim *before* supplying counterarguments, and whether the student can revise and explain a position afterward; this study does not establish delayed learning or K–12 effectiveness.
+- **Dependency and privacy test:** [Interviews with 20 university students](https://arxiv.org/abs/2612.38248) describe social pressure to use AI, perceived skill erosion and privacy-for-personalization tradeoffs. Make unaided demonstrations and a no-student-records test part of the pilot; these interviews do not quantify how many students lose skills.
+- **Evidence audit:** [A review of 202 creativity-support papers](https://arxiv.org/abs/2612.38000) found claim-to-evidence alignment could coexist with scarce evidence of lasting effects. Score immediate dialogue, delayed unaided performance, and data handling separately. Map any local task to the exact applicable TEKS and approved district tool; see [[Education]], [[Cognitive Surrender]] and [[AI Field Experiment Evidence]].
+
 ## November 25, 2026 — Test autonomy and subgroup experience
 - **Choice of help:** Can learners dismiss or delay a reflection nudge and still request assistance? An [18-student co-design workshop](https://arxiv.org/abs/2611.31573) identified timing, attention and user control as design tensions, not proven improvements in learning.
 - **Independent demonstration:** Ask learners to solve or explain a comparable item *without* AI. A [randomized university graph-algorithm interface study](https://arxiv.org/abs/2611.31899) analyzed 282 post-task questionnaires: visual structure improved unadjusted usability and perceived-effectiveness ratings, not efficiency, satisfaction or post-use emotion. Ratings do not prove learning gains or K–12 transfer. Check results by device, prior chatbot experience and accessibility needs before rollout.

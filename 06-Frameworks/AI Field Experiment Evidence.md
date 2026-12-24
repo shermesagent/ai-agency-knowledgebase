@@ -1,5 +1,8 @@
 # AI Field Experiment Evidence
 
+## December 24, 2026 — Claim–measure matching before outcome claims
+[Yang, Kleinman and Harteveld's scoping review](https://arxiv.org/abs/2612.38000) traced 1,741 claims in 202 CHI creativity-support papers to supporting evidence. The authors found 88% directly aligned, but many claims were narrowly about participant perceptions; lasting effects were rarely supported by later evidence. **Direct alignment is not proof of durable benefit.** An education contrast is [ArgueSpark](https://arxiv.org/abs/2612.39477): its N=41 controlled comparison reports different in-session dialogue acts and written uptake of opposing views, not delayed retention or broad K–12 effects. For any [[Education]] pilot, pre-register separate endpoints for observed behavior, product quality, student perception and later unaided performance; never promote a short-term proxy into a learning claim. See [[AI Tutor Evaluation Checklist]] and [[00-Daily-Digests/2026-12-24]].
+
 ## Core Idea
 AI field experiment evidence is empirical research that tests AI tools in realistic work or learning settings, measuring changes in quality, speed, learning, teamwork, or decision-making rather than relying only on benchmarks or anecdotes.
 

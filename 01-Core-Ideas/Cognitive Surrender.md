@@ -1,5 +1,8 @@
 # Cognitive Surrender
 
+## December 24, 2026 — Dependency is social as well as cognitive
+[Wang, Hou and Goel](https://arxiv.org/abs/2612.38248) interviewed 20 university students who regularly used generative AI for learning. Participants described competitive and social pressure that made non-use costly, perceived skill erosion alongside benefits, work spent checking or repairing outputs, and privacy tradeoffs for personalization. These are **qualitative accounts, not measured skill decline or a K–12 prevalence estimate**. The inference for [[Education]]: an individual “use less AI” message cannot solve a classroom incentive problem by itself. Pair clear norms for permitted help with opportunities to demonstrate independent reasoning; test delayed, unaided performance rather than counting tool sessions. See [[AI Tutor Evaluation Checklist]] and [[00-Daily-Digests/2026-12-24]].
+
 ## Core Idea
 Cognitive surrender is the phenomenon, documented by Wharton researchers, where people stop thinking critically about problems when AI is available and simply accept the AI's output — even when it's wrong. It's not about AI making mistakes; it's about humans abandoning their own cognitive processes.
 

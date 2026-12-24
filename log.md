@@ -2652,3 +2652,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Updated `01-Core-Ideas/Generative Refusal.md`, `01-Core-Ideas/The Participation Problem.md`, and `01-Core-Ideas/Agentic Technical Debt.md` with distinct, attributed additions; linked the digest in `Home.md` and corrected its stale quick links.
 - Registered two arXiv preprints and one practitioner essay in `05-Source-Library/Papers.md`, `05-Source-Library/Articles.md`, and `sources/sources.jsonl`. Co-design findings and retrospective privacy accounts are not field outcomes; prototype claims are author-reported.
 - Publication-specific web search returned empty; direct extraction supplied sources. Raw sources remained unchanged. No email or cron changes.
+
+## [2026-12-24] ingest | Assisted argumentation versus independent learning
+- Created `00-Daily-Digests/2026-12-24.md` with five findings from three arXiv preprints and a fictional-data argument audit.
+- Updated `01-Core-Ideas/Cognitive Surrender.md`, `02-Domains/Education.md`, `06-Frameworks/AI Field Experiment Evidence.md`, and `06-Frameworks/AI Tutor Evaluation Checklist.md`; three of these were last committed at least seven days earlier. Updated `Home.md` navigation.
+- Registered the three papers in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Claim summaries rely on author abstracts; the sources do not establish delayed learning, measured skill erosion, or K–12 effectiveness. No raw sources, email or cron settings changed.
