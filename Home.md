@@ -66,6 +66,7 @@ Daily curated research digests committed to Git by the scheduled research curato
 → [[00-Daily-Digests/2026-12-22|Daily AI Agency Digest — 2026-12-22]] (Hidden denominators: memory, advice, learning and off-site land)
 → [[00-Daily-Digests/2026-12-23|Daily AI Agency Digest — 2026-12-23]] (Steerability, bystander privacy and approved boundaries)
 → [[00-Daily-Digests/2026-12-24|Daily AI Agency Digest — 2026-12-24]] (Argumentation, dependency and testing lasting learning)
+→ [[00-Daily-Digests/2026-12-25|Daily AI Agency Digest — 2026-12-25]] (When AI helps, who audits, and family boundaries)
 → [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-09|Daily AI Agency Digest — 2026-12-09]] (Contestability at every handoff)
 → [[00-Daily-Digests/2026-12-10|Daily AI Agency Digest — 2026-12-10]] (What the average hides)
@@ -335,7 +336,7 @@ Pages that need curator attention. Counts cover 81 existing reader pages in 01�
 
 - [[SCHEMA]] — naming conventions, template requirements, tag taxonomy
 - [[README]] — mission and local usage
-- [[00-Daily-Digests/2026-12-24|Today's Digest]] · [[00-Daily-Digests/2026-12-23|Previous Digest]]
+- [[00-Daily-Digests/2026-12-25|Today's Digest]] · [[00-Daily-Digests/2026-12-24|Previous Digest]]
 - [[05-Source-Library/Knowledgebase Tool Comparison|Wiki Platform Comparison]]
 
 ## Tags

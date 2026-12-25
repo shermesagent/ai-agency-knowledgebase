@@ -158,6 +158,10 @@ Add a two-time-point review to the existing classification: before rollout and a
 
 [Capable Agents, Sticky Tools](https://arxiv.org/abs/2612.02884) uses an LLM-agent simulation inspired by a South Korean public-sector champion program. It contains no actual program data or policy evaluation. Within its simulated high-workload tests, tool creation and direct handover stalled before colleague reuse; passive catalogue listings alone did not produce broad diffusion. This is a hypothesis generator, not evidence that real district champions fail. For a bounded, voluntary team pilot, log four separate steps: a task owner tests a tool; a peer receives a timely demonstration; that peer executes it on an approved task; the peer can maintain or abandon it. Record training and support time as costs, and compare to existing workflow quality before recommending rollout. Keep district data in approved systems. See [[Work]] and [[Responsible Deployment]].
 
+## Assistance timing is part of the task classification (2026-12-25)
+
+[Dahmani et al.'s enterprise-work preprint](https://arxiv.org/abs/2612.39877) contrasts No AI, AI Before, AI After and AI Throughout in an experiment with 103 workers. Its abstract reports better immediate evaluator-rated quality but lower *self-reported* engagement and ownership with continuous access, plus more similar final outputs. This is not a longitudinal measure of skill. Add a **timing** column to any adoption trial: which steps are human-first, which allow AI critique, which permit continuous assistance, and what is the deliberate stop or approval point? Set task-specific priorities in advance; record baseline quality, time, reviewer burden, worker explanation and ownership. A faster task is not automatically a better job. See [[Work]], [[AI as Copilot]] and [[Human Review Checkpoints]].
+
 ## Related Pages
 - [[Work]]
 - [[AI Use Case Evaluation Rubric]]

@@ -2657,3 +2657,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-24.md` with five findings from three arXiv preprints and a fictional-data argument audit.
 - Updated `01-Core-Ideas/Cognitive Surrender.md`, `02-Domains/Education.md`, `06-Frameworks/AI Field Experiment Evidence.md`, and `06-Frameworks/AI Tutor Evaluation Checklist.md`; three of these were last committed at least seven days earlier. Updated `Home.md` navigation.
 - Registered the three papers in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Claim summaries rely on author abstracts; the sources do not establish delayed learning, measured skill erosion, or K–12 effectiveness. No raw sources, email or cron settings changed.
+
+## [2026-12-25] ingest | Timing assistance, expert-audited grading and family routines
+- Created `00-Daily-Digests/2026-12-25.md` with five findings and an approved staff-only timing and holistic-veto experiment.
+- Updated `01-Core-Ideas/AI as Copilot.md`, `02-Domains/Work.md`, `06-Frameworks/Task-Level AI Adoption.md`, `06-Frameworks/AI Use Case Evaluation Rubric.md`, and `02-Domains/Family and Personal Life.md`; the first three were last committed over seven days ago. Linked the digest in `Home.md`.
+- Registered three arXiv preprint RSS abstracts in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Manuscripts and peer review were not independently checked; short-term task performance is not durable skill, and a small child-parent deployment is not clinical treatment evidence. No raw sources, email or cron settings changed.

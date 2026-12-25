@@ -85,6 +85,10 @@ Pair this with [expert interviews on evaluation-based governance](https://arxiv.
 
 [Chen, Zheng and Zhu](https://arxiv.org/abs/2611.14333) analyze 1,260,967 blind Chatbot Arena votes from May 2023 to August 2024 on fixed model pairs. The share of votes calling *both* fixed models bad rose by 1.71 percentage points per month while the stronger model's share of decisive votes stayed flat in their comparisons. The authors' interpretation is that evaluators' absolute standard shifted; it does **not** show a specific current model improved or declined, nor does Arena measure district instructional quality. For any institutional AI pilot, keep a stable set of real, approved test cases and a versioned rubric; report absolute pass rates alongside pairwise preference, model version, reviewer and date. An apparent drop in satisfaction may reflect model changes, rater expectations or task-mix changes—investigate rather than assume. See [[AI Tutor Evaluation Checklist]] and [[Human Review Checkpoints]].
 
+## Audit the grader before optimizing the agent (2026-12-25)
+
+[Martin, Hasanbeig and Henley's spreadsheet-agent preprint](https://arxiv.org/abs/2612.40017) reports an audit with five finance experts and 75 dimension-level judgments. The authors' abstract says experts often accepted explicit, evidence-visible rubric verdicts yet distrusted an illegible table that passed four of five dimensions; their revised rubric matched six of seven re-created study verdicts, compared with four for the initial rubric. These are small, specialized assessments, not validated district rubrics. For a consequential use case, first show the task output and criterion evidence to domain reviewers; add a holistic **unusable despite passing components** veto, record disagreements, and version the scoring rules before any optimization loop. For education, independently verify the exact TEKS and student-work boundary rather than borrowing the finance rubric. See [[AI Field Experiment Evidence]] and [[Human Review Checkpoints]]. **Why this matters:** improving a measured score can make the wrong target look more convincing.
+
 ## Tags
 #practical-ai #responsible-ai #tools
 
