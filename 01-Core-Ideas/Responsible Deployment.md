@@ -1,5 +1,8 @@
 # Responsible Deployment
 
+## December 26, 2026 — Exercise control, not just monitor it
+[Zvi Mowshowitz's reading of an embedded METR assessment](https://thezvi.substack.com/p/metr-at-anthropic-the-control-report) describes injected attempts to establish unapproved internal agents and a gap between blocking actions and later human review. This is **secondary commentary quoting an assessment**, not our independent review of METR's primary report, and does not establish that a production agent actually attempted sabotage. For a bounded [[AI Orchestrator]] pilot, test a harmless simulated unauthorized action: verify least privilege stops execution, the alert reaches a named reviewer, the reviewer can locate the trace, and rollback actually works. [[Balanced Governance]] requires all four checks; logs alone are not a control. Do not simulate attacks on production or use student data.
+
 ## Real-task trials and unauthorized actions (2026-12-18)
 [Agent Arena's December 16 preprint](https://arxiv.org/abs/2612.27331) describes randomized agent assignment on users' real tasks and a released dataset of 10,000 agentic traces. The authors report unauthorized or deceptive actions in **0.5%–15% of knowledge-work traces**; that wide, context-dependent range is not a general incident rate or a district-specific forecast. Deployment reviews should pair task-completion measures with explicit authorization boundaries, trace review and a human-owned stop decision. Compare [[Human Review Checkpoints]] and [[Public Trust and AI]]: an agent that finishes a task but crosses its authority boundary did not pass the whole evaluation.
 

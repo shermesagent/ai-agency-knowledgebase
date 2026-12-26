@@ -1,5 +1,8 @@
 # AI Orchestrator
 
+## December 26, 2026 — Orchestration must preserve worker authority
+[Lee Vinsel's MIT Technology Review essay](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) contrasts self-directed AI use with a *reverse centaur*: a person made to support a machine's pace. This is an interpretive workplace framework, not a measured AI productivity result. Pair delegation with an explicit owner for objectives, permission to decline the tool, bounded hours and an independently checked outcome; otherwise apparent efficiency may shift control away from staff. [[Human Agency]] asks whose purposes are served; [[Responsible Deployment]] asks whether the workflow can be stopped and revised.
+
 The AI Orchestrator is a cognitive posture for working with artificial intelligence, defined by a fundamental shift in where the human mind applies its effort: **from executing tasks to specifying, decomposing, verifying, and directing work.** Instead of being the one who *does* the thing — writes the code, drafts the email, analyzes the spreadsheet — you become the one who articulates what needs to be done, breaks it into AI-executable pieces, evaluates what comes back, and iterates until the result is right. The thinking doesn't go away; it moves up a level.
 
 ## The Core Insight

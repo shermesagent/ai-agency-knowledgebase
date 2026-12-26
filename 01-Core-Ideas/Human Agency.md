@@ -1,5 +1,8 @@
 # Human Agency
 
+## December 26, 2026 — Agency depends on who sets the pace
+[Lee Vinsel's historical analysis](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/) distinguishes a worker choosing AI for a bounded purpose from a worker required to serve an AI-driven production schedule. The latter is Cory Doctorow's *reverse centaur* framing, as presented in Vinsel's review, not an independently measured prevalence estimate. When evaluating [[AI Orchestrator]] or [[Responsible Deployment]], ask whether staff can set the goal and pace, refuse an unsuitable tool, inspect results, and share in any saved time. A faster output alone cannot establish increased autonomy; compare [[Work]].
+
 ## December 18, 2026 — Who actually did the thinking?
 [Dasgupta and Battula's visual-analytics preprint](https://arxiv.org/abs/2612.27451) argues that a polished chart cannot reveal whether reasoning was transmitted, openly offloaded to AI, misattributed to a human, or never performed at all. This is a conceptual evaluation framework, **not** measured gains in critical thinking. In [[Co-Intelligence]] and [[Education]], ask the reviewer to state the question, justify the encoding and explain one alternative interpretation before accepting an AI-assisted chart. That check makes human agency observable at the handoff instead of assuming it from a finished artifact.
 

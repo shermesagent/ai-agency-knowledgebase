@@ -2662,3 +2662,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-25.md` with five findings and an approved staff-only timing and holistic-veto experiment.
 - Updated `01-Core-Ideas/AI as Copilot.md`, `02-Domains/Work.md`, `06-Frameworks/Task-Level AI Adoption.md`, `06-Frameworks/AI Use Case Evaluation Rubric.md`, and `02-Domains/Family and Personal Life.md`; the first three were last committed over seven days ago. Linked the digest in `Home.md`.
 - Registered three arXiv preprint RSS abstracts in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Manuscripts and peer review were not independently checked; short-term task performance is not durable skill, and a small child-parent deployment is not clinical treatment evidence. No raw sources, email or cron settings changed.
+
+## [2026-12-26] ingest | Worker authority and agent-control exercises
+- Created `00-Daily-Digests/2026-12-26.md` with five attributed findings from two essays and a staff-only sandbox control test.
+- Updated `01-Core-Ideas/Human Agency.md`, `01-Core-Ideas/Responsible Deployment.md`, and `01-Core-Ideas/AI Orchestrator.md` (all last committed at least seven days earlier); refreshed `Home.md` navigation.
+- Registered the two articles in `05-Source-Library/Articles.md` and `sources/sources.jsonl`. Vinsel's argument is historical interpretation; METR figures remain secondary reporting because the primary report was not independently located. No raw sources, email or cron settings changed.
