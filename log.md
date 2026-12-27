@@ -2667,3 +2667,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-26.md` with five attributed findings from two essays and a staff-only sandbox control test.
 - Updated `01-Core-Ideas/Human Agency.md`, `01-Core-Ideas/Responsible Deployment.md`, and `01-Core-Ideas/AI Orchestrator.md` (all last committed at least seven days earlier); refreshed `Home.md` navigation.
 - Registered the two articles in `05-Source-Library/Articles.md` and `sources/sources.jsonl`. Vinsel's argument is historical interpretation; METR figures remain secondary reporting because the primary report was not independently located. No raw sources, email or cron settings changed.
+
+## [2026-12-27] ingest | User-shaped widgets and maker economics
+- Created `00-Daily-Digests/2026-12-27.md` with five attributed findings, counterarguments and a staff-only one-task prototype audit.
+- Updated `01-Core-Ideas/Practical AI.md`, `02-Domains/Entrepreneurship.md`, and `03-Arguments/Case for AI Optimism.md` (all last committed more than seven days earlier), `05-Source-Library/Articles.md`, and `Home.md` navigation; registered the two WIRED articles in `sources/sources.jsonl`.
+- Sunday scoped lint: 910 source records parse as JSON with no duplicate IDs; no invalid tags in edited content. Link scan found 18 unresolved or alias/placeholder candidates in edited files, all outside today's added links (including historical `Home.md` digest aliases); 27 reader pages exceed 200 lines, and the only duplicate stem is intentional section `README.md` files. No raw source files, email or cron settings changed.

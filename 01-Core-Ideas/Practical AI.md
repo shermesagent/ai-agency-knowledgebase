@@ -6,6 +6,11 @@ Practical AI emphasizes bounded, useful workflows that solve real problems, prod
 ## Why It Matters
 Practical AI is where the knowledgebase's abstractions meet daily life. Superagency, Co-Intelligence, and Cognitive Surrender are theoretical frameworks — Practical AI is the translation layer. Without practical adoption patterns, the Superagency thesis remains an aspiration. With them, it becomes a set of teachable, repeatable workflows that anyone can use to expand their agency.
 
+### Personal tools and physical prototypes (2026-12-27)
+Two [WIRED](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/) [reports](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/) illustrate a useful task-first progression: a person specifies a narrow need, uses AI to make a custom interface or printable design, and checks whether the result is worth keeping. Reece Rogers kept several personally useful phone widgets after a week of testing; Paresh Dave profiles makers using AI to prepare 3D-printable objects. These are reported examples, **not** measured population-level productivity or adoption. [[Entrepreneurship]] examines the production side; [[Human Agency]] asks who retains the choice to use and modify the tool.
+
+The operative test is not whether a prototype can be generated, but whether a user can complete the intended task with acceptable setup time, ongoing cost, reliability and control. Rogers describes a slow paid-beta build, per-request usage limits, one app connection per widget and blocked sensitive apps. Dave reports that one maker's classroom keychains likely cost more than buying them; materials, failed prints and physical safety remain outside the prompt. Curator synthesis: **track the whole workflow, not the demo moment.** See [[AI Use Case Evaluation Rubric]] and [[00-Daily-Digests/2026-12-27]].
+
 The knowledgebase was seeded on May 24, 2026. This page was a stub until June 16. The evidence has accumulated rapidly in those three weeks — from Mollick's practical adoption guides to the SBE Council's small business data (82% using AI, 77% optimistic) to SCAN's task allocation framework to the maturation of Deep Research across all three major platforms.
 
 ## Best Supporting Sources

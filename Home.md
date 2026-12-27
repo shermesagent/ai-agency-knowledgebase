@@ -68,6 +68,7 @@ Daily curated research digests committed to Git by the scheduled research curato
 → [[00-Daily-Digests/2026-12-24|Daily AI Agency Digest — 2026-12-24]] (Argumentation, dependency and testing lasting learning)
 → [[00-Daily-Digests/2026-12-25|Daily AI Agency Digest — 2026-12-25]] (When AI helps, who audits, and family boundaries)
 → [[00-Daily-Digests/2026-12-26|Daily AI Agency Digest — 2026-12-26]] (Worker authority and agent-control exercises)
+→ [[00-Daily-Digests/2026-12-27|Daily AI Agency Digest — 2026-12-27]] (User-shaped widgets, maker costs and the whole-workflow test)
 → [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-09|Daily AI Agency Digest — 2026-12-09]] (Contestability at every handoff)
 → [[00-Daily-Digests/2026-12-10|Daily AI Agency Digest — 2026-12-10]] (What the average hides)
@@ -321,7 +322,7 @@ _See [[log]] for the full commit history._
 
 ## Staleness Tracker
 
-Pages that need curator attention. Counts cover 81 existing reader pages in 01–04 and 06, excluding section READMEs. Computed 2026-11-21 from latest Git commit dates, treating today's three edited durable pages as refreshed.
+Historical snapshot computed 2026-11-21 from latest Git commit dates for 81 reader pages in 01–04 and 06, excluding section READMEs. **Not a current staleness count**; daily curation has continued since this snapshot. On 2026-12-27, [[Practical AI]], [[Entrepreneurship]] and [[Case for AI Optimism]] were refreshed; a complete recount is still needed before using the table for prioritization.
 
 **Staleness by days since last edit:**
 
