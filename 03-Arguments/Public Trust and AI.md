@@ -1,5 +1,10 @@
 # Public Trust and AI
 
+## December 28, 2026 — Acceptance is a situated test, not a feature
+[Kazuya Nagao's WIRED report](https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/) describes a September–November trial of mobile waste bins at Shinjuku Station. JR East staff reported no major incidents and largely positive comments, but the article supplies neither a representative passenger survey nor independently measured effects on cleanup labor, safety or privacy. The test matters because its design addressed a concrete tradeoff: scarce stationary bins for security reasons versus passenger access and repeated staff collection rounds. The robots' cameras and visual navigation also raise a separate question about bystanders that favorable reactions to a cute design cannot settle.
+
+**Trust test:** before extending a visible AI or autonomous service, publish the task it solves, how people can avoid it, what sensors collect and retain, who reviews incidents, and how staff and affected passengers can challenge the deployment. This operationalizes [[Responsible Deployment]] and the distribution questions in [[Risk-Benefit Matrix]]; it is a proposed governance test, not an outcome established by the station pilot.
+
 ## December 18, 2026 — Traceability is not trust maximization
 [Arvanitis, Zadia and Antonopoulos's mobility-SME case study](https://arxiv.org/abs/2612.27247) connects seven participatory workshops, six engineers' developer intervention, governance records and an 18-indicator evaluation framework to explicit red lines and developer checks. The paired six-person **self-assessment** mean rose from 3.05/5 to 4.22/5, while the authors report user-trust measurements stayed low and largely stable. That is evidence of a documented local governance process and reported learning, **not** independent proof of public trust or better field safety. The useful goal for [[Responsible Deployment]] and [[Human Agency]] is justified, calibrated trust: show who raised a concern, which design constraint changed, and where a person can still object.
 

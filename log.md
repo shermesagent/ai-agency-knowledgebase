@@ -2672,3 +2672,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-27.md` with five attributed findings, counterarguments and a staff-only one-task prototype audit.
 - Updated `01-Core-Ideas/Practical AI.md`, `02-Domains/Entrepreneurship.md`, and `03-Arguments/Case for AI Optimism.md` (all last committed more than seven days earlier), `05-Source-Library/Articles.md`, and `Home.md` navigation; registered the two WIRED articles in `sources/sources.jsonl`.
 - Sunday scoped lint: 910 source records parse as JSON with no duplicate IDs; no invalid tags in edited content. Link scan found 18 unresolved or alias/placeholder candidates in edited files, all outside today's added links (including historical `Home.md` digest aliases); 27 reader pages exceed 200 lines, and the only duplicate stem is intentional section `README.md` files. No raw source files, email or cron settings changed.
+
+## [2026-12-28] ingest | Public-space acceptance and usable model control
+- Created `00-Daily-Digests/2026-12-28.md` with five attributed findings, limitations and a staff-only control-and-recovery experiment.
+- Updated `03-Arguments/Public Trust and AI.md`, `03-Arguments/The Turing Trap.md` and `06-Frameworks/Risk-Benefit Matrix.md` (each last committed at least seven days earlier), plus `05-Source-Library/Articles.md` and `Home.md` navigation.
+- Registered the WIRED Shinjuku pilot account and attributed Zvi model commentary in `sources/sources.jsonl`. Reported pilot outcomes come from the operator; model reactions are anecdotal and the commentary extraction was incomplete. No raw sources, email or cron settings changed.

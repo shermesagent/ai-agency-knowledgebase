@@ -1,5 +1,8 @@
 # The Turing Trap
 
+## December 28, 2026 — Measure the labor that remains
+[WIRED's Shinjuku Station account](https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/) reports that staff previously collected waste bags more than a dozen times daily and that JR East tested mobile bins in passenger areas. The account does **not** quantify post-pilot staff hours, job changes, maintenance work or net service quality. Calling this labor augmentation or replacement already would outrun the evidence. A bounded [[Task-Level AI Adoption]] review should compare collection and exception-handling hours before and after, record who monitors sensors and intervenes when navigation stalls, and ask workers whether the change improves their discretion and safety. Public acceptance is a separate dimension: see [[Public Trust and AI]]. The distinction is the trap's practical escape hatch—design around the work people retain, rather than counting a robot as a worker removed.
+
 ## Core Idea
 The Turing Trap is Erik Brynjolfsson’s warning that AI progress can be misdirected when society rewards machines for imitating or replacing humans instead of augmenting what humans can do.
 
