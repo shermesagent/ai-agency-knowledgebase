@@ -2677,3 +2677,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-28.md` with five attributed findings, limitations and a staff-only control-and-recovery experiment.
 - Updated `03-Arguments/Public Trust and AI.md`, `03-Arguments/The Turing Trap.md` and `06-Frameworks/Risk-Benefit Matrix.md` (each last committed at least seven days earlier), plus `05-Source-Library/Articles.md` and `Home.md` navigation.
 - Registered the WIRED Shinjuku pilot account and attributed Zvi model commentary in `sources/sources.jsonl`. Reported pilot outcomes come from the operator; model reactions are anecdotal and the commentary extraction was incomplete. No raw sources, email or cron settings changed.
+
+## [2026-12-29] ingest | Independent learning, staged writing help and action-level authorization
+- Created `00-Daily-Digests/2026-12-29.md` with five differentiated findings, limitations and a staff-only writing experiment; linked it in `Home.md`.
+- Updated `01-Core-Ideas/The Comprehension Bottleneck.md`, `04-Use-Cases/AI Writing Partners.md`, `04-Use-Cases/AI for School Districts.md` and `06-Frameworks/Human Review Checkpoints.md` (each last committed at least seven days earlier).
+- Registered three arXiv sources in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Preprints and author analyses are attributed; assisted results are not treated as independent learning, qualitative agent evidence is not treated as incident prevalence. No raw sources, email or cron settings changed.

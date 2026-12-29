@@ -70,6 +70,7 @@ Daily curated research digests committed to Git by the scheduled research curato
 → [[00-Daily-Digests/2026-12-26|Daily AI Agency Digest — 2026-12-26]] (Worker authority and agent-control exercises)
 → [[00-Daily-Digests/2026-12-27|Daily AI Agency Digest — 2026-12-27]] (User-shaped widgets, maker costs and the whole-workflow test)
 → [[00-Daily-Digests/2026-12-28|Daily AI Agency Digest — 2026-12-28]] (Public-space pilot, retained work and usable control)
+→ [[00-Daily-Digests/2026-12-29|Daily AI Agency Digest — 2026-12-29]] (Independent learning, staged feedback and agent authorization)
 → [[00-Daily-Digests/2026-12-08|Daily AI Agency Digest — 2026-12-08]] (The three-layer verification test)
 → [[00-Daily-Digests/2026-12-09|Daily AI Agency Digest — 2026-12-09]] (Contestability at every handoff)
 → [[00-Daily-Digests/2026-12-10|Daily AI Agency Digest — 2026-12-10]] (What the average hides)
@@ -339,7 +340,7 @@ Historical snapshot computed 2026-11-21 from latest Git commit dates for 81 read
 
 - [[SCHEMA]] — naming conventions, template requirements, tag taxonomy
 - [[README]] — mission and local usage
-- [[00-Daily-Digests/2026-12-28|Today's Digest]] · [[00-Daily-Digests/2026-12-27|Previous Digest]]
+- [[00-Daily-Digests/2026-12-29|Today's Digest]] · [[00-Daily-Digests/2026-12-28|Previous Digest]]
 - [[05-Source-Library/Knowledgebase Tool Comparison|Wiki Platform Comparison]]
 
 ## Tags

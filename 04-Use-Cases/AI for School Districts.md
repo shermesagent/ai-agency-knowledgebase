@@ -1,5 +1,8 @@
 # AI for School Districts
 
+## December 29, 2026 — Separate assisted scores from independent learning
+[Sajjadi Mohammadabadi's preprint](https://arxiv.org/abs/2612.45142) synthesizes 39 randomized and quasi-experimental studies: tests allowing AI showed a positive average effect (Hedges' g = 0.56), while tests without the tool had a small, uncertain effect (g = 0.08; 95% CI −0.11 to 0.26). A reanalysis of a field experiment with 839 high-school mathematics students found higher practice scores with both unrestricted AI and an answer-withholding tutor, but no improvement on a closed-book exam. These are the author's analyses of heterogeneous studies and one earlier experiment, not a new district trial or proof that all AI tutoring fails. For pilots, preregister an unaided, appropriately delayed transfer measure alongside assisted practice and record student/teacher experience. Compare [[AI Tutor Evaluation Checklist]] and [[The Comprehension Bottleneck]]; see [[00-Daily-Digests/2026-12-29]].
+
 ## Core Idea
 School districts can use AI for teacher support, tutoring pilots, curriculum alignment, translation, family communication, analytics, and operational efficiency — but only inside clear educational goals, privacy rules, and human review.
 

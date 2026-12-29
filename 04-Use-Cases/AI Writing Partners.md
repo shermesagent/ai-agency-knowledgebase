@@ -1,5 +1,8 @@
 # AI Writing Partners
 
+## December 29, 2026 — Revision by escalation rather than default rewriting
+[Atmadja and colleagues' staged-feedback study](https://arxiv.org/abs/2612.42116) randomized writers to staged versus immediate feedback while keeping the same argument diagram in both conditions. In the staged condition, writers could inspect a location cue, request a hint, then ask for a direct correction. They **reported** greater calibrated reliance, authorship and voice preservation; interaction logs, interviews and linguistic review provided process context. This supports testing writer-controlled help levels, not a claim of improved long-term writing skill or a verified K–12 effect. In a local writing pilot, compare hint-first with immediate rewrite on the same prompt, preserve drafts and ask writers to explain their revisions unaided. Link this choice to [[The Comprehension Bottleneck]] and [[Human Review Checkpoints]]; see [[00-Daily-Digests/2026-12-29]].
+
 ## Core Idea
 AI can serve as a writing partner for ideation, drafting, revision, translation, tone adaptation, and reader-perspective simulation. But the *quality of the partnership* — and whether it amplifies or erodes the writer's voice — depends almost entirely on **how** the writer uses AI, not on what the AI can do. The difference between AI as a co-pilot and AI as a replacement is visible in keystroke-level interaction patterns: strategic questioning vs. direct generation.
 
