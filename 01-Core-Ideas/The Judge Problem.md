@@ -140,6 +140,12 @@ The evaluation lesson is sharper than answer accuracy: score interval coverage, 
 - [[Responsible Deployment]]
 - [[00-Daily-Digests/2026-08-12]]
 
+## Missing fields and mislabeled success (2026-12-30)
+
+[Lu et al.](https://arxiv.org/abs/2612.45701) compared LLM reviewers with deterministic checks in a personal-trading-agent sandbox. Reviewers often noticed a field that contradicted the owner's mandate yet missed the *same field when absent*; code stopped 39 of 41 defective main-run plans. A cited page's injected instruction remained a residual content risk. These are simulated, single-owner tests, not a guarantee that a gate will catch every live attack. The practical implication for [[Agentic Verification]] is to make required fields, permitted requesters and authorization limits explicit and fail closed; keep human review for undefined choices. [[Digital Fiduciary Duty]] specifies whose mandate counts.
+
+[Tomar](https://arxiv.org/abs/2612.45506) offers a second evaluator failure mode: an agent can deliver an apparently correct result while breaking the governing procedure. In four public benchmark settings, human-checked labels differed from benchmark labels on 23% of sampled runs; scores against benchmark labels did not carry over unchanged to human-checked labels. The exact rates are sample- and rubric-dependent. Evaluate both **outcome** and **process**, and audit the reference labels before trusting a judge's agreement score. **Why it matters:** a high-scoring judge can approve an unauthorized workflow if the benchmark never checked authorization.
+
 ## Tags
 
 #verification #governance #human-agency #responsible-ai #ai-optimism #research #counterarguments

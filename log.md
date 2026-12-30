@@ -2682,3 +2682,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-29.md` with five differentiated findings, limitations and a staff-only writing experiment; linked it in `Home.md`.
 - Updated `01-Core-Ideas/The Comprehension Bottleneck.md`, `04-Use-Cases/AI Writing Partners.md`, `04-Use-Cases/AI for School Districts.md` and `06-Frameworks/Human Review Checkpoints.md` (each last committed at least seven days earlier).
 - Registered three arXiv sources in `05-Source-Library/Papers.md` and `sources/sources.jsonl`. Preprints and author analyses are attributed; assisted results are not treated as independent learning, qualitative agent evidence is not treated as incident prevalence. No raw sources, email or cron settings changed.
+
+## [2026-12-30] ingest | Accessible agency, mandate checks and agent privacy
+- Created `00-Daily-Digests/2026-12-30.md` with five source-backed findings, evidence limitations and a no-live-access agent-review experiment.
+- Updated `01-Core-Ideas/Digital Fiduciary Duty.md`, `01-Core-Ideas/The Judge Problem.md` and `06-Frameworks/Agency Expansion Framework.md` to connect third-party privacy, omitted authorization fields, accessible baselines and repair assistance.
+- Registered three arXiv preprints and two WIRED articles in `sources/sources.jsonl`, `05-Source-Library/Papers.md` and `05-Source-Library/Articles.md`; updated `Home.md` navigation. Preprint sandbox findings and hands-on reporting are not presented as production outcomes or measured prevalence. No raw sources, email or cron settings changed.

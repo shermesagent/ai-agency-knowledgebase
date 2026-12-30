@@ -44,6 +44,12 @@ Mollick's [[Human Agency|agency]] argument changes the unit of analysis: if an a
 
 **Memory control:** Ask users to test whether a saved memory rule permits transfer to a *different task*, not only whether it passes one allow/deny preview. [Tonni and Shahid](https://arxiv.org/abs/2611.17874) enumerate ambiguous permission previews under a specified rule vocabulary; their small 20-person pilot does not prove an improved UI works. For any deletion rule, test query-critical false drops before erasing facts: [Vinayaka's controlled study](https://arxiv.org/abs/2611.17338) found hard deletion can worsen accuracy under resolver errors. Retain an auditable, user-correctable path rather than equating automatic forgetting with user control. See [[Digital Fiduciary Duty]].
 
+## Accessibility and repair as agency tests (2026-12-30)
+
+[Travis Gilly's preprint](https://arxiv.org/abs/2612.45664) challenges a one-size-fits-all "unaided" metric for skill preservation. Its audit of 24 AI-and-skill studies reports that only one recorded disability, with three disabled participants. This is a critique of study coverage, not an experiment proving that every AI accommodation works. When assessing an aid, state the essential capability and compare meaningful task access, autonomy and transfer; do not remove a justified accommodation merely to make every participant take an identical tool-free test. [[The Comprehension Bottleneck]] still matters when the goal genuinely requires independent comprehension. **Why it matters:** an apparent loss of unaided performance can mean something different when the baseline excludes disabled people from the task.
+
+[WIRED's hands-on iFixit Workbench report](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/) illustrates a different expansion: helping someone diagnose and repair something they own, with guides and parts linked in the same workflow. One reviewer's successful controller repair and mixed chatbot experience cannot establish overall effectiveness. Measure whether novices can finish safely, choose among parts, and repeat the task; note that a parts seller has a commercial incentive. [[Human Agency]] means retaining choice and understanding, not just completing a purchase. **Why it matters:** independence from replacement can be an agency gain, but recommendations deserve a conflict-of-interest check.
+
 ## Related Pages
 - [[Human Agency]]
 - [[AI Use Case Evaluation Rubric]]
