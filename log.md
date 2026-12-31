@@ -2687,3 +2687,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2026-12-30.md` with five source-backed findings, evidence limitations and a no-live-access agent-review experiment.
 - Updated `01-Core-Ideas/Digital Fiduciary Duty.md`, `01-Core-Ideas/The Judge Problem.md` and `06-Frameworks/Agency Expansion Framework.md` to connect third-party privacy, omitted authorization fields, accessible baselines and repair assistance.
 - Registered three arXiv preprints and two WIRED articles in `sources/sources.jsonl`, `05-Source-Library/Papers.md` and `05-Source-Library/Articles.md`; updated `Home.md` navigation. Preprint sandbox findings and hands-on reporting are not presented as production outcomes or measured prevalence. No raw sources, email or cron settings changed.
+
+## [2026-12-31] ingest | Independent learning, agent social pressure and consent
+- Created `00-Daily-Digests/2026-12-31.md` with five differentiated findings, limitations, a staff-only experiment and two candidates for future durable pages.
+- Updated `02-Domains/Healthcare.md`, `06-Frameworks/Beyond Prompting.md`, `06-Frameworks/AI Tutor Evaluation Checklist.md` and `06-Frameworks/Adoption Readiness Checklist.md`; the first two had not been updated for more than seven days.
+- Registered four arXiv preprints and one WIRED practitioner article in `sources/sources.jsonl`, `05-Source-Library/Papers.md` and `05-Source-Library/Articles.md`; updated `Home.md` navigation. Simulations, interviews, short-term experiment results and commentary are not treated as district or bedside deployment effects. No raw files, email or cron settings changed.

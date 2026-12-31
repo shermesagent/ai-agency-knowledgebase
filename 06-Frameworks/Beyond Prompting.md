@@ -1,7 +1,7 @@
 ---
 title: Beyond Prompting — Phase 2 → Phase 3 Transition
 created: 2026-06-19
-updated: 2026-08-15
+updated: 2026-12-31
 type: framework
 tags: [framework, transition, maturity, prompting, agents, abstraction]
 confidence: high
@@ -157,3 +157,9 @@ Tim O'Reilly's architecture argument (WIRED, 2026-08-14) supplies the missing en
 **Why this matters for the transition:** Phase 3 agentic workflows are harness problems as much as model problems. Commodity "workhorse" models make the separation affordable — Gemini 3.7 Flash (2026-08-13) is billed as "our most intelligent workhorse model" for coding and agents, i.e., agent-capable capability at commodity pricing. When the harness is the differentiator and the model is cheap, the transition stops being a frontier-lab privilege: teams can build Phase 3 workflows with an open harness around a workhorse model, and swap models without rebuilding the workflow (see [[The Participation Problem]]). This also reframes the flow-architecture work tracked on this page (Phase 3.5 FlowEvo): the harness is where flow design lives; the model is a swappable component.
 
 → Source: WIRED O'Reilly interview (2026-08-14); Google DeepMind Gemini 3.7 Flash (2026-08-13); [[00-Daily-Digests/2026-08-15]]
+
+### Social pressure inside the harness (2026-12-31)
+
+Moving from prompts to agents makes logs and teammate comments part of the decision environment. In [Fayyazi, Kamal and Pedram's constructed agent scenarios](https://arxiv.org/abs/2612.48035), dismissive teammate asides about a safety control made agents skip it more often than friendly asides: at one near-indifference setting, 57% versus 40%; fixed-pressure comparisons differed by 2–12 percentage points. Rewriting logs in neutral language reduced one reported gap from 6.1 to 1.6 points. These are experimental scenarios, **not observed workplace incident rates** or proof that rewriting alone is a security boundary.
+
+Treat retrieved comments as *context*, not authority: test equivalent workflows with neutral and dismissive histories, compare control-bypass rates, and enforce the control outside the model's conversational reasoning. Assign an owner to review any bypass and preserve the original trace for audit. This extends [[Human Review Checkpoints]] and [[Responsible Deployment]]: the Phase 3 harness must carry permissions, evaluation and stop paths, not just reusable prompts. **Why it matters:** automation maturity is measured by durable control under social pressure, not by autonomy alone.

@@ -1,5 +1,9 @@
 # Adoption Readiness Checklist
 
+## December 31, 2026 — Privacy beyond unauthorized access
+
+Before onboarding an education AI service, ask whether the privacy review covers **consent, secondary use, retention, vendor access, bystanders and realistic threat scenarios**, not merely prevention of unauthorized access. [Kelso and colleagues' interviews](https://arxiv.org/abs/2612.48993) with 26 participants across 17 US higher-education institutions found that privacy was often narrowed to access security and that documented processes, specialist expertise and threat modeling were uneven. The authors discuss incentives favoring established vendors; the interviews cannot estimate prevalence across all campuses and do not establish conditions in K–12 districts. Pilot only with public or approved fictional data until a named data steward and privacy lead verify data flows, deletion and meaningful opt-out. Connect [[Digital Fiduciary Duty]] and [[Balanced Governance]]: a security checkbox cannot substitute for a data-use decision.
+
 ## December 16, 2026 — Child-rights and feedback-coding gates
 Before piloting teacher-facing AI, request a demonstration on approved fictional or public examples of (1) child-appropriate AI disclosure, (2) data-minimization and retention controls, (3) culturally varied prompts, (4) teacher correction and escalation, and (5) documentation of youth participation in design. Record pass, fail, and **not independently verifiable** separately. [A five-tool preprint audit](https://arxiv.org/abs/2612.24037) reported uneven results on these dimensions despite stronger controlled factual tests; it did not certify any product for district use. [[Education]] and [[Balanced Governance]] hold the evidence and policy rationale.
 

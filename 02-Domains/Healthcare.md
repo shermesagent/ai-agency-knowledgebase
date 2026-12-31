@@ -1,7 +1,7 @@
 ---
 title: Healthcare
 created: 2026-06-15
-updated: 2026-10-31
+updated: 2026-12-31
 type: domain
 tags: [healthcare, responsible-ai, human-agency, augmentation, practical-ai, ai-agents, calibration]
 confidence: high
@@ -198,6 +198,12 @@ For any proposed physical clinical or research agent, separate **plan approval, 
 ### Assistive automation still needs a manual exit (2026-12-19)
 
 [WIRED's months-long Strutt EV1 wheelchair review](https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/) is a first-person account, not a clinical outcomes or accessibility trial. Obstacle-avoidance and steer-around modes gave the reviewer mobility options, but he reports the chair unexpectedly shut down while crossing a road despite a battery display near 16%; locked wheels made manual movement difficult. The company later released a Freewheel Kit. In another test a wheel rolled over a person's foot despite avoidance, and later software updates improved behavior in the reviewer's experience. A ramp, indoor clearance and price also constrained utility. For assistive systems, test reliable manual recovery, trained help and real routes alongside smart features; retain the rider's choice of mode. Connect [[Human Agency]] and [[Responsible Deployment]]: support is not meaningful if failure removes the person's exit. This is one reviewer's experience, not a product-wide failure rate or medical-device assessment.
+
+### Bedside scribes: consent and chart accuracy are part of care (2026-12-31)
+
+[Critical-care nurse and professor Joshua Winowiecki's account](https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/) describes a potential gain—less charting and more attention to the patient—but asks whether saved time actually reaches patients rather than being absorbed by larger assignments. He cites a five-unit estimate of about 21 minutes recovered per 12-hour shift *among nurses using the tool for at least 60% of charting*; that is not a measured gain in patient-facing time. In an Ontario auditor-general simulation he reports, 12 of 20 scribe-generated visit notes named a different drug; that is a simulated office-visit result, not a hospital error rate. The bedside adds shift changes, shared rooms, interpreters, multiple speakers and repeated short entries.
+
+A bounded pilot should record **when recording begins and ends, whether consent carries across encounters, who else is audible, recording access and retention, and the nurse's verified corrections before chart submission**. Include a nonrecording route and a visible stop/pause action; pausing does not erase prior audio. Audit medication names and speaker attribution on approved simulated encounters, then measure both chart quality and actual patient-facing time. This applies [[Human Review Checkpoints]] and [[Digital Fiduciary Duty]] to the room rather than only the final note. The article is practitioner commentary with cited studies, not a prospective bedside effectiveness trial. **Why it matters:** documentation can expand care capacity only when the patient retains control over recording and the chart remains trustworthy.
 
 ## Tags
 #responsible-ai #human-agency #augmentation #practical-ai #ai-agents
