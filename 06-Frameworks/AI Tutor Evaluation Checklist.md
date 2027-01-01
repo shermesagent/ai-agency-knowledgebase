@@ -1,5 +1,10 @@
 # AI Tutor Evaluation Checklist
 
+## January 1, 2027 — Verification and legible challenge
+
+- **Check the work, not whether the notebook executes:** [Oh's AI Co-Educator framework](https://arxiv.org/abs/2612.50306) proposes a Verification Contract: state the task, predict a result by hand, try a counterexample, explain the outcome and leave a reproducible record. Its public-data dry run and synthetic model stress test found that a leakage probe was often unavailable because solutions omitted shifted-test output. This is a higher-education ML assignment design, not a validated K–12 tutor impact study; adapt the *verification habit* to an age- and standard-aligned task, not the college notebook itself.
+- **Distinguish student reasoning from answer uptake:** In a [165-student experiment](https://arxiv.org/abs/2612.50525), Socratic questioning elicited deeper descriptions of learned reasoning strategies but more frustration; answer-providing conditions had higher argument scores, with the advantage concentrated among substantial incorporation of AI wording. Ask students to defend a claim in their own words, provide an opt-in more-direct hint, and record whether challenges felt productive rather than adversarial. Do not infer delayed transfer or a K–12 effect. See [[Education]] and [[The Comprehension Bottleneck]].
+
 ## December 31, 2026 — Independent learning and peer agency
 
 For any AI tutor pilot, separate **completion today** from **independent performance later**. [Zheng et al.'s four component studies](https://arxiv.org/abs/2612.47352) report a 74% later independent-solving rate after solving alone versus 47% after seeing an answer; a same-learner/same-skill comparison produced a nine-point gap. These are study-specific comparisons, not a district effect size, and the authors did **not** measure classroom learning. Pre-register a delayed, unaided, comparable-skill check, with an accommodation-sensitive alternative where unaided access is not the instructional target. Compare process and later transfer, not just the number of tasks finished. See [[Education]] and [[The Comprehension Bottleneck]].

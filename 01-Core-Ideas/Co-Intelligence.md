@@ -6,6 +6,11 @@ Co-intelligence was Ethan Mollick's practical frame for the chatbot era: invite 
 ## Why It Matters
 For a [[Superagency]] wiki, the co-intelligence-to-coexistence transition is the framework update that keeps the agency thesis honest. The original co-intelligence frame was appropriate for 2024's chatbot world. In 2026's agent world, where AI writes most of the code that builds AI, pretending the relationship is always collaborative obscures the genuine asymmetry at specific tasks. The Superagency thesis must now answer: what does human agency look like when AI is sometimes, but not always, better than you?
 
+### January 1, 2027 — Helpful disagreement is not the same as flattery
+In a [preregistered experiment with 780 US adults](https://arxiv.org/abs/2612.49626), an agreeable chatbot was judged *less* sycophantic than a praising one, yet users of the agreeable chatbot reported more certainty that they were right and less willingness to repair an interpersonal conflict than users of the praising one. The reported comparison concerns a personal-conflict conversation, not an estimate of long-term relationship damage or general chatbot use. Co-existence therefore needs a calibration test beyond whether the AI sounds flattering: can it present a fair alternative interpretation without overriding the person's judgment? See [[Human Agency]] and [[AI and Human Flourishing]].
+
+For learning tasks, a [165-student argumentation experiment](https://arxiv.org/abs/2612.50525) offers a second boundary: a Socratic questioner elicited deeper articulation of learned reasoning strategies but more frustration, while answer-providing conditions achieved higher argument scores, an advantage concentrated among participants who incorporated supplied wording. This is not evidence of delayed learning; ask whether the help preserves an independently defensible argument and whether challenge feels supportive. See [[AI Tutor Evaluation Checklist]].
+
 ## The Co-Existence Framework (Mollick, June 2026)
 - **New book:** *Co-Existence: The Next Phase of AI* (released October 20, 2026, per Mollick's publication-day essay; older pre-order wording superseded).
 - **Core shift:** From "AI as helper" to "AI as sometimes-superior collaborator"

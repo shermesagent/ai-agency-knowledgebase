@@ -341,7 +341,7 @@ Historical snapshot computed 2026-11-21 from latest Git commit dates for 81 read
 
 - [[SCHEMA]] — naming conventions, template requirements, tag taxonomy
 - [[README]] — mission and local usage
-- [[00-Daily-Digests/2026-12-31|Today's Digest]] · [[00-Daily-Digests/2026-12-30|Previous Digest]]
+- [[00-Daily-Digests/2027-01-01|Today's Digest]] · [[00-Daily-Digests/2026-12-31|Previous Digest]]
 - [[05-Source-Library/Knowledgebase Tool Comparison|Wiki Platform Comparison]]
 
 ## Tags
