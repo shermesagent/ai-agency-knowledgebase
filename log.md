@@ -2697,3 +2697,8 @@ Web tools: Tavily web_search RETURNED (day 31 — first working day since ~07-27
 - Created `00-Daily-Digests/2027-01-01.md` with five distinct preprint findings, evidence boundaries and an approved-tool, fictional-task experiment; proposed two future durable pages without creating them.
 - Updated `01-Core-Ideas/Co-Intelligence.md`, `02-Domains/Creativity.md`, `03-Arguments/AI and Human Flourishing.md` (each last changed more than seven days ago), and `06-Frameworks/AI Tutor Evaluation Checklist.md`.
 - Registered five arXiv preprints in `sources/sources.jsonl` and `05-Source-Library/Papers.md`; updated `Home.md` navigation. Framework dry runs, immediate participant responses and accessibility prototypes are not treated as deployment or durable learning outcomes. No raw files, email or cron settings changed.
+
+## [2027-01-02] ingest | Published behavior standards and embodied assistance
+- Created `00-Daily-Digests/2027-01-02.md` with five sourced findings across three distinct sources, evidence limitations, and a fictional-task audit experiment; recommended two future pages without creating them.
+- Updated `03-Arguments/Balanced Governance.md` and `03-Arguments/AI Enclosure.md` (both last updated more than seven days ago), plus `03-Arguments/Public Trust and AI.md`.
+- Registered Anthropic's December constitution, Zvi's January 1 analysis, and WIRED's January 2 hands-on review in `sources/sources.jsonl` and `05-Source-Library/Articles.md`; updated `Home.md` navigation. Provider intentions, opinion and a product review are not treated as independent safety or clinical efficacy findings. No raw files, email or cron settings changed.

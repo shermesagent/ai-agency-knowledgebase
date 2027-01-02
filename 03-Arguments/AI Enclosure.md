@@ -1,13 +1,16 @@
 ---
 title: AI Enclosure
 created: 2026-07-05
-updated: 2026-12-12
+updated: 2027-01-02
 type: concept
 tags: [governance, human-agency, risk, counterarguments]
-sources: [raw/articles/wired-meta-smart-glasses-subscription-2026-07.md, raw/articles/wired-summer-of-ludd-festival-2026-07.md, WIRED Anthropic IPO 2026-11-19, https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/]
+sources: [raw/articles/wired-meta-smart-glasses-subscription-2026-07.md, raw/articles/wired-summer-of-ludd-festival-2026-07.md, WIRED Anthropic IPO 2026-11-19, https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/, https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/]
 ---
 
 # AI Enclosure
+
+## January 2, 2027 — Embodied assistance has an access and fit gate
+[WIRED's hands-on account of knee-assist exoskeletons](https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/) reports two four-motor devices listed at $2,299 and $2,099; the reviewer found fit, motor alignment and strap tension mattered greatly. Those prices and observations are reported product facts, not evidence that the devices improve mobility or prevent injury across users. **Editorial implication:** the right to useful assistance depends not just on owning a model but on hardware cost, fitting help, serviceability and battery access. For any embodied-AI pilot, record who cannot comfortably use the device and whether a non-device alternative remains available; compare [[Human Agency]] and [[Risk-Benefit Matrix]].
 
 ## Core Idea
 

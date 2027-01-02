@@ -1,5 +1,8 @@
 # Balanced Governance
 
+## January 2, 2027 — Test the constitution against the deployed assistant
+[Anthropic's published constitution](https://www.anthropic.com/constitution) describes intended values, a limited set of hard constraints and context-dependent authority among the developer, operators and users; it says real behavior may diverge from those intentions. [Zvi's January 1 assessment](https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution) views the revision favorably overall but identifies possible gaps around whistleblowing and the disclosure of training-data grading. This is a critic's reading, not a verified before-and-after behavioral audit. For [[Human Review Checkpoints]], compare the public standard with observed responses to provider criticism, ambiguous authority and a reversible stop request; preserve failures and ask who can revise the product. A readable constitution increases inspectability but does not substitute for deployment evidence. See [[Public Trust and AI]] and [[00-Daily-Digests/2027-01-02]].
+
 ## December 20, 2026 — A pledge needs an operational test
 [Zvi Mowshowitz's analysis](https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment) quotes OpenAI alignment head Kai Chen's stated opposition to full recursive self-improvement and proposed human research-owner review before new methods enter large-scale training. This is a reported commitment and an analyst's critique, **not** evidence of compliance or a verified industry-wide rule. A meaningful test for [[Human Review Checkpoints]] asks who owns a research decision, which experimental evidence they can independently examine, what would cause a no-go, and whether review occurs *before* incorporation. Competitive incentives and work that is understandable only in hindsight remain unresolved; compare [[The Comprehension Bottleneck]] and [[00-Daily-Digests/2026-12-20]].
 
@@ -439,7 +442,7 @@ Together they suggest a governance question rather than a shared risk estimate: 
 - [[Strongest AI Risk Arguments]]
 - [[Government and Civic Life]]
 - [[Human Review Checkpoints]]
-- [[Open Questions]]
+- [[Public Trust and AI]]
 - [[Positive Alignment]]
 - [[AI-Augmented Scientific Collaboration]]
 
